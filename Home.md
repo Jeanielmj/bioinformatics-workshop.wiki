@@ -41,6 +41,9 @@ Mission/Objective statement:
 
 ###Course Outline 
 Module 1: Introduction to Cloud Computing, Unix/Linux Programming, Text Editor, and Git
+
 Module 2: 
+
 Module 3:
+
 Module 4:
