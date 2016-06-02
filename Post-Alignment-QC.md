@@ -1,0 +1,1 @@
+##Using samtools, samstat, and FastQC to evaluate the alignments
