@@ -1,0 +1,1 @@
+Obtain a reference genome from iGenomes.
