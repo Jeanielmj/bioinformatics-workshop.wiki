@@ -1,0 +1,1 @@
+You can use FastQC to get a sense of your data quality before alignment:
