@@ -18,7 +18,7 @@ Elaborate on tutorial designs .... and materials covered.
 
 **Contact:**
 
-
+#REMINDER: Topic should be in 3 levels
 ###Schedule 
 
 ####Day 1
