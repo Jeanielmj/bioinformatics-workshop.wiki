@@ -2,48 +2,64 @@
 
 ###General Information
 
-Mission/Objective statement:
+Workshop Objective: This 2-day workshop aims to provide an introduction to the  RNA-seq data analysis and demonstrate the use of popular RNA-seq analysis packages. 
+Elaborate on tutorial designs .... and materials covered.
+ 
 
-**Who:**
+**Who:** Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq data. 
 
 **Where:**
 
 **Requirements for attendance:**
 
-**Prerequisites for attendance:**
+**Prerequisites for attendance:** 
 
 **Accessibility:**
 
 **Contact:**
 
 
-###Schedule
+###Schedule 
 
 ####Day 1
-| Time       |             | Center align |
-|:-----------|------------:|:------------:|
-| 9          |        This |     This     
-| column     |      column |    column    
-| will       |        will |     will     
-| be         |          be |      be      
-| left       |       right |    center    
-| aligned    |     aligned |   aligned
+| Time       |                                               | Note         |
+|:-----------|----------------------------------------------:|:------------:|
+| 9:00 AM    | Introduction to MGHPCC                        |               
+| 9:30 AM    | Introduction to Linux (include Nano tutorial) |        
+| 10:30 AM   | R Tutorial and Installation                   |          
+| 12:00 Noon | Lunch Break                                   |          
+| 1:00 PM    | Short Intro. to RNA Sequencing and Analysis   |        
+| 2:30 PM    | RNA-seq Alignment and Visualization           | 
+| 4:00 pm    | Questions and Feedback                        |
 
 ####Day 2
-| Time       |             | Center align |
-|:-----------|------------:|:------------:|
-| 9          |        This |     This     
-| column     |      column |    column    
-| will       |        will |     will     
-| be         |          be |      be      
-| left       |       right |    center    
-| aligned    |     aligned |   aligned
+| Time       |                                               | Note         |
+|:-----------|----------------------------------------------:|:------------:|
+| 9:00 AM    | Expression and Differential Expression        |               
+| 9:30 AM    |                                               |        
+| 10:30 AM   |                                               |          
+| 12:00 Noon | Lunch Break                                   |          
+| 1:00 PM    | Isoform Discovery and Alternate Expression??  |        
+| 2:30 PM    |                                               | 
+| 4:00 pm    | Questions and Feedback                        |  
 
 ###Course Outline 
-Module 1: Introduction to Cloud Computing, Unix/Linux Programming, Text Editor, and Git
+1. Introduction to Cloud Computing (MGHPCC) 
 
-Module 2: 
+2. Introduction to Unix/Linux Programming
 
-Module 3:
+3. Introduction to Text Editor
 
-Module 4:
+4. Version Control with Git
+
+5. R Tutorial
+
+6. Installation
+
+7. Intro. to RNA Sequencing and Analysis
+
+8. RNA-seq Alignment and Visualization 
+
+9. Expression and Differential Expression
+
+10. Isoform Discovery and Alternate Expression
