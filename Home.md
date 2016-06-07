@@ -47,7 +47,7 @@ Workshop Objective: This 2-day workshop aims to provide an introduction to the  
   <li><strong>Module 1 - Getting Started with UNIX for bioinformatics</strong></li>
   <ol start="i">
     <li>[[Introduction to UNIX Programming|Introduction-to-UNIX-Programming]]</li>
-    <li>[[Introduction to Cloud Computing (MGHPCC)|Introduction-to-Cloud-Computing-(MGHPCC)]]</li>
+    <li>[[Introduction to High Performance Computing Cluster|Introduction-to-High-Performance-Computing-Cluster]]</li>
     <li>[[Unix Bootcamp|Unix-Bootcamp]]</li>
     <li>[[Introduction to Text Editor|Introduction-to-Text-Editor]]</li>
     <li>[[Version Control with Git|Version-Control-with-Git]]</li>
