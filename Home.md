@@ -43,7 +43,7 @@ Elaborate on tutorial designs .... and materials covered.
 | 2:30 PM    |                                               | 
 | 4:00 pm    | Questions and Feedback                        |  
 
-###Course Outline 
+###Course Outline  **Add LINK** and **SUBTOPICS**
 1. Introduction to Cloud Computing (MGHPCC) 
 
 2. Introduction to Unix/Linux Programming
