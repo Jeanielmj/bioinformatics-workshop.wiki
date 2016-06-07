@@ -1,38 +1,33 @@
-##What is UNIX?
+##What is UNIX? 
+UNIX is a command line operating system (OS). Operating systems such as Windows and MacOS are GUISs which are programs to let us instinctively interact with computer. 
+* UNIX is the backbone of popular graphical OS's like Apple's OS X and Linux 
 
-By the most simple definition, UNIX is a computer operating system - the base software that controls a computer system and its peripherals. In this sense, UNIX behaves in the same way that the perhaps more familiar PC operating systems Windows or MacOS behave. It provides the base mechanisms for booting a computer, logging in, running applications, storing and retrieving files, etc.  
+Unix is built on a simple modular philosophy
+* UNIX is based on files and processes. In other words, all the OS 'sees' are files and processes even though there are directories and other types, they are all viewed by the OS as a file. This is useful as it makes it easier to pass files around the system.
+* The OS provides a unified filesystem to facilitate communication between programs
+* The OS operates on a set of simple programs that each provide a single well defined function.
 
-More specificially, the word "UNIX" refers to a family of operating systems that are related to one or both of the original UNIX operating systems - BSD and SystemV. Examples of modern UNIX operating systems include IRIX (from SGI), Solaris (from Sun), Tru64 (from Compaq) and Linux (from the Free Software community). Even though these different "flavors" of UNIX have unique characteristics and come from different sources, they all work alike in a number of fundamental ways. If you gain familiarity with any one of these UNIX-based operating systems, you will also have gained at least some familiarity with nearly every other variant of UNIX.
+##The Kernel
 
-##Why UNIX?
+The kernel is the hub of the OS. It does all of the work behind the scenes.
+* The kernel executes programs
+* Allocates time and memory to programs
 
-##Types of UNIX
 
-##The UNIX operating system
+##The shell
 
-##Files and processes
+The shell is the interface between the kernel and the user.
+* Is a command line interpreter -- It has a defined syntax to execute processes
+* Can be customized to user preferences
+* Provides shortcuts for usability (tab completion)
+* Stores a history of all commands run. Try `history` or press the up arrow in the terminal
 
-##The directory structure
 
-##The UNIX terminal
+Why UNIX?
+* designed for lots of small programs 
+* can link programs together 
+* doesn’t waste computer resources on graphics 
+* gives the user much more power 
 
-##Listing files and directories
 
-##Making Directories
-
-##Changing to a different Directory
-##The directories . and ..
-##Pathnames
-##More about home directories and pathnames
-##Copying Files
-##Moving Files
-##Removing Files and directories
-##Displaying the contents of a file on the screen
-##Searching the contents of a file
-##Redirection
-##Redirecting the Output
-##Redirecting the Input
-##Pipes
-##Wildcards
-##Filename Conventions
-##Getting Help
+#Environment 
