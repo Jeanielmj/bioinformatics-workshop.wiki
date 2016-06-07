@@ -55,7 +55,6 @@ Workshop Objective: This 2-day workshop aims to provide an introduction to the  
   </ol>
   <li><strong>Module 2 - Introduction to RNA sequencing</strong></li>
   <ol start="i">
-    <li>[[Installation|Installation]]</li>
     <li>[[Reference Genome|Reference-Genome]]</li>
     <li>[[Annotation|Annotation]]</li>
     <li>[[Indexing|Indexing]]</li>
