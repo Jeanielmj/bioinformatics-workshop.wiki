@@ -44,11 +44,13 @@ Elaborate on tutorial designs .... and materials covered.
 | 4:00 pm    | Questions and Feedback                        |  
 
 ###Course Outline  **Add LINK** and **SUBTOPICS**
-1. Introduction to Cloud Computing (MGHPCC) 
-
-2. Introduction to Unix/Linux Programming
-
-3. Introduction to Text Editor
+1. Getting Started with UNIX for bioinformatics
+   
+   i. Introduction to Cloud Computing (MGHPCC) 
+  
+   ii. Introduction to Unix/Linux Programming
+  
+   iii. Introduction to Text Editor
 
 4. Version Control with Git
 
