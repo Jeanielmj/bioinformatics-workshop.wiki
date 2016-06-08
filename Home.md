@@ -53,7 +53,8 @@ Workshop Objective: This 2-day workshop aims to provide an introduction to the  
     <li>[[Version Control with Git|Version-Control-with-Git]]</li>
     <li>[[R Tutorial and Installation|R Tutorial and Installation]]</li> 
   </ol>
-  <li><strong>Module 2 - Introduction to RNA sequencing</strong></li>
+###############################################################################################
+  <li><strong>Module 2 - Introduction to RNA sequencing Data</strong></li>
   <ol start="i">
     <li>[[Reference Genome|Reference-Genome]]</li>
     <li>[[Annotation|Annotation]]</li>
@@ -61,6 +62,7 @@ Workshop Objective: This 2-day workshop aims to provide an introduction to the  
     <li>[[RNA-seq Data|RNAseq-Data]]</li>
     <li>[[PreAlignment QC|PreAlignment-QC]]</li>
   </ol>
+###############################################################################################
   <li><strong>Module 3 - RNA-seq Alignment and Visualization</strong></li>
   <ol start="i">
     <li>[[Adapter Trim|Adapter-Trim]]</li>
