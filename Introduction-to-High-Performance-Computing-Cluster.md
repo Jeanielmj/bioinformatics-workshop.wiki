@@ -21,7 +21,7 @@ The computer you are working on may be running on Windows, Mac OSX, or Linux. Ho
     
           $ ssh username@ghpcc06.umassrc.org
 
-* For Windows user
+* For Windows user [Source](https://mediatemple.net/community/products/dv/204404604/using-ssh-in-putty-)
 
 1. Download the installer: [PuTTy for Windows](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) (this link will send you to external site for latest version) The "putty.exe" download is good.
 2. Save the download to your C:\WINDOWS folder. 
