@@ -1,33 +1,19 @@
-##What is UNIX? 
-UNIX is a command line operating system (OS). Operating systems such as Windows and MacOS are GUISs which are programs to let us instinctively interact with computer. 
-* UNIX is the backbone of popular graphical OS's like Apple's OS X and Linux 
+##What is Unix? 
 
-Unix is built on a simple modular philosophy
-* UNIX is based on files and processes. In other words, all the OS 'sees' are files and processes even though there are directories and other types, they are all viewed by the OS as a file. This is useful as it makes it easier to pass files around the system.
-* The OS provides a unified filesystem to facilitate communication between programs
-* The OS operates on a set of simple programs that each provide a single well defined function.
+Unix (trademarked as UNIX) is a family of multitasking, multiuser computer operating systems. 
 
-##The Kernel
+![Evolution of Unix and Unix-like systems](Images/Unix-history-simple.png) -- [source](https://en.wikipedia.org/wiki/Unix)
 
-The kernel is the hub of the OS. It does all of the work behind the scenes.
-* The kernel executes programs
-* Allocates time and memory to programs
+Unix is a command line operating system (OS). An operating system (OS) is system software that manages computer hardware and software resources and provides common services for computer programs. The OS is a component of the system software in a computer system and application programs usually require an operating system to function.
 
+![Operating System](Images/Operating_system_placement.png) -- [source](https://en.wikipedia.org/wiki/Operating_system)
 
-##The shell
+We all have interacted with computer operating systems such as Windows and MacOS through graphical user interfaces (GUISs), which are programs to let us instinctively interact with computer. However, back in 1960s when there was no GUI, users have to type everything. It may seem archaic to use a keyboard to issue commands today, but it's much easier to automate keyboard tasks than mouse tasks. Each word you type in the command line runs a program. So it is easy to add your own commands – just add, or write, another program. The output of the program is returned to the terminal unless you say otherwise. So all your interaction is through one text window. This makes it easy to log in remotely. There are several variants of Unix (including Linux), though the differences do not matter much for most basic functions.
 
-The shell is the interface between the kernel and the user.
-* Is a command line interpreter -- It has a defined syntax to execute processes
-* Can be customized to user preferences
-* Provides shortcuts for usability (tab completion)
-* Stores a history of all commands run. Try `history` or press the up arrow in the terminal
-
-
-Why UNIX?
+Why Unix?
 * designed for lots of small programs 
 * can link programs together 
 * doesn’t waste computer resources on graphics 
 * gives the user much more power 
 
-
-#Environment 
+To start, this workshop assumes use of a Linux computer. The rest of the tutorial will be conducted in a Linux Terminal session. As not everyone here is on Linux OS, we will connect to a computing cluster.
