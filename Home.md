@@ -23,23 +23,23 @@ Workshop Objective: This 2-day workshop aims to provide an introduction to the  
 ####Day 1
 | Time       |                                               | Note         |
 |:-----------|----------------------------------------------:|:------------:|
-| 9:00 AM    | Introduction to MGHPCC                        |               
-| 9:30 AM    | Introduction to Linux (include Nano tutorial) |        
-| 10:30 AM   | R Tutorial and Installation                   |          
+| 9:00 AM    | TBA                                           |               
+| 9:30 AM    | TBA                                           |        
+| 10:30 AM   | TBA                                           |          
 | 12:00 Noon | Lunch Break                                   |          
-| 1:00 PM    | Short Intro. to RNA Sequencing and Analysis   |        
-| 2:30 PM    | RNA-seq Alignment and Visualization           | 
+| 1:00 PM    | TBA                                           |        
+| 2:30 PM    | TBA                                           | 
 | 4:00 pm    | Questions and Feedback                        |
 
 ####Day 2
 | Time       |                                               | Note         |
 |:-----------|----------------------------------------------:|:------------:|
-| 9:00 AM    | Expression and Differential Expression        |               
-| 9:30 AM    |                                               |        
-| 10:30 AM   |                                               |          
+| 9:00 AM    | TBA                                           |              
+| 9:30 AM    | TBA                                           |       
+| 10:30 AM   | TBA                                           |          
 | 12:00 Noon | Lunch Break                                   |          
-| 1:00 PM    | Isoform Discovery and Alternate Expression??  |        
-| 2:30 PM    |                                               | 
+| 1:00 PM    | TBA                                           |        
+| 2:30 PM    | TBA                                           | 
 | 4:00 pm    | Questions and Feedback                        |  
 
 #Table of Contents
@@ -53,7 +53,7 @@ Workshop Objective: This 2-day workshop aims to provide an introduction to the  
     <li>[[Version Control with Git|Version-Control-with-Git]]</li>
     <li>[[R Tutorial and Installation|R Tutorial and Installation]]</li> 
   </ol>
-###############################################################################################
+######### TAKE OUT ###########
   <li><strong>Module 2 - Introduction to RNA sequencing Data</strong></li>
   <ol start="i">
     <li>[[Reference Genome|Reference-Genome]]</li>
@@ -62,7 +62,7 @@ Workshop Objective: This 2-day workshop aims to provide an introduction to the  
     <li>[[RNA-seq Data|RNAseq-Data]]</li>
     <li>[[PreAlignment QC|PreAlignment-QC]]</li>
   </ol>
-###############################################################################################
+######### TAKE OUT ###########
   <li><strong>Module 3 - RNA-seq Alignment and Visualization</strong></li>
   <ol start="i">
     <li>[[Adapter Trim|Adapter-Trim]]</li>
