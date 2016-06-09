@@ -49,7 +49,7 @@ Workshop Objective: This 2-day workshop aims to provide an introduction to the  
     <li>[[Introduction to the UNIX Operating System|Introduction-to-the-UNIX-Operating-System]]</li>
     <li>[[Introduction to High Performance Computing Cluster|Introduction-to-High-Performance-Computing-Cluster]]</li>
     <li>[[Unix Bootcamp|Unix-Bootcamp]]</li>
-    #<li>[[Introduction to Text Editor|Introduction-to-Text-Editor]]</li>
+    <li>[[Introduction to Text Editor|Introduction-to-Text-Editor]]</li>
     <li>[[Version Control with Git|Version-Control-with-Git]]</li>
     <li>[[R Tutorial and Installation|R Tutorial and Installation]]</li> 
   </ol>
