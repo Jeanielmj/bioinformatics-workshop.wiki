@@ -38,7 +38,7 @@ The computer you are working on may be running on Windows, Mac OSX, or Linux. Ho
 6. Click Open to start the SSH session.
 7. If this is your first time connecting to the server from this computer, you will see the following output. Accept the connection by clicking Yes.
 
-     ![PuTTY Security Alert Windows](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PuTTYSecurityAlert.png)
+     ![PuTTY Security Alert Windows](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PuttySecurityAlert.png)
 
 8. Once the SSH Connection is open, you should see a terminal prompt asking for your username:
    
@@ -55,9 +55,35 @@ The computer you are working on may be running on Windows, Mac OSX, or Linux. Ho
 
 10. You are now logged into your server with SSH. You should see output like this:
 
-    ![PuTTY Login Windows](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PuTTYLoginWindow.png)
+    ![PuTTY Login Windows](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PuTTYLoginWindow.PNG)
 
 You can begin typing commands at the prompt.
+
+
+##Download and Install SSH Secure Shell: Secure File Transfer Client for Windows
+
+The SSH Secure Shell: Secure File Transfer software provides:
+
+* Protection for all passwords and data
+* Fully integrated secure file transfer and file copying
+* A windows-like graphical user interface
+
+1. Download SSH Secure Shell: [SSHSecureShellClient-3.2.9.exe](http://ce.uml.edu/SSH3.2.9.exe) [Source](http://ce.uml.edu/ssh.htm)
+2. Save the installer to your computer's hard drive (make sure you know which directory you put the installation file in)
+(Recommendation: Save the installer to your C:\WINDOWS folder).
+3. Go to the directory where you saved the installation file (the filename is: SSHSecureShellClient-3.2.9.exe)
+4. Double-click on the installation file to begin the installation process
+5. Follow the prompts to complete the installation
+6. The installation process adds a new program group called "SSH Secure Shell" to your Windows "Start > Programs" menu. There are 2 different programs included with the SSH Secure Shell client. You will use **only** the "Secure File Transfer Client".
+
+[Source](http://www.ohlone.edu/org/webcenter/sftptutorial/windowssftp-using.html#launch)
+###Login Information
+###Launching SSH Secure Shell: Secure File Transfer Client
+###Connecting to the cluster
+###Transferring Files to/from the cluster
+###Disconnecting
+
+
 
 
 ###Trouble-shooting and resources for help
