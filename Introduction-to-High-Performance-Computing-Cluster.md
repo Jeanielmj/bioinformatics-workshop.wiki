@@ -60,6 +60,7 @@ The computer you are working on may be running on Windows, Mac OSX, or Linux. Ho
 You can begin typing commands at the prompt.
 
 
+###Trouble-shooting and resources for help
 
 
 
