@@ -76,7 +76,8 @@ The SSH Secure Shell: Secure File Transfer software provides:
 5. Follow the prompts to complete the installation
 6. The installation process adds a new program group called "SSH Secure Shell" to your Windows "Start > Programs" menu. There are 2 different programs included with the SSH Secure Shell client. You will use **only** the "Secure File Transfer Client".
 
-[Source](http://www.ohlone.edu/org/webcenter/sftptutorial/windowssftp-using.html#launch)
+[Source 1](http://www.ohlone.edu/org/webcenter/sftptutorial/windowssftp-using.html#launch)
+[Source 2](https://sils.unc.edu/it-services/servers/using-ssh)
 ###Login Information
 ###Launching SSH Secure Shell: Secure File Transfer Client
 ###Connecting to the cluster
