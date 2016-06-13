@@ -17,4 +17,4 @@ Why Unix?
 * doesn’t waste computer resources on graphics 
 * gives the user much more power 
 
-To start, this workshop assumes use of a Linux computer. The rest of the tutorial will be conducted in a Linux Terminal session. As not everyone here is on Linux OS, we will connect to a computing cluster.
+This workshop uses a bioinformatics cluster, which is a common way to do computationally intensive work, provided by Massachusetts Green High Performance Computing Cluster. 
