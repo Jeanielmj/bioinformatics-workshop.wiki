@@ -1,1 +1,0 @@
-Use Bowtie2/Tophat2
