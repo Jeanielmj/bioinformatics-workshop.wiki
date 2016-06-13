@@ -11,7 +11,7 @@
   </ol>
   <li><strong>Module 2 - Overview of RNAseq Data Analysis</strong></li>
   <ol start="i">
-    <li>[[Pipeline Workflow/ Stage|Reference-Genome]]</li>
+    <li>[[Overview of RNAseq Data Analysis and File Formats|]]</li>
     <li>[[Software|Software]]</li>
   </ol>
   <li><strong>Module 3 - RNA-seq Alignment and Visualization</strong></li>
