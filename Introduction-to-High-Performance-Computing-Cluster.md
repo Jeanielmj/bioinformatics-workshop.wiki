@@ -79,13 +79,10 @@ The SSH Secure Shell: Secure File Transfer software provides:
 [Source 1](http://www.ohlone.edu/org/webcenter/sftptutorial/windowssftp-using.html#launch)
 [Source 2](https://sils.unc.edu/it-services/servers/using-ssh)
 ###Login Information
-###Launching SSH Secure Shell: Secure File Transfer Client
-###Connecting to the cluster
-###Transferring Files to/from the cluster
+
+###Transferring Files to/from the cluster: Cygwin for Windoes?
+
 ###Disconnecting
-
-
-
 
 ###Trouble-shooting and resources for help
 
