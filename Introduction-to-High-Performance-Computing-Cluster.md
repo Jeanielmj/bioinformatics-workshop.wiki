@@ -1,12 +1,17 @@
-###Introduction to High Performance Computing Cluster (HPCC) 
-
-A high performance computer is built from many ordinary computers connected together with a network and centrally coordinated by some special software. Because the computers are usually physically very close together, the common term for a high performance computer today is a [_cluster_](http://insidehpc.com/hpc101/intro-to-hpc-whats-a-cluster/).
-
 ###Massachusetts Green High Performance Computing Center
 
 MGHPCC is a shared high computing cluster housed at the MGHPCC facility in Holyoke. This computational infrastructure is an initiative by the University of Massachusetts, Boston University, Harvard University, MIT, Northeastern University and the Commonwealth of Massachusetts to deliver a world-class computational infrastructure to the research and academic community, indispensable in the increasingly data-rich environment of modern science.
     
 To learn more about MGHPCC, visit [mghpcc.org](http://www.mghpcc.org/)
+
+###Introduction to High Performance Computing Cluster (HPCC) 
+
+A high performance computer is built from many ordinary computers connected together with a network and centrally coordinated by some special software. Because the computers are usually physically very close together, the common term for a high performance computer today is a [_cluster_](http://insidehpc.com/hpc101/intro-to-hpc-whats-a-cluster/).
+
+[Computer cluster at ____ : The cluster is a stack of "rack mount" servers a bit like pizza boxes](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/ComputerCluster.jpg)
+
+####Add more on computer cluster???? Structure of a cluster
+
 
 ###Connecting to the Cluster
 To connect to the cluster, you will need a computer with access to the internet, command line terminal application (eg. `Terminal` on a Mac, `putty` on Windows, etc.), and a MGHPCC account. A MGHPCC account has been set up for you, with username and password ___. 
