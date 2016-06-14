@@ -1,7 +1,7 @@
 [[Miscellaneous]]
 #Table of Contents
 <ol start="1">
-  <li><strong>Module 1 - Getting Started with UNIX for bioinformatics</strong></li>
+  <li><strong>Module 1</strong></li>
   <ol start="i">
     <li>[[Introduction to the UNIX Operating System]]</li>
     <li>[[Introduction to High Performance Computing Cluster]]</li>
