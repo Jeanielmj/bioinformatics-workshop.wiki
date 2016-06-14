@@ -16,3 +16,4 @@ There is no one optimal RNA-seq data analysis pipeline as the "best practices" i
 7. Perform statistical analysis to identify differential expression (or differential splicing) among samples or treatments
 8. Perform multivariate statistical analysis/visualization to assess transcriptome-wide differences among samples
 
+##Attach summary workflow diagram
