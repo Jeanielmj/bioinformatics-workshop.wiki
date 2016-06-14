@@ -14,7 +14,7 @@
   <ol start="i">
     <li>[[Overview of RNAseq Data Analysis]]</li>
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
-    <li>[[Software]]</li>
+    <li>[[Dataset]]</li>
   </ol>
   <li><strong>Module 3</strong></li>
   <ol start="i">
