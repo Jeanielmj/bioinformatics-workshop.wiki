@@ -9,10 +9,10 @@ Input file formats commonly used in sequencing analysis:
 
 File types specific to analysis tools:
 * SAM/BAM 
-* BED
-* junctions.bed 
+* BED file
+* junctions.bed file
 * Cufflinks output files 
-* HTSeq output files
+
 
 -------------
 ###[[FASTA format|http://www.ncbi.nlm.nih.gov/BLAST/blastcgihelp.shtml]]
@@ -87,11 +87,11 @@ GTTGCTTCTGGCGTGGGTGGGGGGG
 
 ### [[GTF format|http://useast.ensembl.org/info/website/upload/gff.html]]
 
-GTF (a constrained version of GFF) stands for [Gene Transfer Format](http://mblab.wustl.edu/GTF22.html). This format is used by many software packages for describing the structure of transcripts (introns, exons, start sites, UTRs, etc.) and how transcripts are related to the genes they encode. 
+GTF (a constrained version of GFF) stands for Gene Transfer Format. This format is used by many software packages for describing the structure of transcripts (introns, exons, start sites, UTRs, etc.) and how transcripts are related to the genes they encode. 
 
-####GTF Field Definitions
+####[[GTF Field Definitions|http://mblab.wustl.edu/GTF22.html]]
 
-GTF is a tab-delimited text format and the fields are:
+GTF is a **tab-delimited** text format and the fields are:
 
 ```
 <seqname> <source> <feature> <start> <end> <score> <strand> <frame> [attributes] [comments]
@@ -131,8 +131,10 @@ Also, all but the final field in each feature line must contain a value; "empty"
 20  protein_coding  CDS 9891475 9891995 .   +   2   gene_id "ENSBTAG00000020601"; transcript_id "ENSBTAT00000027448"; gene_name "ZNF366";
 ```
 
----
-### SAM/BAM format 
+<br><br><br>
+
+
+### [[SAM/BAM format|http://samtools.sourceforge.net/SAMv1.pdf]]
 The standard data format produced by alignment softwares is the SAM/BAM formats. It is a **tab-delimited** text format consisting of a header section, which is optional, and an alignment section. If present, the header must be prior to the alignments. Header lines start with "@", while alignment lines do not. Each alignment line has 11 mandatory fields for essential alignment information such as mapping position, and variable number of optional fields for flexible or aligner specific information. The binary representation of a SAM file is a BAM file, which is a compressed SAM file. SAM files can be analysed and edited with the software SAMtools.
 
 The [SAM format specification](http://samtools.sourceforge.net/SAMv1.pdf) describes this format in great detail.  While there is no need to know this format in great detail, it is important to understand some of the basics of what is contained in the SAM format.
@@ -172,4 +174,26 @@ HWI-BRUNOP16X_0001:1:1:1726:175569#0    163     chr1    18350   1       17M6371N
 HWI-BRUNOP16X_0001:1:61:19757:138797#0  153     chr1    18357   0       10M6371N40M     *       0       0       TCTACTCTACCTGCTGAAGATGTCTCCAGAGACCTTCTGCAGGTACTGCA      efecfSTTNTbccc`_c[b^gecggfdefe]`_cbee_eegggegggggg      NM:i:1  XS:A:-  NH:i:5
 ```
 
+--------
 
+### [[BED format| http://www.ensembl.org/info/website/upload/bed.html]]
+
+BED (Browser Extensible Data) is a file format that is used to store location-annotation genome coordinate pairs to be displayed in a genome browser.
+
+### junction.bed
+
+This file format is somewhat specific to the TopHat tool though it follows the
+general convention of BED files as described above. The junctions.bed file
+is produced by running TopHat on a set of read sequences. It contains
+exon-exon junction (and exon boundary) information and counts for all reads
+spanning two exons across an intron. 
+
+### [[Cufflinks output files|http://cole-trapnell-lab.github.io/cufflinks/cufflinks/index.html#cufflinks-outputfiles]]
+
+Cufflinks produces two main output files. (1) A transcripts.gtf file, an
+annotated file of the transcript sequences/structures predicted by Cufflinks
+by examining RNA-seq read alignments. (2) fpkm_tracking files, that are
+used to summarize expression values at both the gene and the transcript
+level. The format of both of these files is somewhat specific to the Cufflinks
+tool, though the transcripts.gtf file follows the general convention of GTF files
+as described above.
