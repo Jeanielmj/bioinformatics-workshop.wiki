@@ -1,3 +1,7 @@
+There is no one optimal RNA-seq data analysis pipeline as the "best practices" in analysis techniques vary based on the overall experimental plans and research goals of the researchers. For example, in sequence alignment, the strategy to be adopted depends on the organism being studied. If the reference genome sequence is available for the organism under study, one would perform RNA-seq alignment which involves comparison of each read to the reference genome sequence. However, if no existing reference sequence is available, researchers would perform de novo RNA-seq assembly where reads are merged into larger contiguous sequence (contigs) based on sequence similarity and mapping these contigs onto the transciptome.  The following tutorials mostly assume the availability of reference genome and transcript annotations.
+
+ [(Conesa et al.)](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
+
 ####Attach pipeline diagram here
 
 ##File Formats
