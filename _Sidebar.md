@@ -10,13 +10,13 @@
     <li>[[Version Control with Git]]</li>
     <li>[[R Tutorial and Installation]]</li> 
   </ol>
-  <li><strong>Module 2 - Overview of RNAseq Data Analysis</strong></li>
+  <li><strong>Module 2 </strong></li>
   <ol start="i">
     <li>[[Overview of RNAseq Data Analysis]]</li>
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
     <li>[[Software]]</li>
   </ol>
-  <li><strong>Module 3 - RNA-seq Alignment and Visualization</strong></li>
+  <li><strong>Module 3</strong></li>
   <ol start="i">
     <li>[[Adapter Trim|Adapter-Trim]]</li>
     <li>[[Alignment|Alignment]]</li>
@@ -24,7 +24,7 @@
     <li>[[PostAlignment Visualization|PostAlignment-Visualization]]</li>
     <li>[[PostAlignment QC|PostAlignment-QC]]</li>
   </ol>
-  <li><strong>Module 4 - Expression and Differential Expression</strong></li>
+  <li><strong>Module 4</strong></li>
   <ol start="i">  
     <li>[[Expression|Expression]]</li>
     <li>[[Differential Expression|Differential-Expression]]</li>
