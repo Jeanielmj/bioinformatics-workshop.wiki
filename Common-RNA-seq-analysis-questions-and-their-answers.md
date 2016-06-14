@@ -1,4 +1,4 @@
-####The contents from this page was adapted from [Informatics for RNA Sequencing: A Web Resource for Analysis on the Cloud](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004393).
+####The contents from this page was adapted from [Informatics for RNA Sequencing: A Web Resource for Analysis on the Cloud](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004393) [Supplementary Table 7](http://journals.plos.org/ploscompbiol/article/asset?unique&id=info:doi/10.1371/journal.pcbi.1004393.s009)
 ------------------------------------------------------------------------------------------------------------------------
 
 The following is a summary list of commonly asked questions relating to RNA-seq analysis with links to [BioStar](https://www.biostars.org/) posts where these questions have been addressed by the community.
@@ -35,9 +35,7 @@ experiment is very difficult to answer and depends on
 experimental goals [Sims et al.](http://www.nature.com/nrg/journal/v15/n2/full/nrg3642.html). A common target used at our
 center is that at least 10,000 transcripts have at least >20x coverage over at least 50% of their known exon-exon junctions. This is usually obtained by a 200-300 million read run of 1-2 lanes of Illumina HiSeq data (40-100 Gb). The
 ENCODE consortium and other large-scale sequencing initiatives have also published guidelines on this question [(S3
-Table)|(http://journals.plos.org/ploscompbiol/article/asset?unique&id=info:doi/10.1371/journal.pcbi.1004393.s005].
-
-A more precise answer to this question depends on a number
+Table)|(http://journals.plos.org/ploscompbiol/article/asset?unique&id=info:doi/10.1371/journal.pcbi.1004393.s005]. A more precise answer to this question depends on a number
 of factors, but the most important of these is the analytical
 question being asked of the data [278]. For example, the
 experiment may call for gene expression estimates, de novo
