@@ -12,7 +12,7 @@
   </ol>
   <li><strong>Module 2 **Getting Started**</strong></li>
   <ol start="i">
-    <li>[[Overview of RNAseq Data Analysis]]</li>
+    <li>[[Overview of RNA-seq Data Analysis]]</li>
     <li>[[Tools for RNA-seq analysis and Installation]]</li>
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
     <li>[[Accessing Dataset]]</li>
