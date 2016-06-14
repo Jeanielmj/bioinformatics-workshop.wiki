@@ -12,7 +12,8 @@
   </ol>
   <li><strong>Module 2 - Overview of RNAseq Data Analysis</strong></li>
   <ol start="i">
-    <li>[[Overview of RNAseq Data Analysis and File Formats|]]</li>
+    <li>[[Overview of RNAseq Data Analysis]]</li>
+    <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
     <li>[[Software]]</li>
   </ol>
   <li><strong>Module 3 - RNA-seq Alignment and Visualization</strong></li>
