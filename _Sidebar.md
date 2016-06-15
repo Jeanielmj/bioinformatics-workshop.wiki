@@ -15,7 +15,7 @@
     <li>[[Overview of RNA-seq Data Analysis]]</li>
     <li>[[Tools for RNA-seq analysis and Installation]]</li>
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
-    <li>[[Accessing Dataset]]</li>
+    <li>[[Dataset]]</li>
     <li>[[Quality Control of RNA-seq data]]</li>
   </ol>
   <li><strong>Module 3 </strong></li>
