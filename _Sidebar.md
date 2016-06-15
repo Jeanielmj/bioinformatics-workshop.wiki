@@ -8,7 +8,7 @@
     <li>[[Unix Bootcamp]]</li>
     <li>[[Introduction to Text Editor]]</li>
     <li>[[Version Control with Git]]</li>
-    <li>[[R Tutorial and Installation]]</li> 
+    <li>[[R and Rstudio Tutorial]]</li> 
   </ol>
   <li><strong>Module 2 **Getting Started**</strong></li>
   <ol start="i">
@@ -16,20 +16,21 @@
     <li>[[Tools for RNA-seq analysis and Installation]]</li>
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
     <li>[[Dataset]]</li>
-    <li>[[Quality Control of RNA-seq data]]</li>
+    <li>[[Pre-Alignment Quality Control]]</li>
+    <li>[[Indexing]]</li>
   </ol>
   <li><strong>Module 3 </strong></li>
   <ol start="i">
-    <li>[[Adapter Trim|Adapter-Trim]]</li>
-    <li>[[Alignment|Alignment]]</li>
-    <li>[[IGV|IGV-Tutorial]]</li>
-    <li>[[PostAlignment Visualization|PostAlignment-Visualization]]</li>
-    <li>[[PostAlignment QC|PostAlignment-QC]]</li>
+    <li>[[Adapter Trim]]</li>
+    <li>[[Alignment]]</li>
+    <li>[[Visualization tool: IGV]]</li>
+    <li>[[PostAlignment Visualization]]</li>
+    <li>[[PostAlignment QC]]</li>
   </ol>
   <li><strong>Module 4</strong></li>
   <ol start="i">  
-    <li>[[Expression|Expression]]</li>
-    <li>[[Differential Expression|Differential-Expression]]</li>
-    <li>[[DE Visualization|DE-Visualization]]</li>
+    <li>[[Expression]]</li>
+    <li>[[Differential Expression]]</li>
+    <li>[[DE Visualization]]</li>
   </ol>
 </ol>
