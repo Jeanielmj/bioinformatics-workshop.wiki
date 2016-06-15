@@ -131,6 +131,11 @@ Also, all but the final field in each feature line must contain a value; "empty"
 20  protein_coding  CDS 9891475 9891995 .   +   2   gene_id "ENSBTAG00000020601"; transcript_id "ENSBTAT00000027448"; gene_name "ZNF366";
 ```
 
+You can learn more about this format here:
+http://genome.ucsc.edu/FAQ/FAQformat#format4
+http://genome.ucsc.edu/FAQ/FAQformat#format3
+
+
 <br><br><br>
 
 
