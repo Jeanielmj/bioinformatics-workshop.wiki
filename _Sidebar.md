@@ -24,13 +24,13 @@
     <li>[[Adapter Trim]]</li>
     <li>[[Alignment]]</li>
     <li>[[Visualization tool: IGV]]</li>
-    <li>[[PostAlignment Visualization]]</li>
-    <li>[[PostAlignment QC]]</li>
+    <li>[[Post-Alignment Visualization]]</li>
+    <li>[[Post-Alignment Quality Control]]</li>
   </ol>
   <li><strong>Module 4</strong></li>
   <ol start="i">  
     <li>[[Expression]]</li>
     <li>[[Differential Expression]]</li>
-    <li>[[DE Visualization]]</li>
+    <li>[[Differential Expression Visualization]]</li>
   </ol>
 </ol>
