@@ -1,15 +1,8 @@
-Adapted by: Jeanie Lim
-
-**Source: http://swcarpentry.github.io/git-novice/**
-
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
-
-<br><br><br>
-
+## [[Version Control with Git|http://swcarpentry.github.io/git-novice/]]
 ## What is Git?
 Git is a version control system that lets you track who made changes to what when and has options for easily updating a shared or public version of your code on [[github.com|https://github.com/]]. 
 
-You will need an account at [[github.com|https://github.com/]] for parts of the Git lesson. Basic GitHub accounts are free. We encourage you to create a GitHub account if you don't have one already. Please consider what personal information you'd like to reveal. For example, you may want to review these [[instructions for keeping your email address private|https://help.github.com/articles/keeping-your-email-address-private/]] provided at GitHub.
+To start, you will need an account at [[github.com|https://github.com/]]. Basic GitHub accounts are free. We encourage you to create a GitHub account if you don't have one already. Please consider what personal information you'd like to reveal. For example, you may want to review these [[instructions for keeping your email address private|https://help.github.com/articles/keeping-your-email-address-private/]] provided at GitHub.
 
 ### Topics
 1. Automated Version Control
@@ -168,3 +161,4 @@ same commands to choose another editor or update your email address.
 ## Hosting
 
 
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a> by [[Software Carpentry|http://swcarpentry.github.io/git-novice/]].
