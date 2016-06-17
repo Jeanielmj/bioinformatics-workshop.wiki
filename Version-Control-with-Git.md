@@ -268,8 +268,8 @@ $ git commit -m "Start notes on Mars as a base"
 When we run `git commit`,
 Git takes everything we have told it to save by using `git add`
 and stores a copy permanently inside the special `.git` directory.
-This permanent copy is called a [commit](reference.html#commit)
-(or [revision](reference.html#revision)) and its short identifier is `f22b25e`
+This permanent copy is called a [commit](http://swcarpentry.github.io/git-novice/reference.html#commit)
+(or [revision](http://swcarpentry.github.io/git-novice/reference.html#revision)) and its short identifier is `f22b25e`
 (Your commit may have another identifier.)
 
 We use the `-m` flag (for "message")
@@ -281,7 +281,6 @@ so that we can write a longer message.
 [Good commit messages][commit-messages] start with a brief (<50 characters) summary of
 changes made in the commit.  If you want to go into more detail, add
 a blank line between the summary line and your additional notes.
-
 
 If we run `git status` now:
 
@@ -317,7 +316,7 @@ the commit's author,
 when it was created,
 and the log message Git was given when the commit was created.
 
-> ## Where Are My Changes? {.callout}
+> ## Where Are My Changes? 
 >
 > If we run `ls` at this point, we will still see just one file called `mars.txt`.
 > That's because Git saves information about files' history
@@ -325,7 +324,7 @@ and the log message Git was given when the commit was created.
 > so that our filesystem doesn't become cluttered
 > (and so that we can't accidentally edit or delete an old version).
 
-Now suppose Dracula adds more information to the file.
+Now suppose we want to add more information to the file.
 (Again, we'll edit with `nano` and then `cat` the file to show its contents;
 you may use a different editor, and don't need to `cat`.)
 
@@ -439,10 +438,10 @@ but *not* commit the work we're doing on the conclusion
 To allow for this,
 Git has a special *staging area*
 where it keeps track of things that have been added to
-the current [change set](reference.html#change-set)
+the current [change set](http://swcarpentry.github.io/git-novice/reference.html#change-set)
 but not yet committed.
 
-> ## Staging area {.callout}
+> ## Staging area 
 > If you think of Git as taking snapshots of changes over the life of a
 > project,
 > `git add` specifies *what* will go in a snapshot
@@ -461,7 +460,7 @@ but not yet committed.
 > or you might find yourself searching for "git undo commit" more
 > than you would like!
 
-![The Git Staging Area](fig/git-staging-area.svg)
+![The Git Staging Area](http://swcarpentry.github.io/git-novice/fig/git-staging-area.svg)
 
 Let's watch as our changes to a file move from our editor
 to the staging area
