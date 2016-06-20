@@ -15,6 +15,6 @@ We all have interacted with computer operating systems such as Windows and MacOS
 This workshop uses a bioinformatics cluster, which is a common way to do computationally intensive work, provided by Massachusetts Green High Performance Computing Cluster. 
 
 ---
-| [[Previous Section|               ]] | [[This Section|Introduction to the UNIX ]] | [[Next Section|Introduction to High Performance Computing Cluster]] |
+| [[Previous Section|               ]] | [[This Section|Introduction to UNIX ]] | [[Next Section|Introduction to High Performance Computing Cluster]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[                                 ]]| [[Introduction to the UNIX|Introduction to the UNIX]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]         |
+| [[                                 ]]| [[Introduction to UNIX|Introduction to UNIX]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]         |
