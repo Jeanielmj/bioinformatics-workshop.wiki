@@ -4,8 +4,8 @@ Git is a version control system that lets you track who made changes to what whe
 To start, you will need an account at [[github.com|https://github.com/]]. Basic GitHub accounts are free. We encourage you to create a GitHub account if you don't have one already. Please consider what personal information you'd like to reveal. For example, you may want to review these [[instructions for keeping your email address private|https://help.github.com/articles/keeping-your-email-address-private/]] provided at GitHub.
 
 ### Topics
-1. [Automated Version Control](Version Control with Git#Automated Version Control)
-2. [Setting Up Git](Version Control with Git#Setting Up Git)
+1. [Automated Version Control](Version-Control-with-Git#Automated-Version-Control)
+2. [Setting Up Git](Version-Control-with-Git#Setting-Up-Git)
 3. [Creating a Repository](Version Control with Git#Creating a Repository)
 4. [Tracking Changes](Version Control with Git#Tracking Changes)
 5. Exploring History
