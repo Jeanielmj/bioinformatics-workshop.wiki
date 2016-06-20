@@ -17,4 +17,4 @@ This workshop uses a bioinformatics cluster, which is a common way to do computa
 ---
 | [[Previous Section|               ]] | [[This Section|Introduction to UNIX ]] | [[Next Section|Introduction to High Performance Computing Cluster]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[                                 ]]| [[Introduction to UNIX|Introduction to UNIX]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]         |
+| [[                                 ]]| [[Introduction to UNIX|Introduction to UNIX]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]|
