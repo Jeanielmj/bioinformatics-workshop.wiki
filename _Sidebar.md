@@ -23,7 +23,7 @@
   <ol start="i">
     <li>[[Adapter Trim]]</li>
     <li>[[Alignment]]</li>
-    <li>[[Visualization tool: IGV]]</li>
+    <li>[[Visualization tool: Integrative Genome Viewer]]</li>
     <li>[[Post-Alignment Visualization]]</li>
     <li>[[Post-Alignment Quality Control]]</li>
   </ol>
