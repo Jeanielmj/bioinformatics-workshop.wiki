@@ -1,3 +1,0 @@
-| [[Previous Section|               ]] | [[This Section|Introduction to the UNIX ]] | [[Next Section|Introduction to High Performance Computing Cluster]] |
-|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[                                 ]]| [[Introduction to the UNIX|Introduction to the UNIX]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]         |
