@@ -32,18 +32,24 @@ The computer you are working on may be running on Windows, Mac OSX, or Linux. Ho
 * For Windows user [Source](https://mediatemple.net/community/products/dv/204404604/using-ssh-in-putty-)
 
 1. Download the installer: [PuTTy for Windows](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) (this link will send you to external site for latest version) The "putty.exe" download is good.
+
 2. Save the download to your C:\WINDOWS folder. 
+
 3. If you want to make a link to PuTTY on your desktop:
      * Open the C:\WINDOWS folder in Windows Explorer.
      * Right click on the putty.exe file and select Send To > Desktop
+
 4. Double-click on the putty.exe program or the desktop shortcut to launch the application.
+
 5. Enter your connection settings:
 
      ![PuTTY Configuration Windows](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PuTTYConfiguration.PNG)
       * Host Name: ghpcc06.umassrc.org
       * Port: 22 (leave as default)
       * Connection Type: SSH (leave as default)
+
 6. Click Open to start the SSH session.
+
 7. If this is your first time connecting to the server from this computer, you will see the following output. Accept the connection by clicking Yes.
 
      ![PuTTY Security Alert Windows](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PuttySecurityAlert.png)
@@ -67,8 +73,12 @@ The computer you are working on may be running on Windows, Mac OSX, or Linux. Ho
 
 You can begin typing commands at the prompt.
 
+###Trouble-shooting and resources for help
+* This [tutorial slides(http://wiki.umassrc.org/wiki/images/1/1a/SN_Intro_to_High_Performance_Computing_using_LSF_%28120_mins%29.pptx) provides comprehensive introduction to the use of MGHPCC.
 
-##Download and Install SSH Secure Shell: Secure File Transfer Client for Windows
+* For more information on MGHPCC, visit [MGHPCC wiki page](http://wiki.umassrc.org/wiki/index.php/Main_Page) 
+
+### (do we need this?) Download and Install SSH Secure Shell: Secure File Transfer Client for Windows
 
 The SSH Secure Shell: Secure File Transfer software provides:
 
@@ -86,14 +96,4 @@ The SSH Secure Shell: Secure File Transfer software provides:
 
 [Source 1](http://www.ohlone.edu/org/webcenter/sftptutorial/windowssftp-using.html#launch)
 [Source 2](https://sils.unc.edu/it-services/servers/using-ssh)
-
-> This [tutorial slides](http://wiki.umassrc.org/wiki/images/1/1a/SN_Intro_to_High_Performance_Computing_using_LSF_%28120_mins%29.pptx) provides comprehensive introduction to the use of MGHPCC.
-
-###Disconnecting
-
-###Trouble-shooting and resources for help
-
-
-
-
-For more information, visit [MGHPCC wiki page](http://wiki.umassrc.org/wiki/index.php/Main_Page)  
+ 
