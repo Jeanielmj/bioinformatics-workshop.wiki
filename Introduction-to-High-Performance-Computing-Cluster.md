@@ -78,6 +78,13 @@ You can begin typing commands at the prompt.
 
 * For more information on MGHPCC, visit [MGHPCC wiki page](http://wiki.umassrc.org/wiki/index.php/Main_Page) 
 
+---
+
+| [[Previous Section|Introduction to UNIX]] | [[This Section|Introduction to High Performance Computing Cluster]] | [[Next Section|Unix Bootcamp]] |
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[Introduction to UNIX|Introduction to UNIX]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]| [[Unix Bootcamp|Unix Bootcamp]]         |
+
+---
 ### (do we need this?) Download and Install SSH Secure Shell: Secure File Transfer Client for Windows
 
 The SSH Secure Shell: Secure File Transfer software provides:
