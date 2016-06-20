@@ -5,9 +5,9 @@ To start, you will need an account at [[github.com|https://github.com/]]. Basic 
 
 ### Topics
 1. [Automated Version Control](Version Control with Git#Automated Version Control)
-2. Setting Up Git
-3. Creating a Repository
-4. Tracking Changes
+2. [Setting Up Git](Version Control with Git#Setting Up Git)
+3. [Creating a Repository](Version Control with Git#Creating a Repository)
+4. [Tracking Changes](Version Control with Git#Tracking Changes)
 5. Exploring History
 6. Ignoring Things
 7. Remotes in GitHub
