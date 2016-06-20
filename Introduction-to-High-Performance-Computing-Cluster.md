@@ -1,20 +1,23 @@
-###Massachusetts Green High Performance Computing Center
+## What is High-Performance Computing (HPC)? 
+Definition from [insidehpc.org](http://insidehpc.com/hpc-basic-training/what-is-hpc/)
 
-MGHPCC is a shared high computing cluster housed at the MGHPCC facility in Holyoke. This computational infrastructure is an initiative by the University of Massachusetts, Boston University, Harvard University, MIT, Northeastern University and the Commonwealth of Massachusetts to deliver a world-class computational infrastructure to the research and academic community, indispensable in the increasingly data-rich environment of modern science.
-    
-To learn more about MGHPCC, visit [mghpcc.org](http://www.mghpcc.org/)
+> High Performance Computing most generally refers to the practice of aggregating computing power in a way that delivers much higher performance than one could get out of a typical desktop computer or workstation in order to solve large problems in science, engineering, or business.
 
-###Introduction to High Performance Computing Cluster (HPCC) 
+Note: HPC can either refer to “high performance computing” or “high performance computer.” It’s usually pretty clear from the context which sense is being used.
 
 A high performance computer is built from many ordinary computers connected together with a network and centrally coordinated by some special software. Because the computers are usually physically very close together, the common term for a high performance computer today is a [_cluster_](http://insidehpc.com/hpc101/intro-to-hpc-whats-a-cluster/).
 
-[Computer cluster at ____ : The cluster is a stack of "rack mount" servers a bit like pizza boxes](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/ComputerCluster.jpg)
+A helpful way to understand what high performance computers are is to think about the what’s in them. You have all of the elements you’d find on your desktop — processors, memory, disk, operating system — just more of them. High performance computers of interest to small and medium-sized businesses today are really clusters of computers. Each individual computer in a commonly configured small cluster has between one and four processors, and today’s processors typically have from two to four cores. HPC people often refer to the individual computers in a cluster as nodes. A cluster of interest to a small business could have as few as four nodes, or 16 cores. A common cluster size in many businesses is between 16 and 64 nodes, or from 64 to 256 cores.
+The point of having a high performance computer is so that the individual nodes can work together to solve a problem larger than any one computer can easily solve. And, just like people, the nodes need to be able to talk to one another in order to work meaningfully together. Of course computers talk to each other over networks, and there are a variety of computer network (or interconnect) options available for business cluster.
 
-####Add more on computer cluster???? Structure of a cluster
+## Massachusetts Green High Performance Computing Cluster
 
+MGHPCC is a shared high computing cluster housed at the MGHPCC facility in Holyoke. This computational infrastructure is an initiative by the University of Massachusetts, Boston University, Harvard University, MIT, Northeastern University and the Commonwealth of Massachusetts to deliver a world-class computational infrastructure to the research and academic community, indispensable in the increasingly data-rich environment of modern science.
+    
+To learn more about MGHPCC, visit [mghpcc.org](http://www.mghpcc.org/). 
 
 ###Connecting to the Cluster
-To connect to the cluster, you will need a computer with access to the internet, command line terminal application (eg. `Terminal` on a Mac, `putty` on Windows, etc.), and a MGHPCC account. A MGHPCC account has been set up for you, with username and password ___. 
+To connect to the cluster, you will need a computer with access to the internet, command line terminal application (eg. `Terminal` on a Mac, `putty` on Windows, etc.), and a MGHPCC account. A MGHPCC account has been set up for you, with username and password provided at ??. 
 
 The computer you are working on may be running on Windows, Mac OSX, or Linux. However, the computer cluster at MGHPCC are Linux machines. You are going to remotely log into the compute cluster from the command line using the terminal application on your computer.
 
@@ -83,9 +86,8 @@ The SSH Secure Shell: Secure File Transfer software provides:
 
 [Source 1](http://www.ohlone.edu/org/webcenter/sftptutorial/windowssftp-using.html#launch)
 [Source 2](https://sils.unc.edu/it-services/servers/using-ssh)
-###Login Information
 
-###Transferring Files to/from the cluster: Cygwin for Windoes?
+> This [tutorial slides](http://wiki.umassrc.org/wiki/images/1/1a/SN_Intro_to_High_Performance_Computing_using_LSF_%28120_mins%29.pptx) provides comprehensive introduction to the use of MGHPCC.
 
 ###Disconnecting
 
