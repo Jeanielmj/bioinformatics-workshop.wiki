@@ -3,7 +3,7 @@
 <ol start="1">
   <li><strong>Module 1 **Setting Up**</strong></li>
   <ol start="i">
-    <li>[[Introduction to the UNIX Operating System]]</li>
+    <li>[[Introduction to UNIX]]</li>
     <li>[[Introduction to High Performance Computing Cluster]]</li>
     <li>[[Unix Bootcamp]]</li>
     <li>[[Introduction to Text Editor]]</li>
