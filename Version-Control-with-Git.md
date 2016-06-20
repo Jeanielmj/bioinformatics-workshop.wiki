@@ -1,11 +1,10 @@
-## [[Version Control with Git|http://swcarpentry.github.io/git-novice/]]
 ## What is Git?
 Git is a version control system that lets you track who made changes to what when and has options for easily updating a shared or public version of your code on [[github.com|https://github.com/]]. 
 
 To start, you will need an account at [[github.com|https://github.com/]]. Basic GitHub accounts are free. We encourage you to create a GitHub account if you don't have one already. Please consider what personal information you'd like to reveal. For example, you may want to review these [[instructions for keeping your email address private|https://help.github.com/articles/keeping-your-email-address-private/]] provided at GitHub.
 
 ### Topics
-1. Automated Version Control
+1. [Automated Version Control](Version Control with Git#Automated Version Control)
 2. Setting Up Git
 3. Creating a Repository
 4. Tracking Changes
