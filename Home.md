@@ -23,10 +23,10 @@ Workshop Objective: This 2-day workshop aims to provide an introduction to the  
 ####Day 1
 | Time       |                                               | Note         |
 |:-----------|----------------------------------------------:|:------------:|
-| 9:00 AM    | TBA                                           |               
-| 9:30 AM    | TBA                                           |        
-| 10:30 AM   | TBA                                           |          
-| 12:00 Noon | Lunch Break                                   |          
+| 9:00 AM    | HPC and set up                                |               
+| 10:00 AM   | Unix Shell                                    |        
+| 1:00 PM    | Lunch Break                                   |          
+| 2:00 PM    | TBA                                           |          
 | 1:00 PM    | TBA                                           |        
 | 2:30 PM    | TBA                                           | 
 | 4:00 pm    | Questions and Feedback                        |
