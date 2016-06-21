@@ -5,7 +5,7 @@
   <ol start="i">
     <li>[[Introduction to UNIX]]</li>
     <li>[[Introduction to High Performance Computing Cluster]]</li>
-    <li>[[Unix Bootcamp]]</li>
+    <li>[[The Unix Shell]]</li>
     <li>[[Version Control with Git]]</li>
     <li>[[R and Rstudio Tutorial]]</li> 
   </ol>
