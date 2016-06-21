@@ -11,7 +11,7 @@ Use of the shell is fundamental to using a wide range of other powerful tools
 and computing resources (including "high-performance computing" supercomputers).
 These lessons will start you on a path towards using these resources effectively.
 
-> ## Prerequisites
+> #### Prerequisites
 >
 > This lesson guides you through the basics of file systems and the
 > shell.  If you have stored files on a computer at all and recognize
@@ -22,7 +22,8 @@ These lessons will start you on a path towards using these resources effectively
 > searching for files with `grep` and `find`, and writing simple loops
 > and scripts, you probably won't learn much from this lesson.
 
-> ## Getting ready
+
+> #### Getting ready
 >
 > You need to download some files to follow this lesson:
 > 
@@ -36,9 +37,8 @@ These lessons will start you on a path towards using these resources effectively
 >
 > In the lesson, you will find out how to access the data in this folder.  
 
-The tutorial assumes a Linux environment, so you need to set up your computer to the right environment. If you're on MAC OS or Linux, you should be all set to proceed to the topics section. If you're on windows, note that instead of: 
-* `pwd`, you should use `echo %cd%` or simply `cd`
-* `ls`, you should use `dir` which stands for _directory_
+The rest of the tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
+connected to a remote Unix machine at MGHPCC.
 
 ## Topics
 1.  [Introducing the Shell](http://swcarpentry.github.io//shell-novice/00-intro.html)
