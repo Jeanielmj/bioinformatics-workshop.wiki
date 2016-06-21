@@ -22,6 +22,8 @@ These lessons will start you on a path towards using these resources effectively
 > searching for files with `grep` and `find`, and writing simple loops
 > and scripts, you probably won't learn much from this lesson.
 
+The rest of the tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
+connected to a remote Unix machine at MGHPCC.
 
 > #### Getting ready
 >
@@ -37,8 +39,7 @@ These lessons will start you on a path towards using these resources effectively
 >
 > In the lesson, you will find out how to access the data in this folder.  
 
-The rest of the tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
-connected to a remote Unix machine at MGHPCC.
+
 
 ## Topics
 1.  [Introducing the Shell](http://swcarpentry.github.io//shell-novice/00-intro.html)
