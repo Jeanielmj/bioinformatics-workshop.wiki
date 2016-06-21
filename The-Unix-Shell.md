@@ -22,8 +22,8 @@ These lessons will start you on a path towards using these resources effectively
 > searching for files with `grep` and `find`, and writing simple loops
 > and scripts, you probably won't learn much from this lesson.
 
-The rest of the tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
-connected to a remote Unix machine at MGHPCC.
+**The rest of the tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
+connected to a remote Unix machine at MGHPCC.**
 
 > #### Getting ready
 >
