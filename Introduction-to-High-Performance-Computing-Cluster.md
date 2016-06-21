@@ -85,22 +85,6 @@ You can begin typing commands at the prompt.
 | [[Introduction to UNIX|Introduction to UNIX]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]| [[Unix Bootcamp|Unix Bootcamp]]         |
 
 ---
-### (do we need this?) Download and Install SSH Secure Shell: Secure File Transfer Client for Windows
-
-The SSH Secure Shell: Secure File Transfer software provides:
-
-* Protection for all passwords and data
-* Fully integrated secure file transfer and file copying
-* A windows-like graphical user interface
-
-1. Download SSH Secure Shell: [SSHSecureShellClient-3.2.9.exe](http://ce.uml.edu/SSH3.2.9.exe) [Source](http://ce.uml.edu/ssh.htm)
-2. Save the installer to your computer's hard drive (make sure you know which directory you put the installation file in)
-(Recommendation: Save the installer to your C:\WINDOWS folder).
-3. Go to the directory where you saved the installation file (the filename is: SSHSecureShellClient-3.2.9.exe)
-4. Double-click on the installation file to begin the installation process
-5. Follow the prompts to complete the installation
-6. The installation process adds a new program group called "SSH Secure Shell" to your Windows "Start > Programs" menu. There are 2 different programs included with the SSH Secure Shell client. You will use **only** the "Secure File Transfer Client".
-
 [Source 1](http://www.ohlone.edu/org/webcenter/sftptutorial/windowssftp-using.html#launch)
 [Source 2](https://sils.unc.edu/it-services/servers/using-ssh)
  
