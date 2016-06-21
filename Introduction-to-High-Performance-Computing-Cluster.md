@@ -74,15 +74,15 @@ The computer you are working on may be running on Windows, Mac OSX, or Linux. Ho
 You can begin typing commands at the prompt.
 
 ###Trouble-shooting and resources for help
-* This [tutorial slides(http://wiki.umassrc.org/wiki/images/1/1a/SN_Intro_to_High_Performance_Computing_using_LSF_%28120_mins%29.pptx) provides comprehensive introduction to the use of MGHPCC.
+* This [tutorial slides](http://wiki.umassrc.org/wiki/images/1/1a/SN_Intro_to_High_Performance_Computing_using_LSF_%28120_mins%29.pptx) provides comprehensive introduction to the use of MGHPCC.
 
 * For more information on MGHPCC, visit [MGHPCC wiki page](http://wiki.umassrc.org/wiki/index.php/Main_Page) 
 
 ---
 
-| [[Previous Section|Introduction to UNIX]] | [[This Section|Introduction to High Performance Computing Cluster]] | [[Next Section|Unix Bootcamp]] |
+| [[Previous Section|Introduction to UNIX]] | [[This Section|Introduction to High Performance Computing Cluster]] | [[Next Section|The Unix Shell]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[Introduction to UNIX|Introduction to UNIX]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]| [[Unix Bootcamp|Unix Bootcamp]]         |
+| [[Introduction to UNIX|Introduction to UNIX]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]| [[The Unix Shell|The Unix Shell]]         |
 
 ---
 [Source 1](http://www.ohlone.edu/org/webcenter/sftptutorial/windowssftp-using.html#launch)
