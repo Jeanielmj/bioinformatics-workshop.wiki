@@ -1,7 +1,7 @@
 [[Miscellaneous]]
 #Table of Contents
 <ol start="1">
-  <li><strong>Module 1 **Setting Up**</strong></li>
+  <li><strong>Module 0 **Setting Up**</strong></li>
   <ol start="i">
     <li>[[Introduction to UNIX]]</li>
     <li>[[Introduction to High Performance Computing Cluster]]</li>
@@ -9,7 +9,7 @@
     <li>[[Version Control with Git]]</li>
     <li>[[R and Rstudio Tutorial]]</li> 
   </ol>
-  <li><strong>Module 2 **Getting Started**</strong></li>
+  <li><strong>Module 1 **Getting Started**</strong></li>
   <ol start="i">
     <li>[[Introduction to RNA-seq]]</li>
     <li>[[Tools for RNA-seq Data analysis and Installation]]</li>
@@ -18,7 +18,7 @@
     <li>[[Pre-Alignment Quality Control]]</li>
     <li>[[Indexing]]</li>
   </ol>
-  <li><strong>Module 3 </strong></li>
+  <li><strong>Module 2 </strong></li>
   <ol start="i">
     <li>[[Adapter Trim]]</li>
     <li>[[Alignment]]</li>
@@ -26,7 +26,7 @@
     <li>[[Post-Alignment Visualization]]</li>
     <li>[[Post-Alignment Quality Control]]</li>
   </ol>
-  <li><strong>Module 4</strong></li>
+  <li><strong>Module 3</strong></li>
   <ol start="i">  
     <li>[[Expression]]</li>
     <li>[[Differential Expression]]</li>
