@@ -33,6 +33,6 @@ In this tutorial, we address most of the major analysis steps for a typical RNA-
 * [[Next Generation Sequencing (NGS)/RNA Wikibooks|https://en.wikibooks.org/wiki/Next_Generation_Sequencing_(NGS)/RNA#Typical_workflow]]
 * [[RNA-seqlopedia|http://rnaseq.uoregon.edu/#analysis]]
 * [[bioinformatics UCDavis|http://bioinformatics.ucdavis.edu/docs/2014-september-workshop/_downloads/Thursday_MB_RNASeq_Intro.pdf]]
-* [[Count-based differential expression analysis of RNA sequencing data using R and Bioconductor|http://www.nature.com/nprot/journal/v8/n9/full/nprot.2013.099.html]]
-* Conesa et al. (2016) ["A survey of best practices for RNA-seq data analysis"](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)]
+* Anders et al. (2013) [[Count-based differential expression analysis of RNA sequencing data using R and Bioconductor|http://www.nature.com/nprot/journal/v8/n9/full/nprot.2013.099.html]]
+* Conesa et al. (2016) [A survey of best practices for RNA-seq data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
 
