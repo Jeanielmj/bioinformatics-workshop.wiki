@@ -4,18 +4,21 @@ Welcome to the bioinformatic workshop on RNA-seq.
 This page contains the materials and links to materials that you will need to complete the workshop.
 
 ###General Information
+Workshop Objective: This 2-day workshop aims to provide an introduction to the RNA-seq data analysis and demonstrate the use of popular RNA-seq analysis packages. **maybe...Elaborate on tutorial designs .... and materials covered?**
 
-Workshop Objective: This 2-day workshop aims to provide an introduction to the  RNA-seq data analysis and demonstrate the use of popular RNA-seq analysis packages. 
+Learning outcomes of this workshop:
+* Understand major analysis components for a typical RNA-seq experiment
+* Develop skills to evaluate and utilize resources on the internet for specific analysis of RNA-seq data
+* Design and devise RNA-seq analysis workflow based on the need of specific RNA-seq experiment
+* Implement current standards/ software to conduct a specific RNA-seq data analysis
 
-**Elaborate on tutorial designs .... and materials covered.**
-
-Learning objectives of this workshop:
-* Provide a working example of RNA-seq data analysis pipeline based on Tuxedo protocol (Trapnell et al. 2012)
-* Get familiar with command-line based softwares
-* Get familiar with major file formats (inputs and outputs)
-* Perform analysis steps with HPC
-* Get familiar with gene expression estimates
-* Get help and resources outside of this course
+By the end of the workshop, you will have acquired the following skills:
+* Perform a working example of RNA-seq data analysis pipeline based on Tuxedo protocol (Trapnell et al. 2012)
+* Familiarity with command-line based software 
+* Familiarity with major file formats (inputs and outputs)
+* Perform analysis steps on virtual machines (i.e MGHPCC)
+* Familiarity with gene expression estimates
+* Familiarity with bioinformatics resources on the internet
  
 **Who:** Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq data. 
 
@@ -35,8 +38,8 @@ Learning objectives of this workshop:
 | Time       |                                               | Note         |
 |:-----------|----------------------------------------------:|:------------:|
 | 9:00 AM    | HPC and set up                                |               
-| 10:00 AM   | Unix Shell                                    |        
-| 1:00 PM    | Lunch Break                                   |          
+| 10:30 AM   | Unix Shell                                    |        
+| 1:30 PM    | Lunch Break                                   |          
 | 2:00 PM    | TBA                                           |          
 | 1:00 PM    | TBA                                           |        
 | 2:30 PM    | TBA                                           | 
