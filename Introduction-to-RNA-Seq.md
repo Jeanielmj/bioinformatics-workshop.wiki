@@ -23,10 +23,6 @@ In this tutorial, we address most of the major analysis steps for a typical RNA-
 RNA-Seq Data Analysis Flowchart
 ([Source](https://raw.githubusercontent.com/wiki/griffithlab/rnaseq_tutorial/Images/RNA-seq_Flowchart2.png))
 
-
-![TuxedoProtocol](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/TuxedoProtocol.jpg)
-([Source](http://www.rna-seqblog.com/the-best-rna-seq-analysis-interface-depends-on-your-persective/))
-
 ### Outline of RNA-seq data analysis workflow in this tutorial
 ##### i. Initial processing of sequencing reads (Module 1)
 1. [Demultiplex by index or barcode](http://rnaseq.uoregon.edu/#analysis-demultiplexing)
