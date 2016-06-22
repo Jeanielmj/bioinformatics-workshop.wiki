@@ -12,7 +12,7 @@
   <li><strong>Module 1 **Getting Started**</strong></li>
   <ol start="i">
     <li>[[Introduction to RNA-seq]]</li>
-    <li>[[Tools for RNA-seq Data analysis and Installation]]</li>
+    <li>[[Tools for RNA-seq Data Analysis]]</li>
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
     <li>[[Dataset]]</li>
     <li>[[Pre-Alignment Quality Control]]</li>
