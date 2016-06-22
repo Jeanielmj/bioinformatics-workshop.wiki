@@ -1,0 +1,84 @@
+![Preprocessing Flowchart](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PreprocessingFlowchart2.jpg)
+
+Most people are interested in the identities of the transcripts they assemble or identify as differentially expressed or alternatively spliced. Annotations connect novel RNA-seq data with biological information about the same (or homolgous) transcripts derived from other studies. For example, it is important to identify gene families or known pathways that respond transcriptionally to specific experimental treatments. Also, RNA-seq data derived from eukaryotic organisms may contain reads from other species (parasites, for example), and one would want to know about this.
+
+In the event that a reference genome is available, annotation is relatively straightforward. Genomic coordinates from the reference genome are normally associated with various forms of annotation information through databases such as genome browsers. Given mapping coordinates from an alignment, for example, it is possible to extract the corresponding information from such databases.
+
+###The purpose of gene annotations (gtf file)
+
+When running the TopHat/Cufflinks/CuffDiff pipeline, known gene/transcript annotations are used for several purposes:
+* During the TopHat alignment step, annotations may be provided as a .gtf file using the '-G' option.  TopHat will align reads against the transcriptome first followed by the reference genome.
+* During the TopHat alignment step, a junctions database will be assembled from the transcripts in your .gtf file.  TopHat will align reads that do not map within an exon against this junctions database to identify spliced read alignments.  If an alignment still can not be found it will attempt to determine if the read corresponds to a novel exon-exon junction.
+* During the Cufflinks step, a .gtf file can be used to specify the transcript models to estimate expression estimates for using the '-G' option (not the same as the -G option for TopHat mentioned above).  This mode of Cufflinks will give you one expression estimate for each of the transcripts in your .gtf file giving you a 'microarray like' expression result.
+* During the Cufflinks step, a .gtf file can be used to 'guide' the assembly of novel transcripts (using the '-g' option).  Instead of assuming the known transcript models are correct, they are used as a guide and the resulting expression estimates will correspond to both known and novel/predicted transcripts.
+* During the Cuffdiff step, a .gtf file is used to determine the transcripts that will be examined for differential expression.  These may be known transcripts that you download from a public source or a .gtf of transcripts predicted by Cufflinks from the read data.
+	
+###Sources for obtaining gene annotation files formatted for TopHat/Cufflinks/Cuffdiff
+
+There are many possible sources of .gtf gene/transcript annotation files.  For example, from Ensembl, UCSC, RefSeq, etc.  Three options and related instructions for obtaining the gene annotation files are provided below.
+	
+####I. ILLUMINA IGENOMES.  
+Formatted specifically for use with TopHat Cuffinks.  Based on UCSC, Refseq/NCBI, or Ensembl annotations.  Available for many species.  Bowtie indexed reference genome files are pre-computed for your convenience.  Download here:
+http://cole-trapnell-lab.github.io/cufflinks//igenome_table/index.html
+
+  * Use wget (or similar) to download the Homo_sapiens_Ensembl_GRCh37.tar.gz file 
+  * This is found under Homo sapiens -> Ensembl -> GRCh37
+  * unzip/untar
+  * Individual chromosome fasta sequence files can be in Homo_sapiens/Ensembl/GRCh37/Sequence/Chromosomes/
+  * GTF file can be found in Homo_sapiens/Ensembl/GRCh37/Annotation/Genes/genes.gtf
+
+Note, the Igenomes file is huge and contains many files (including archived versions) that you likely do not need. After download of the tar file, one space-saving solution is to perform only a selective unarchive. For example:
+
+```
+#cd /workspace/rnaseq/refs/hg19/
+#wget ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/Ensembl/GRCh37/Homo_sapiens_Ensembl_GRCh37.tar.gz
+#tar --exclude='Homo_sapiens/Ensembl/GRCh37/Annotation/Archives/archive-2010*' --exclude='Homo_sapiens/Ensembl/GRCh37/Annotation/Archives/archive-2011*' --exclude='Homo_sapiens/Ensembl/GRCh37/Annotation/Archives/archive-2012*' --exclude='Homo_sapiens/Ensembl/GRCh37/Annotation/Archives/archive-2013*' --exclude='Homo_sapiens/Ensembl/GRCh37/Sequence/BWAIndex' --exclude='Homo_sapiens/Ensembl/GRCh37/Sequence/BowtieIndex' --exclude='Homo_sapiens/Ensembl/GRCh37/Sequence/AbundantSequences' -zxvf Homo_sapiens_Ensembl_GRCh37.tar.gz
+```
+
+Then, the files you would need for the workflow presented in this tutorial would be:
+
+* GTF file: Homo_sapiens/Ensembl/GRCh37/Annotation/Genes/genes.gtf
+* Reference genome (combined): Homo_sapiens/Ensembl/GRCh37/Sequence/WholeGenomeFasta/genome.fa
+* Reference genome (individual): Homo_sapiens/Ensembl/GRCh37/Sequence/Chromosomes/*.fa
+* Bowtie2 index: Homo_sapiens/Ensembl/GRCh37/Sequence/Bowtie2Index/genome.*
+	
+####II. ENSEMBL FTP SITE  
+Based on Ensembl annotations only.  Available for many species.
+http://useast.ensembl.org/info/data/ftp/index.html
+	
+####III. UCSC TABLE BROWSER  
+Based on UCSC annotations or several other possible annotation sources collected by UCSC. You might chose this option if you want to have a lot of flexibility in the annotations you obtain.  e.g. to grab only the transcripts from chromosome 22 as in the following example:
+  * Open the following in your browser: http://genome.ucsc.edu/
+  * Click 'Tables' at the top of the page.
+  * Select 'Mammal', 'Human', and 'Feb. 2009 (GRCh37/hg19)' from the first row of drop down menus.
+  * Select 'Genes and Gene Prediction Tracks' and 'UCSC Genes' from the second row of drop down menus.
+    To limit your selection to only chromosome 22, select the 'position' option beside 'region', enter 'chr22' in the 'position' box.
+  * Select 'GTF - gene transfer format' for output format and enter 'UCSC_Genes.gtf' for output file.
+  * Hit the 'get output' button and save the file.  Make note of its location
+	
+In addition to the .gtf file you may find uses for some extra files providing alternatively formatted or additional information on the same transcripts.  For example:
+How to get a Gene bed file:
+  * Change the output format to 'BED - browser extensible data'.
+  * Change the output file to 'UCSC_Genes.bed', and hit the 'get output' button.
+  * Make sure 'Whole Gene' is selected, hit the 'get BED' button, and save the file.
+	
+How to get an Exon bed file:  
+  * Go back one page in your browser and change the output file to 'UCSC_Exons.bed', the hit the 'get output' button again.  
+  * Select 'Exons plus', enter 0 in the adjacent box, hit the 'get BED' button, and save the file.  
+	
+How to get gene symbols and descriptions for all UCSC genes:  
+  * Again go back one page in your browser and change the 'output format' to 'selected fields from primary and related tables'.  
+  * Change the output file to 'UCSC_Names.txt', and hit the 'get output' button.  
+  * Make sure 'chrom' is selected near the top of the page.  
+  * Under 'Linked Tables' make sure 'kgXref' is selected, and then hit 'Allow Selection From Checked Tables'.  This will link the table and give you access to its fields.  
+  * Under 'hg19.kgXref fields' select: 'kgID', 'geneSymbol', 'description'.  
+  * Hit the 'get output' button and save the file.  
+	
+To get annotations for the whole genome, make sure 'genome' is selected beside 'region'.
+By default, the files downloaded above will be compressed.  To decompress, use 'gunzip filename' in linux.
+	
+Important note on chromosome naming conventions:  
+In order for your TopHat/Cufflinks analysis to work, the chromosome names in you .gtf file *must match* those in your reference genome (i.e. your reference genome fasta file).  If you get a Cufflinks result where all transcripts have an expression value of 0, you may have overlooked this.  Unfortunately, Ensembl, NCBI, and UCSC can not agree on how to name the chromosomes in many species, so this problem may come up often.  You can avoid this by getting a complete reference genome and gene annotation package from the Illumina iGenomes project mentioned above.
+	
+Important note on reference genome builds:  
+Your annotations must correspond to the same reference genome build as your reference genome fasta file.  e.g. both correspond to UCSC human build 'hg18', NCBI human build '37', etc..  Even if both your reference genome and annotations are from UCSC or Ensembl they could still correspond to different versions of that genome.  This would cause problems in any RNA-seq pipeline.
