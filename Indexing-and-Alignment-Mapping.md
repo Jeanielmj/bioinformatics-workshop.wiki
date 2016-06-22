@@ -17,7 +17,7 @@ The general objective when mapping or aligning a collection of sequencing reads 
 
 There is no short supply of short read aligners. [Fonseca et al. 2012](http://bioinformatics.oxfordjournals.org/content/28/24/3169.long) maintain an updated, near-comprehensive database of aligners [here](http://wwwdev.ebi.ac.uk/fg/hts_mappers/).
 Keep in mind that using alignment software generally requires two basic steps. First, the reference genome or transcriptome (generally in ".fasta" format) is converted to an indexed "reference" by the software in order to allow fast read mapping, which is the second step. 
-
+The resulted output files are in SAM/BAM format.
 
 ### Step1a: Creating Bowtie2 genome index 
  
@@ -25,6 +25,7 @@ In this first step, bowtie2 will build an index from a set of DNA sequences in f
 Bowtie2 is a fast and efficient short read aligner because it uses an econominal data structure (FM index) to store the reference genome sequence, which can be searched rapidly. 
 
 Tophat2 requires the reference **.fa** file in the same directory of Bowtie2 indexes.  
+
 Move **hg19_chr19.fa** to **index_chr19/**.  
 
 ```bash
@@ -44,6 +45,7 @@ bowtie2-build ../index_chr19/hg19_chr19.fa ../index_chr19/hg19_chr19
 In this step, we provide Tophat2 a reference file of known transcripts or junctions (**.gtf**, general transfer format).  
 In order to align the reads to known transcripts, Bowtie2 creates an index (also with multiple files) to transcriptome sequences.  
 In case multiple Tophat2 runs are planned with the same transcriptome, the first run must include **–G/--GTF** together with **–transcriptome-index** option to create transcriptome index files.  
+
 **–G** is not necessary for subsequent runs.  
   
 ```bash
