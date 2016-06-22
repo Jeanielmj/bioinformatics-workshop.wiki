@@ -22,6 +22,7 @@
   <ol start="i">
     <li>[[Adapter Trim]]</li>
     <li>[[Indexing and Alignment Mapping]]</li>
+    <li>[[Estimating Transcript Abundance]]</li>
     <li>[[Visualization tool: Integrative Genome Viewer]]</li>
     <li>[[Post-Alignment Visualization]]</li>
     <li>[[Post-Alignment Quality Control]]</li>
