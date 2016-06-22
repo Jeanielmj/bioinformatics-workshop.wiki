@@ -28,6 +28,7 @@ To generalize an RNA-seq study usually constitutes initial filtering of sequenci
 The focus of this workshop is to outline current standards and resources for the bioinformatics analysis of RNA-seq data.
 In this tutorial, we address most of the major analysis steps for a typical RNA-seq experiment, which involve quality control, read alignment with a reference genome, obtaining metrics for gene and transcript expression, and approaches for detecting differential gene expression.
 
+![RNA-Seq Data Analysis Flowchart](https://raw.githubusercontent.com/wiki/griffithlab/rnaseq_tutorial/Images/RNA-seq_Flowchart2.png) [[source||https://raw.githubusercontent.com/wiki/griffithlab/rnaseq_tutorial/Images/RNA-seq_Flowchart2.png]]
 
 ### References: 
 * [[Next Generation Sequencing (NGS)/RNA Wikibooks|https://en.wikibooks.org/wiki/Next_Generation_Sequencing_(NGS)/RNA#Typical_workflow]]
