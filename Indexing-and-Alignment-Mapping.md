@@ -17,7 +17,8 @@ The general objective when mapping or aligning a collection of sequencing reads 
 
 There is no short supply of short read aligners. [Fonseca et al. 2012](http://bioinformatics.oxfordjournals.org/content/28/24/3169.long) maintain an updated, near-comprehensive database of aligners [here](http://wwwdev.ebi.ac.uk/fg/hts_mappers/).
 Keep in mind that using alignment software generally requires two basic steps. First, the reference genome or transcriptome (generally in ".fasta" format) is converted to an indexed "reference" by the software in order to allow fast read mapping, which is the second step. 
-The resulted output files are in SAM/BAM format.
+
+The results of short read alignments are very commonly summarized and output in the form of SAM files, or BAM files (the compressed, binary equivalent of SAM). These files should contain all of the information you need for downstream analyses such as annotation, transcript abundance comparisons, and polymorphism detection. 
 
 ### Step1a: Creating Bowtie2 genome index 
  
