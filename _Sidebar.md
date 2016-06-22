@@ -17,12 +17,11 @@
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
     <li>[[Dataset]]</li>
     <li>[[Pre-Alignment Quality Control]]</li>
-    <li>[[Indexing]]</li>
   </ol>
   <li><strong>Module 2 </strong></li>
   <ol start="i">
     <li>[[Adapter Trim]]</li>
-    <li>[[Alignment]]</li>
+    <li>[[Indexing and Alignment Mapping]]</li>
     <li>[[Visualization tool: Integrative Genome Viewer]]</li>
     <li>[[Post-Alignment Visualization]]</li>
     <li>[[Post-Alignment Quality Control]]</li>
