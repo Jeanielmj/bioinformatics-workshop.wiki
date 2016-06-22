@@ -1,5 +1,7 @@
+**Preprocessing Flowchart**
+
 ![Preprocessing Flowchart](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PreprocessingFlowchart2.jpg)
-Preprocessing Flowchart
+
 
 ## [Aligning RNA-seq reads to a reference](http://rnaseq.uoregon.edu/#analysis-aligning-reads-to-a-reference)	
 
