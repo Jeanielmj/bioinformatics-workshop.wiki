@@ -1,11 +1,13 @@
-#Welcome to the Bioinformatics Workshop wiki!
+## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis with HPC
+
+Welcome to the bioinformatic workshop on RNA-seq. 
+This page contains the materials and links to materials that you will need to complete the workshop.
 
 ###General Information
 
 Workshop Objective: This 2-day workshop aims to provide an introduction to the  RNA-seq data analysis and demonstrate the use of popular RNA-seq analysis packages. 
 **Elaborate on tutorial designs .... and materials covered.**
  
-
 **Who:** Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq data. 
 
 **Where:**
