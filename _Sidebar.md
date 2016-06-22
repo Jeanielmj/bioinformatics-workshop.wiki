@@ -23,9 +23,9 @@
     <li>[[Adapter Trim]]</li>
     <li>[[Indexing and Alignment Mapping]]</li>
     <li>[[Estimating Transcript Abundance]]</li>
+    <li>[[Post-Alignment Quality Control]]</li>
     <li>[[Visualization tool: Integrative Genome Viewer]]</li>
     <li>[[Post-Alignment Visualization]]</li>
-    <li>[[Post-Alignment Quality Control]]</li>
   </ol>
   <li><strong>Module 3</strong></li>
   <ol start="i">  
