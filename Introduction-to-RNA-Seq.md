@@ -3,6 +3,8 @@ In all cases an RNA-seq experiment involves making a collection of cDNA fragment
 A typical RNA-seq experiment consists of the following steps:
 ![RNA-Seq Workflow](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/RNA-SeqWorkflow.PNG)
 
+[Source](http://rnaseq.uoregon.edu/#exp-design)
+
 **In this workshop, we will be focusing on the last and final step of the RNA-Seq experiment which is the analysis and interpretation of the genomic data.**
 
 ## Overview of RNA-Seq Data Analysis  
