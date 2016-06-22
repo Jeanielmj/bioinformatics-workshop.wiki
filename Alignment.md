@@ -1,17 +1,17 @@
 ## Principles of Alignment/ Mapping	
 
-Assume it is possible to obtain the reference (genome or transcriptome) for the organism of interest:
-* Mapping to the genome:	
-  * Allows	for	identification	of novel genes/isoforms
-  * Must	allow	for	gaps	(really	hard)	
-* Mapping	to	the	transcriptome:	
-  * Fast(er)	
-  * No	need	for	spliced	alignments	
-  * Can’t	find	novel	genes/isoforms
+Assuming it is possible to obtain the reference (genome or transcriptome) for the organism of interest, we can either map the short reads to the genome or to the transcriptome.	
 
+![Genome Alignment](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/GenomeAlignment.PNG)
+ * Allows	for	identification	of novel genes/isoforms
+ * Must	allow	for	gaps	(really	hard)	
+
+![Transcriptome Alignment](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/TranscriptomeAlignment.PNG)
+ * Fast(er)	
+ * No	need	for	spliced	alignments	
+ * Can’t	find	novel	genes/isoforms
 
 ### Step3: Perform alignment with Tophat2  
-(_source_step3_)  
 
 >https://ccb.jhu.edu/software/tophat/tutorial.shtml#ref   
 >TopHat map reads firstly by running Bowtie, which identifies places where reads map end to end.
