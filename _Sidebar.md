@@ -9,21 +9,21 @@
     <li>[[Version Control with Git]]</li>
     <li>[[R and Rstudio Tutorial]]</li>
     <li>[[Resources]]</li> 
-  </ol>
-  <li><strong>Module 1 **Getting Started**</strong></li>
-  <ol start="i">
     <li>[[Introduction to RNA-seq]]</li>
     <li>[[Tools for RNA-seq Analysis]]</li>
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
+  </ol>
+  <li><strong>Module 1 Data Preprocessing</strong></li>
+  <ol start="i">
     <li>[[Dataset]]</li>
     <li>[[Pre-Alignment Quality Control]]</li>
-  </ol>
-  <li><strong>Module 2 </strong></li>
-  <ol start="i">
     <li>[[Adapter Trim]]</li>
     <li>[[Indexing and Alignment Mapping]]</li>
     <li>[[Estimating Transcript Abundance]]</li>
     <li>[[Post-Alignment Quality Control]]</li>
+  </ol>
+  <li><strong>Module 2 </strong></li>
+  <ol start="i">
     <li>[[Visualization tool: Integrative Genome Viewer]]</li>
     <li>[[Post-Alignment Visualization]]</li>
   </ol>
