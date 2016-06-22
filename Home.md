@@ -10,7 +10,7 @@ Learning outcomes of this workshop:
 * Understand major analysis components in a typical RNA-seq data analysis pipeline
 * Develop abilities to evaluate and utilize resources on the internet for specific analysis components of RNA-seq experiment
 * Design and devise RNA-seq analysis workflow based on the RNA-seq experiment and research goals
-* Implement current standards/ software to conduct RNA-seq data analysis on a real data set
+* Implement current standards/ software to conduct analysis on raw RNA-seq data 
 
 By the end of the workshop, you will have acquired the following skills:
 * Perform a working example of RNA-seq data analysis pipeline based on Tuxedo protocol (Trapnell et al. 2012)
