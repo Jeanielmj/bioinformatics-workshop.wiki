@@ -43,5 +43,3 @@ Workshop Objective: This 2-day workshop aims to provide an introduction to the  
 | 1:00 PM    | TBA                                           |        
 | 2:30 PM    | TBA                                           | 
 | 4:00 pm    | Questions and Feedback                        |  
-
-#Table of Contents
