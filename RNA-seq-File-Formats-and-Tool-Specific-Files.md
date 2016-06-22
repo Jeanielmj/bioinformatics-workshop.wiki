@@ -204,7 +204,7 @@ tool, though the transcripts.gtf file follows the general convention of GTF file
 as described above.
 
 ## Resources 
-* [[Supplementary Table 6|https://github.com/griffithlab/rnaseq_tutorial/blob/master/manuscript/supplementary_tables/supplementary_table_6.md]] on Standard file formats and tool-specific files used in RNA-seq analysis from [[_Informatics for RNA-seq: A web resource for analysis on the cloud_|http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004393]]
+* [[Supplementary Table 6|https://github.com/griffithlab/rnaseq_tutorial/blob/master/manuscript/supplementary_tables/supplementary_table_6.md]] on Standard file formats and tool-specific files used in RNA-seq analysis from [[Informatics for RNA-seq: A web resource for analysis on the cloud|http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004393]]
 * 
 
 
