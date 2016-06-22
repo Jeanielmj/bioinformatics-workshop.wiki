@@ -7,9 +7,9 @@ This page contains the materials and links to materials that you will need to co
 Workshop Objective: This 2-day workshop aims to provide an introduction to the RNA-seq data analysis and demonstrate the use of popular RNA-seq analysis packages. **maybe...Elaborate on tutorial designs .... and materials covered?**
 
 Learning outcomes of this workshop:
-* Understand major analysis components for in typical RNA-seq data analysis pipeline
-* Develop skills to evaluate and utilize resources on the internet for specific analysis components of RNA-seq experiment
-* Design and devise RNA-seq analysis workflow based on the RNA-seq experiment and specific research goals
+* Understand major analysis components in a typical RNA-seq data analysis pipeline
+* Develop abilities to evaluate and utilize resources on the internet for specific analysis components of RNA-seq experiment
+* Design and devise RNA-seq analysis workflow based on the RNA-seq experiment and research goals
 * Implement current standards/ software to conduct RNA-seq data analysis on a real data set
 
 By the end of the workshop, you will have acquired the following skills:
