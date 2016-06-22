@@ -45,7 +45,6 @@ connected to a remote Unix machine at MGHPCC.**
 1.  [Introducing the Shell](http://swcarpentry.github.io//shell-novice/00-intro.html)
 2.  [Navigating Files and Directories](http://swcarpentry.github.io//shell-novice/01-filedir.html)
 3.  [Working With Files and Directories](http://swcarpentry.github.io//shell-novice/02-create.html)
---
 4.  [Pipes and Filters](http://swcarpentry.github.io//shell-novice/03-pipefilter.html)
 5.  [Loops](http://swcarpentry.github.io//shell-novice/04-loop.html)
 6.  [Shell Scripts](http://swcarpentry.github.io//shell-novice/05-script.html)
@@ -57,21 +56,21 @@ connected to a remote Unix machine at MGHPCC.**
 *   [Instructor's Guide](http://swcarpentry.github.io//shell-novice/instructors.html)
 * **http://explainshell.com/** will dissect any shell command you type in and display help text for each piece.
 
-## Answers to end-of-topic questions
-### Navigating Files and Directories
+### Answers to end-of-topic questions
+#### Navigating Files and Directories
 1. Many ways to do the same thing: 9. `cd ..`
 2. Relative path resolution: 4. `original pnas_final pnas_sub`
 3.  `ls` reading comprehension: 4. Either #2 or #3 above, but not #1.
 
-### Working With Files and Directories
+#### Working With Files and Directories
 1. Renaming files:
 2. Moving and Copying:
 3. Organizing Directories and Files:
 4. Copy with Multiple Filenames:
 
-### Pipes and Filters
-### Loops
-### Shell Scripts
-### Finding Things
+#### Pipes and Filters
+#### Loops
+#### Shell Scripts
+#### Finding Things
 
 <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a> by [[Software Carpentry|http://swcarpentry.github.io//shell-novice/]].
