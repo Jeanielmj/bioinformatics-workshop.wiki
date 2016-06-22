@@ -11,8 +11,8 @@
   </ol>
   <li><strong>Module 2 **Getting Started**</strong></li>
   <ol start="i">
-    <li>[[Overview of RNA-seq Data Analysis]]</li>
-    <li>[[Tools for RNA-seq analysis and Installation]]</li>
+    <li>[[Introduction to RNA-seq]]</li>
+    <li>[[Tools for RNA-seq Data analysis and Installation]]</li>
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
     <li>[[Dataset]]</li>
     <li>[[Pre-Alignment Quality Control]]</li>
