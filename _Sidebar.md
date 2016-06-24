@@ -1,6 +1,12 @@
 [[Miscellaneous]]
 #Table of Contents
 <ol start="1">
+  <li><strong> **Resources** </strong></li>
+  <ol start="i">
+    <li>[[Resource: RNA-Seq Analysis Techniques]]</li>
+    <li>[[Resource: Tools for RNA seq Analysis]]</li>
+    <li>[[Resource: Concepts in sample preparation and library construction that can influence study design, analysis and interpretation]]</li>
+ </ol>
   <li><strong>Module 0 **Setting Up**</strong></li>
   <ol start="i">
     <li>[[Introduction to UNIX]]</li>
