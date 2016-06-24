@@ -1,25 +1,23 @@
-## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis with HPC
+## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis on MGHPCC
 
-Welcome to the bioinformatic workshop on RNA-seq. 
-This page contains the materials and links to materials that you will need to complete the workshop.
+Welcome to the bioinformatics workshop on RNA-seq data analysis. 
+This page contains the materials and links to materials that you will need for the workshop.
 
-###General Information
-Workshop Objective: This 2-day workshop aims to provide an introduction to the RNA-seq data analysis and demonstrate the use of popular RNA-seq analysis packages. **maybe...Elaborate on tutorial designs .... and materials covered?**
+### General Information
+This 2-day workshop aims to equip life-scientists with basic lab skills for scientific computing and to provide an introduction to RNA-seq data analysis followed by tutorials demonstrating the use of popular RNA-seq analysis packages.
+It will cover basic concepts and tools, including program design, version control, data management, and task automation. Participants will be encouraged to help one another and to apply what they have learned to their own research problems.
 
-Learning outcomes of this workshop:
-* Understand major analysis components in a typical RNA-seq data analysis pipeline
-* Develop abilities to evaluate and utilize resources on the internet for specific analysis components of RNA-seq experiment
-* Design and devise RNA-seq analysis workflow based on the RNA-seq experiment and research goals
-* Implement current standards/ software to conduct analysis on raw RNA-seq data 
+#### Learning outcomes of this workshop:
+* Conceptualize design and construct RNA-seq analysis pipeline to answer specific research problems
+* Determine analysis components to be controlled for a specific RNA-seq experiment 
+* Evaluate and integrate new bioinformatics technologies/ software into workflow to optimize analysis and derive biological insights from raw RNA-seq data
 
-By the end of the workshop, you will have acquired the following skills:
-* Perform a working example of RNA-seq data analysis pipeline based on Tuxedo protocol (Trapnell et al. 2012)
-* Familiarity with command-line based software 
-* Familiarity with major file formats (inputs and outputs)
-* Perform analysis steps on virtual machines (i.e MGHPCC)
-* Familiarity with gene expression estimates
-* Familiarity with bioinformatics resources on the internet
- 
+#### By the end of the workshop, participants will gain practical experience and skills to be able to:
+* Understand major analysis components and standard tools used in a typical RNA-seq data analysis pipeline
+* Recognize input and output file formats commonly used in RNA-seq data analysis
+* Demonstrate a working example of RNA-seq data analysis pipeline based on Tuxedo protocol (Trapnell et al. 2012) using command-line software on Linux cluster environment (i.e MGHPCC) 
+
+
 **Who:** Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq data. 
 
 **Where:**
