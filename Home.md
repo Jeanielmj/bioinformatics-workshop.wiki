@@ -7,12 +7,12 @@ This page contains the materials and links to materials that you will need for t
 This 2-day workshop aims to equip life-scientists with basic lab skills for scientific computing and to provide an introduction to RNA-seq data analysis followed by tutorials demonstrating the use of popular RNA-seq analysis packages.
 It will cover basic concepts and tools, including program design, version control, data management, and task automation. Participants will be encouraged to help one another and to apply what they have learned to their own research problems.
 
-By the end of the workshop, participants will gain practical experience and skills to be able to:
+##### By the end of the workshop, participants will gain practical experience and skills to be able to:
 * Recognize input and output file formats commonly used in RNA-seq data analysis
 * Identify the major analysis steps in a typical RNA-seq data analysis pipeline
 * Demonstrate a working example of RNA-seq data analysis pipeline based on Tuxedo protocol (Trapnell et al. 2012) using command-line software on Linux cluster environment (i.e MGHPCC) 
 
-The learning objectives of the workshop are:
+##### The learning objectives of the workshop are:
 * Understand major analysis components and standard tools used in a typical RNA-seq data analysis pipeline
 * Conceptualize design and construct RNA-seq analysis pipeline to answer specific research problem
 * Acquire basic knowledge to determine analysis components to be controlled for a specific RNA-seq experiment 
