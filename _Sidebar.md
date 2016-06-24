@@ -1,5 +1,6 @@
 [[Miscellaneous]]
 #Table of Contents
+<li>[[Home]]</li>
 <ol start="1">
   <li><strong> **Resources** </strong></li>
   <ol start="i">
