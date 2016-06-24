@@ -27,9 +27,6 @@ Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq
 
 ##### Prerequisites for attendance
 
-##### Accessibility
-
-##### Contact
 
 ### Schedule 
 
