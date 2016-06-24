@@ -21,14 +21,14 @@ It will cover basic concepts and tools, including program design, version contro
 ##### Who
 Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq data. 
 
-##### Where
+##### Where TBD
 
-##### Requirements for attendance
+##### Requirements for attendance TBD
 
-##### Prerequisites for attendance
+##### Prerequisites for attendance TBD
 
 
-### Schedule 
+### Schedule TBD
 
 ##### Day 1
 | Time       |                                               | Note         |
