@@ -17,21 +17,23 @@ It will cover basic concepts and tools, including program design, version contro
 * Conceptualize design and construct RNA-seq analysis pipeline to answer specific research problem
 * Acquire basic knowledge to determine analysis components to be controlled for a specific RNA-seq experiment 
 * Evaluate and integrate new bioinformatics technologies/ software into workflow to optimize analysis and derive biological insights from raw RNA-seq data
-**Who:** Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq data. 
 
-**Where:**
+##### Who
+Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq data. 
 
-**Requirements for attendance:**
+##### Where
 
-**Prerequisites for attendance:** 
+##### Requirements for attendance
 
-**Accessibility:**
+##### Prerequisites for attendance
 
-**Contact:**
+##### Accessibility
 
-###Schedule 
+##### Contact
 
-####Day 1
+### Schedule 
+
+##### Day 1
 | Time       |                                               | Note         |
 |:-----------|----------------------------------------------:|:------------:|
 | 9:00 AM    | HPC and set up                                |               
@@ -42,7 +44,7 @@ It will cover basic concepts and tools, including program design, version contro
 | 2:30 PM    | TBA                                           | 
 | 4:00 pm    | Questions and Feedback                        |
 
-####Day 2
+##### Day 2
 | Time       |                                               | Note         |
 |:-----------|----------------------------------------------:|:------------:|
 | 9:00 AM    | TBA                                           |              
