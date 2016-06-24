@@ -1,4 +1,6 @@
-### Comprehensive (but not exhaustive) table of tools for RNA-seq analysis ([Source](https://github.com/griffithlab/rnaseq_tutorial/blob/master/manuscript/supplementary_tables/supplementary_table_2_urls.md)
+### Comprehensive (but not exhaustive) table of tools for RNA-seq analysis 
+
+[(Source)](https://github.com/griffithlab/rnaseq_tutorial/blob/master/manuscript/supplementary_tables/supplementary_table_2_urls.md)
 
 ---
 
