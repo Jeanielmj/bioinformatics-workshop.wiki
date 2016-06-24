@@ -14,7 +14,7 @@
   <ol start="i">
     <li>[[Introduction to UNIX]]</li>
     <li>[[Introduction to High Performance Computing Cluster]]</li>
-    <li>[[The Unix Shell]]</li>
+    <li>[[The Unix Shell]] or [[Unix Bootcamp]]</li>
     <li>[[Version Control with Git]]</li>
     <li>[[R and Rstudio Tutorial]]</li>
     <li>[[Resources]]</li> 
