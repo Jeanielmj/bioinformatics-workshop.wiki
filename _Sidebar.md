@@ -17,7 +17,6 @@
     <li>[[The Unix Shell]] or [[Unix Bootcamp]]</li>
     <li>[[Version Control with Git]]</li>
     <li>[[R and Rstudio Tutorial]]</li>
-    <li>[[Resources]]</li> 
  </ol>
    <li><strong>Module 1 Introduction/ Overview </strong></li>
    <ol start="i"> 
