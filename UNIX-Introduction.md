@@ -53,15 +53,3 @@ All the files are grouped together in the directory structure. The file-system i
 In the diagram above, we see that the home directory of the undergraduate student "ee51vn" contains two sub-directories (docs and pics) and a file called report.doc.
 
 The full path to the file report.doc is `/home/its/ug1/ee51vn/report.doc`
-
-## Starting an UNIX terminal
-
-To open an UNIX terminal window, click on the "Terminal" icon from Applications/Accessories menus.
-
-![Gnome Menus](link)
-
- 
-
-An UNIX Terminal window will then appear with a % prompt, waiting for you to start entering commands.
-
-![Unix Terminal window](link)
