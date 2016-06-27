@@ -23,9 +23,10 @@ Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq
 
 ##### Where TBD
 
-##### Requirements for attendance TBD
-
-##### Prerequisites for attendance TBD
+##### Prerequisites for attendance 
+Must be able to complete and understand the following simple Unix and R tutorials before attending.
+* http://www.ee.surrey.ac.uk/Teaching/Unix/
+* 
 
 
 ### Schedule TBD
