@@ -18,13 +18,10 @@
     <li>[[Tools for RNA-seq Analysis]]</li>
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
   </ol>
-  <li><strong>Module 3 Data Preprocessing</strong></li>
+  <li><strong>Module 3 Data Pre-processing</strong></li>
   <ol start="i">
     <li>[[Dataset]]</li>
     <li>[[Data Quality Control]]</li>
-    <li>[[Indexing and Alignment Mapping]]</li>
-    <li>[[Post-Alignment Quality Control]]</li>
-    <li>[[Estimating Transcript Abundance]]</li>
   </ol>
   <li><strong>Module 4 Analysis: Tuxedo Protocol</strong></li>
   <ol start="i">
