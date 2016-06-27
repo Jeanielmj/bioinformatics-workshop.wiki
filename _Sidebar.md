@@ -22,6 +22,7 @@
   <ol start="i">
     <li>[[Dataset]]</li>
     <li>[[Data Quality Control]]</li>
+    <li>[[Demultiplexing, Adapter Removal, Trimming, and Filtering]]</li> 
   </ol>
   <li><strong>Module 4 Analysis: Tuxedo Protocol</strong></li>
   <ol start="i">
