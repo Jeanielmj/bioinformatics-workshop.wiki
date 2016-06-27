@@ -1,18 +1,16 @@
-
 ### We’ll be using a few different software: (To be filled in)
 
-#### Pre-processing:
+#### Pre-processing
 1. FastQC, for raw sequence data QC and post-alignment QC
 2. Flexbar, for read trimming
 
 #### Analysis
 RNA-seq analysis tools generally fall into three categories: 
+i. those for read alignment (i.e. TopHat);
 
-i. those for read alignment;
+ii. those for transcript assembly or genome annotation (i.e. Cufflinks); and
 
-ii. those for transcript assembly or genome annotation; and
-
-iii. those for transcript and gene quantification.
+iii. those for transcript and gene quantification (i.e. Cuffdiff).
 
 ### Preamble
 These tools do not address all applications of RNA-seq nor are they the only tools for RNA-seq analysis. In particular, TopHat and Cufflinks require a sequenced genome (reference genome). This protocol also assumes that RNA-seq was performed with either Illumina or SOLiD sequencing machines. Other sequencing technologies such as 454 or the classic capillary electrophoresis approach can be used for large-scale cDNA sequencing, but analysis of such data is substantially different from the approach used here.TopHat and Cufflinks provide a complete RNA-seq workflow, but there are other RNA-seq analysis packages that may be used instead of or in combination with the tools in this protocol. Many alternative read-alignment programs now exist, and there are several alternative tools for transcriptome reconstruction, quantification, and differential expression analysis.
