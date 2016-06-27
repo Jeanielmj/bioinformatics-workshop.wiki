@@ -31,7 +31,6 @@
     <li>[[Differential Analysis with Cuffdiff]]</li>
     <li>[[Visualization with CummeRbund]]</li>
     <li>[[Alternative Visualization Tool: Integrative Genome Viewer]]</li>
-    <li>[[Post-Alignment Visualization]]</li>
   </ol>
   <li><strong> **Resources** </strong></li>
   <ol start="i">
