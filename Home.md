@@ -13,10 +13,9 @@ It will cover basic concepts and tools, including program design, version contro
 * Demonstrate a working example of RNA-seq data analysis pipeline based on Tuxedo protocol (Trapnell et al. 2012) using command-line software on Linux cluster environment (i.e MGHPCC) 
 
 ##### The learning objectives of the workshop are:
-* Understand major analysis components and standard tools used in a typical RNA-seq data analysis pipeline
-* Conceptualize design and construct RNA-seq analysis pipeline to answer specific research problem
-* Acquire basic knowledge to determine analysis components to be controlled for a specific RNA-seq experiment 
-* Evaluate and integrate new bioinformatics technologies/ software into workflow to optimize analysis and derive biological insights from raw RNA-seq data
+* Understand major analysis components and standard tools used in a typical RNA-seq data analysis workflow
+* Construct a workflow to answer specific research questions
+* Evaluate and integrate new bioinformatics tools into a workflow 
 
 ##### Who
 Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq data. 
