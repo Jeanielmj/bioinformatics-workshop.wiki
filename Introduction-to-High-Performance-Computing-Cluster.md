@@ -1,3 +1,11 @@
+####  Computing Hardware Requirements:
+
+Two types of computing hardware are ideally suited for Next-Generation Sequencing data analysis
+* High-end workstation, for example: 64-bit linux, 3.6 GHz quad-core processor,  32 GB RAM, 7200 rpm hard disk
+* High Performance Computing cluster (HPC) where total execution time can be sped up – for example, split reads into small files and align them in parallel on dozens of nodes
+
+*For this workshop, we will use HPC.*
+
 ## What is High-Performance Computing (HPC)? 
 Definition from [insidehpc.org](http://insidehpc.com/hpc-basic-training/what-is-hpc/)
 
@@ -7,8 +15,8 @@ Note: HPC can either refer to “high performance computing” or “high perfor
 
 A high performance computer is built from many ordinary computers connected together with a network and centrally coordinated by some special software. Because the computers are usually physically very close together, the common term for a high performance computer today is a [_cluster_](http://insidehpc.com/hpc101/intro-to-hpc-whats-a-cluster/).
 
-A helpful way to understand what high performance computers are is to think about the what’s in them. You have all of the elements you’d find on your desktop — processors, memory, disk, operating system — just more of them. High performance computers of interest to small and medium-sized businesses today are really clusters of computers. Each individual computer in a commonly configured small cluster has between one and four processors, and today’s processors typically have from two to four cores. HPC people often refer to the individual computers in a cluster as nodes. A cluster of interest to a small business could have as few as four nodes, or 16 cores. A common cluster size in many businesses is between 16 and 64 nodes, or from 64 to 256 cores.
-The point of having a high performance computer is so that the individual nodes can work together to solve a problem larger than any one computer can easily solve. And, just like people, the nodes need to be able to talk to one another in order to work meaningfully together. Of course computers talk to each other over networks, and there are a variety of computer network (or interconnect) options available for business cluster.
+>A helpful way to understand what high performance computers are is to think about the what’s in them. You have all of the elements you’d find on your desktop — processors, memory, disk, operating system — just more of them. High performance computers of interest to small and medium-sized businesses today are really clusters of computers. Each individual computer in a commonly configured small cluster has between one and four processors, and today’s processors typically have from two to four cores. HPC people often refer to the individual computers in a cluster as nodes. A cluster of interest to a small business could have as few as four nodes, or 16 cores. A common cluster size in many businesses is between 16 and 64 nodes, or from 64 to 256 cores.
+The point of having a high performance computer is so that the individual nodes can work together to solve a problem larger than any one computer can easily solve. And, just like people, the nodes need to be able to talk to one another in order to work meaningfully together. Of course computers talk to each other over networks, and there are a variety of computer network (or interconnect) options available for business cluster. -- [Source](http://insidehpc.com/hpc-basic-training/what-is-hpc/)
 
 ## Massachusetts Green High Performance Computing Cluster
 
