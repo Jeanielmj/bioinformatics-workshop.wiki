@@ -87,12 +87,7 @@ You can begin typing commands at the prompt.
 
 ---
 
-| [[Previous Section|Introduction to UNIX]] | [[This Section|Introduction to High Performance Computing Cluster]] | [[Next Section|The Unix Shell]] |
+| [[Previous Section|UNIX Introduction]] | [[This Section|Introduction to High Performance Computing Cluster]] | [[Next Section|The Unix Shell Bootcamp]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[Introduction to UNIX|Introduction to UNIX]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]| [[The Unix Shell|The Unix Shell]]         |
-
----
-Reference:
-* http://www.ohlone.edu/org/webcenter/sftptutorial/windowssftp-using.html#launch
-* https://sils.unc.edu/it-services/servers/using-ssh
+| [[UNIX Introduction|UNIX Introduction]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]| [[The Unix Shell Bootcamp|The Unix Shell Bootcamp]]         |
  
