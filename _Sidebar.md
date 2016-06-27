@@ -27,13 +27,15 @@
     <li>[[Post-Alignment Quality Control]]</li>
     <li>[[Estimating Transcript Abundance]]</li>
   </ol>
-  <li><strong>Module 4 Analysis: Differential gene/isoform expression</strong></li>
+  <li><strong>Module 4 Analysis: Tuxedo Protocol</strong></li>
   <ol start="i">
-    <li>[[Visualization tool: Integrative Genome Viewer]]</li>
+    <li>[[Overview of Tuxedo Protocol ]]</li>
+    <li>[[Read Alignment with TopHat]]</li>
+    <li>[[Transcript Assembly with Cufflinks]]</li>
+    <li>[[Differential Analysis with Cuffdiff]]</li>
+    <li>[[Visualization with CummeRbund]]</li>
+    <li>[[Alternative Visualization Tool: Integrative Genome Viewer]]</li>
     <li>[[Post-Alignment Visualization]]</li>
-    <li>[[Expression]]</li>
-    <li>[[Differential Expression]]</li>
-    <li>[[Differential Expression Visualization]]</li>
   </ol>
   <li><strong> **Resources** </strong></li>
   <ol start="i">
