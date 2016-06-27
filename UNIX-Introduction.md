@@ -53,3 +53,9 @@ All the files are grouped together in the directory structure. The file-system i
 In the diagram above, we see that the home directory of the undergraduate student "ee51vn" contains two sub-directories (docs and pics) and a file called report.doc.
 
 The full path to the file report.doc is `/home/its/ug1/ee51vn/report.doc`
+
+---
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. Please send feedback, questions, money, or abuse to M.Stonebank@surrey.ac.uk.
+
+Source: http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html
+
