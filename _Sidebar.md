@@ -22,7 +22,6 @@
   <ol start="i">
     <li>[[Dataset]]</li>
     <li>[[Data Quality Control]]</li>
-    <li>[[Adapter Trim]]</li>
     <li>[[Indexing and Alignment Mapping]]</li>
     <li>[[Post-Alignment Quality Control]]</li>
     <li>[[Estimating Transcript Abundance]]</li>
