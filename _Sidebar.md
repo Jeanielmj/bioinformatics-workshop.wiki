@@ -21,7 +21,7 @@
   <li><strong>Module 3 Data Preprocessing</strong></li>
   <ol start="i">
     <li>[[Dataset]]</li>
-    <li>[[Pre-Alignment Quality Control]]</li>
+    <li>[[Data Quality Control]]</li>
     <li>[[Adapter Trim]]</li>
     <li>[[Indexing and Alignment Mapping]]</li>
     <li>[[Post-Alignment Quality Control]]</li>
