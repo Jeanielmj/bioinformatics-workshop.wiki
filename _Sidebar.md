@@ -1,5 +1,3 @@
-[[Miscellaneous]]
-
 [[Home]]
 
 #Table of Contents
