@@ -16,13 +16,13 @@
     <li>[[Software for RNA-seq Analysis]]</li>
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
   </ol>
-  <li><strong>Module 3 Data Pre-processing</strong></li>
+  <li><strong>Module 2 Data Pre-processing</strong></li>
   <ol start="i">
     <li>[[Dataset]]</li>
     <li>[[Data Quality Control]]</li>
     <li>[[Demultiplexing, Adapter Removal, Trimming, and Filtering]]</li> 
   </ol>
-  <li><strong>Module 4 Analysis: Tuxedo Protocol</strong></li>
+  <li><strong>Module 3 Analysis: Tuxedo Protocol</strong></li>
   <ol start="i">
     <li>[[Overview of Tuxedo Protocol ]]</li>
     <li>[[Read Alignment with TopHat]]</li>
