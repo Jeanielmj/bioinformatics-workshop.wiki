@@ -6,7 +6,7 @@
 <ol start="1">
   <li><strong>Module 0 **Setting Up**</strong></li>
    <ol start="i">
-    <li>[[Introduction to UNIX]]</li>
+    <li>[[UNIX Introduction]]</li>
     <li>[[Introduction to High Performance Computing Cluster]]</li>
     <li>[[The Unix Shell Bootcamp]] or [[Unix Bootcamp]]</li>
     <li>[[Version Control with Git]]</li>
