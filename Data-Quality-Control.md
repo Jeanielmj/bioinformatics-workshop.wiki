@@ -1,6 +1,7 @@
-**Preprocessing Flowchart**
+**Pre-processing Flowchart**
 
 ![Preprocessing Flowchart](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PreprocessingFlowchart2.jpg)
+
 
 > Data Quality Assessment :
 * Identify poor/ bad sample and contaminates
