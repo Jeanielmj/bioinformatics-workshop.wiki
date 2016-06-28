@@ -2,7 +2,7 @@
 
 #Table of Contents
 <ol start="1">
-  <li><strong>Module 0 **Setting Up**</strong></li>
+  <li><strong>Module 0 Setting Up for Data Analysis</strong></li>
    <ol start="i">
     <li>[[UNIX Introduction]]</li>
     <li>[[Introduction to High Performance Computing Cluster]]</li>
@@ -20,7 +20,7 @@
   <ol start="i">
     <li>[[Dataset]]</li>
     <li>[[Data Quality Control]]</li>
-    <li>[[Demultiplexing, Adapter Removal, Trimming, and Filtering]]</li> 
+    <li>[[Adapter Removal, Trimming, and Filtering]]</li> 
   </ol>
   <li><strong>Module 3 Analysis: Tuxedo Protocol</strong></li>
   <ol start="i">
