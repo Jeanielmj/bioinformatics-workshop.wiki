@@ -1,6 +1,6 @@
-##[Demultiplexing](link)
+**Pre-processing Flowchart**
 
-
+![Preprocessing Flowchart](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PreprocessingFlowchart2.jpg)
 
 ## [Removing adapters](http://rnaseq.uoregon.edu/#analysis-removing-adapters)
 
