@@ -3,9 +3,9 @@
 ![Preprocessing Flowchart](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PreprocessingFlowchart2.jpg)
 
 > Data Quality Assessment :
-* Identify poor/ bad sample and contaminates
-* **Trimming: remove bad bases from read**
-* **Filtering: remove bad reads from library** 
+* **Identify poor/ bad sample and contaminates**
+* Trimming: remove bad bases from read
+* Filtering: remove bad reads from library 
 
 ## FASTQ Quality Control 
 As you now know, the FASTQ format is a next generation sequencing specific format for storing raw sequence reads. This file format contains the sequence as well as the sequencer's assessment of the probability of each base being correctly called (i.e. read quality score). There are a number of tools for evaluating the quality of sequencing based on the FASTQ file itself, but a commonly used one is [[FastQC|http://www.bioinformatics.babraham.ac.uk/projects/fastqc/]]. 
