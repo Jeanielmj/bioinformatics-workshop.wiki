@@ -28,3 +28,6 @@ Try to run FastQC on your FASTQ files:
 This creates 2 directories with output in HTML format for visual inspection in a browser, key statistics and tests are in text file.
 
 Use the [[FastQC Documentation on Analysis Modules|http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/]] to help interpret the results in the report.
+
+Reference:
+* https://www.biostars.org/p/191504/
