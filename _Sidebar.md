@@ -19,6 +19,7 @@
   <li><strong>Module 2 Data Pre-processing</strong></li>
   <ol start="i">
     <li>[[Dataset]]</li>
+    <li>[[Getting Data for Workshop]]</li>
     <li>[[Data Quality Control]]</li>
     <li>[[Adapter Removal, Trimming, and Filtering]]</li> 
   </ol>
