@@ -23,5 +23,5 @@ The [Sequence Read Archive (SRA)](http://www.ncbi.nlm.nih.gov/sra) is an interna
 
 Sequence Read Archive (SRA) files are a common format used by the NCBI, EBI, and others for storing reads and read alignments.  While the format provides good compression and data accessibility, some work is often needed to transform SRA-formatted files into a form suitable for visualization and other analytical processing needs.
 
-One of the most commonly used tools for SRA processing and conversion is SRAToolkit, which is available to users on MGHPCC.  
+One of the most commonly used tools for SRA processing and conversion is [SRAToolkit](http://www.ncbi.nlm.nih.gov/Traces/sra/?view=software), which is available to users on MGHPCC.  
 
