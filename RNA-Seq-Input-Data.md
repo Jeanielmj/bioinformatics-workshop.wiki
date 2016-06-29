@@ -1,4 +1,3 @@
-## RNA-Seq Input Data
 ### Reference genome
 The nucleotide sequence of the chromosomes of a species. Genes are the functional units of a reference genome and gene annotations describe the structure of transcripts expressed from those gene loci.
 
@@ -25,7 +24,10 @@ For more details, go to https://github.com/griffithlab/rnaseq_tutorial/wiki/Anno
 
 ### RNA-seq raw data
 
+#### How to obtain:
 The [Sequence Read Archive (SRA)](http://www.ncbi.nlm.nih.gov/sra) is an international public archival resource for next-generation sequence data established under the guidance of the International Nucleotide Sequence Database Collaboration (INSDC). The mission of INSDC is to preserve public-domain sequencing data and to provide free, unrestricted and permanent access to the data. 
-> Issues with SRA: 
 
-## Information about RNA-seq data for this workshop
+Sequence Read Archive (SRA) files are a common format used by the NCBI, EBI, and others for storing reads and read alignments.  While the format provides good compression and data accessibility, some work is often needed to transform SRA-formatted files into a form suitable for visualization and other analytical processing needs.
+
+#### Tools：
+One of the most commonly used tools for SRA processing and conversion is SRAToolkit, which is available to users on MGHPCC.  
