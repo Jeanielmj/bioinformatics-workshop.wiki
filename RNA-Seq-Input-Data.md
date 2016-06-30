@@ -30,6 +30,8 @@ One of the most commonly used tools for SRA processing and conversion is [SRAToo
 #### 4. Bowtie2 Index
 Bowtie2 takes a Bowtie 2 index and a set of sequencing read files and outputs a set of alignments in SAM format. Thus, we need to generate or obtain genome/transcriptome index file.
 
+Consider using Illumina's iGenomes collection. Each iGenomes archive contains pre-built Bowtie 2 and Bowtie indexes.
+
 
 >## VERY Important Notes
 * On chromosome naming conventions:
