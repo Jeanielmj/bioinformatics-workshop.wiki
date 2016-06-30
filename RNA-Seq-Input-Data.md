@@ -11,8 +11,6 @@ The nucleotide sequence of the chromosomes of a species. We need a genome agains
 
  * Ensembl: http://ensembl.org/info/data/ftp/index.html
 
-  ![ensembl screenshot](link)
-
 #### 2. Gene/transcript annotations 
 Descriptions of gene/transcript models for a genome. A transcript model consists of the _coordinates_ of the exons of a transcript on a reference genome. Additional information such as the strand the transcript is generated from, gene name, coding portion of the transcript, alternate transcript start sites, and other information may be provided.
 
