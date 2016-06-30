@@ -28,10 +28,7 @@ Sequence Read Archive (SRA) files are a common format used by the NCBI, EBI, and
 One of the most commonly used tools for SRA processing and conversion is [SRAToolkit](http://www.ncbi.nlm.nih.gov/Traces/sra/?view=software), which is available to users on MGHPCC.  
 
 #### 4. Bowtie2 Index
-Reference index files for Bowtie2
-
-
-Bowtie indexed reference genome files are pre-computed for your convenience. Download here: http://cole-trapnell-lab.github.io/cufflinks//igenome_table/index.html 
+Bowtie2 takes a Bowtie 2 index and a set of sequencing read files and outputs a set of alignments in SAM format. Thus, we need to generate or obtain genome/transcriptome index file.
 
 
 >## VERY Important Notes
