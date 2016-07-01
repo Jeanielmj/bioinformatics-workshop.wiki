@@ -13,7 +13,7 @@
    <ol start="i"> 
     <li>[[Overview of RNA-seq]]</li>
     <li>[[Software for RNA-seq Analysis]]</li>
-    <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
+    <li>[[RNA-seq File Formats and Software-Specific Files]]</li>
   </ol>
   <li><strong>Module 2 Data Pre-processing</strong></li>
   <ol start="i">
