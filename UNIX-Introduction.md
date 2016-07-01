@@ -1,15 +1,17 @@
-## What is UNIX?
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. Please send feedback, questions, money, or abuse to M.Stonebank@surrey.ac.uk.
 
-UNIX® License PlateUNIX is an operating system which was first developed in the 1960s, and has been under constant development ever since. By operating system, we mean the suite of programs which make the computer work. It is a stable, multi-user, multi-tasking system for servers, desktops and laptops.
+Source: http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html
+
+---
+## What is UNIX?
+UNIX® is an operating system which was first developed in the 1960s, and has been under constant development ever since. By operating system, we mean the suite of programs which make the computer work. It is a stable, multi-user, multi-tasking system for servers, desktops and laptops.
 
 UNIX systems also have a graphical user interface (GUI) similar to Microsoft Windows which provides an easy to use environment. However, knowledge of UNIX is required for operations which aren't covered by a graphical program, or for when there is no windows interface available, for example, in a telnet session.
 
 ## Types of UNIX
-
 There are many different versions of UNIX, although they share common similarities. The most popular varieties of UNIX are Sun Solaris, GNU/Linux, and MacOS X.
 
 ## The UNIX operating system
-
 The UNIX operating system is made up of three parts; the kernel, the shell and the programs.
 
 ### The kernel
@@ -48,14 +50,13 @@ Examples of files:
 
 All the files are grouped together in the directory structure. The file-system is arranged in a hierarchical structure, like an inverted tree. The top of the hierarchy is traditionally called root (written as a slash / )
 
-![Unix File Structure](link)
+![Unix File Structure](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/unix-tree.png)
 
 In the diagram above, we see that the home directory of the undergraduate student "ee51vn" contains two sub-directories (docs and pics) and a file called report.doc.
 
 The full path to the file report.doc is `/home/its/ug1/ee51vn/report.doc`
 
 ---
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. Please send feedback, questions, money, or abuse to M.Stonebank@surrey.ac.uk.
-
-Source: http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html
-
+| [[Previous Section|               ]] | [[This Section|UNIX Introduction ]] | [[Next Section|Introduction to High Performance Computing Cluster]] |
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[                                 ]]| [[UNIX Introduction|UNIX Introduction]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]|
