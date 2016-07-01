@@ -11,7 +11,7 @@
    </ol>
   <li><strong>Module 1 Introduction/ Overview </strong></li>
    <ol start="i"> 
-    <li>[[Introduction to RNA-seq]]</li>
+    <li>[[Overview of RNA-seq]]</li>
     <li>[[Software for RNA-seq Analysis]]</li>
     <li>[[RNA-seq File Formats and Tool-Specific Files]]</li>
   </ol>
