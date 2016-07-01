@@ -1,3 +1,8 @@
+> To complete:
+* Decide which Unix Tutorial to use (how many hours can we allocate?)
+* Complete Version Control with Git--trim tutorial & include cloning. 
+* Fill in Tuxedo Protocol with details for "Overview of RNA-Seq"
+
 ## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis on MGHPCC
 
 Welcome to the bioinformatics workshop on RNA-seq data analysis. 
