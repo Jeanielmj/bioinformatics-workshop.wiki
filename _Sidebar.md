@@ -8,7 +8,6 @@
     <li>[[Introduction to High Performance Computing Cluster]]</li>
     <li>[[The Unix Shell Bootcamp]] or [[Unix Bootcamp]]</li>
     <li>[[Version Control with Git]]</li>
-    <li>[[R and Rstudio Tutorial]]</li>
    </ol>
   <li><strong>Module 1 Introduction/ Overview </strong></li>
    <ol start="i"> 
