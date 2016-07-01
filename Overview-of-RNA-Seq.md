@@ -48,7 +48,7 @@ For more comprehensive outline of RNA-Seq Data Analysis Workflow, visit [RNA-Seq
 
 ---
 
-| [[Previous Section|Version Control with Git]] | [[This Section|Introduction to RNA-seq]] | [[Next Section|Software for RNA-seq Analysis]] |
+| [[Previous Section|Version Control with Git]] | [[This Section|Overview of RNA-seq]] | [[Next Section|Software for RNA-seq Analysis]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[Version Control with Git|Version Control with Git]]| [[Introduction to RNA-seq|Introduction to RNA-seq]]| [[Software for RNA-seq Analysis|Software for RNA-seq Analysis]]         |
+| [[Version Control with Git|Version Control with Git]]| [[Overview of RNA-seq|Overview of RNA-seq]]| [[Software for RNA-seq Analysis|Software for RNA-seq Analysis]]         |
  
