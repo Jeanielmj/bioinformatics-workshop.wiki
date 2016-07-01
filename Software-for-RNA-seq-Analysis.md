@@ -9,6 +9,7 @@ Try the command ` module avail ` to see all of the loaded modules on the server.
 ### List of software we will be using in this workshop:
 #### For pre-processing stage:
 i. FastQC, for raw sequence data QC and post-alignment QC
+
 ii. Trimmomatic, for trimming and filtering Illumina sequence data as well as removing adapters
 
 #### For analysis stage:
