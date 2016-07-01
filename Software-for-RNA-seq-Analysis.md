@@ -20,6 +20,10 @@ ii. Cufflinks, for transcript assembly or genome annotation; and
 
 iii. Cuffdiff, for transcript and gene quantification.
 
+### For visualization:
+
+iv. cummeRbund, for visualizing RNA-seq results.
+
 ---
 | [[Previous Section|Overview of RNA-seq]] | [[This Section|Software for RNA seq Analysis]] | [[Next Section|RNA-seq File Formats and Software-Specific Files]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
