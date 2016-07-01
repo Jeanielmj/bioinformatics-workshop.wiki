@@ -1,6 +1,5 @@
-####  Computing Hardware Requirements:
-
-Two types of computing hardware are ideally suited for Next-Generation Sequencing data analysis
+###### Computing Hardware Requirements:
+Two types of computing hardware are ideally suited for Next-Generation Sequencing data analysis:
 * High-end workstation, for example: 64-bit linux, 3.6 GHz quad-core processor,  32 GB RAM, 7200 rpm hard disk
 * High Performance Computing cluster (HPC) where total execution time can be sped up – for example, split reads into small files and align them in parallel on dozens of nodes
 
@@ -8,7 +7,7 @@ Two types of computing hardware are ideally suited for Next-Generation Sequencin
 
 ### What is High-Performance Computing (HPC)? 
 Definition from [insidehpc.org](http://insidehpc.com/hpc-basic-training/what-is-hpc/)
-> High Performance Computing most generally refers to the practice of aggregating computing power in a way that delivers much higher performance than one could get out of a typical desktop computer or workstation in order to solve large problems in science, engineering, or business.
+>  High Performance Computing most generally refers to the practice of aggregating computing power in a way that delivers much higher performance than one could get out of a typical desktop computer or workstation in order to solve large problems in science, engineering, or business.
 
 Note: HPC can either refer to “high performance computing” or “high performance computer.” It’s usually pretty clear from the context which sense is being used.
 
@@ -23,7 +22,7 @@ MGHPCC is a shared high computing cluster housed at the MGHPCC facility in Holyo
     
 To learn more about MGHPCC, visit [mghpcc.org](http://www.mghpcc.org/). 
 
-###Connecting to the Cluster
+### Connecting to the Cluster
 To connect to the cluster, you will need a computer with access to the internet, command line terminal application (eg. `Terminal` on a Mac, `putty` on Windows, etc.), and a MGHPCC account. A MGHPCC account has been set up for you, with username and password provided at ??. 
 
 The computer you are working on may be running on Windows, Mac OSX, or Linux. However, the computer cluster at MGHPCC are Linux machines. You are going to remotely log into the compute cluster from the command line using the terminal application on your computer.
@@ -80,8 +79,8 @@ The computer you are working on may be running on Windows, Mac OSX, or Linux. Ho
 
 You can begin typing commands at the prompt.
 
-###Trouble-shooting and resources for help
-* This [tutorial slides](http://wiki.umassrc.org/wiki/images/1/1a/SN_Intro_to_High_Performance_Computing_using_LSF_%28120_mins%29.pptx) provides comprehensive introduction to the use of MGHPCC.
+### Resources for help
+* This [tutorial slides](http://wiki.umassrc.org/wiki/images/1/1a/SN_Intro_to_High_Performance_Computing_using_LSF_%28120_mins%29.pptx) provides **comprehensive introduction to the use of MGHPCC** (Helpful!).
 
 * For more information on MGHPCC, visit [MGHPCC wiki page](http://wiki.umassrc.org/wiki/index.php/Main_Page) 
 
