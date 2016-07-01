@@ -21,3 +21,9 @@ ii. those for transcript assembly or genome annotation (i.e. Cufflinks); and
 
 iii. those for transcript and gene quantification (i.e. Cuffdiff).
 
+---
+
+| [[Previous Section|Overview of RNA-seq]] | [[This Section|Software for RNA seq Analysis]] | [[Next Section|RNA-seq File Formats and Software-Specific Files]] |
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[Overview of RNA-seq|Overview of RNA-seq]]| [[Overview of RNA-seq|Software for RNA seq Analysis]]| [[RNA-seq File Formats and Software-Specific Files|RNA-seq File Formats and Software-Specific Files]]         |
+ 
