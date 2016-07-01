@@ -57,6 +57,6 @@ In the diagram above, we see that the home directory of the undergraduate studen
 The full path to the file report.doc is `/home/its/ug1/ee51vn/report.doc`
 
 ---
-| [[Previous Section|               ]] | [[This Section|UNIX Introduction ]] | [[Next Section|Introduction to High Performance Computing Cluster]] |
-|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[                                 ]]| [[UNIX Introduction|UNIX Introduction]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]|
+|[[This Section|UNIX Introduction ]] | [[Next Section|Introduction to High Performance Computing Cluster]] |
+|:--------------------------:|:--------------------------------------------:|
+| [[UNIX Introduction|UNIX Introduction]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]|
