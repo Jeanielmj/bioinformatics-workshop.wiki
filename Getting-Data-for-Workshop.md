@@ -6,6 +6,8 @@ The data comes off the machine in “fastq” format.
 
 http://bioinf.wehi.edu.au/bioinfosummer2010/materials/RNAseq_Mapping_Tutorial.pdf
 
+http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32038
+
 
 ## Getting Data
 
