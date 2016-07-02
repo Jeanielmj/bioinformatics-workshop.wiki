@@ -28,7 +28,6 @@
     <li>[[Transcript Assembly with Cufflinks]]</li>
     <li>[[Differential Analysis with Cuffdiff]]</li>
     <li>[[Visualization with CummeRbund]]</li>
-    <li>[[Alternative Visualization Tool: Integrative Genome Viewer]]</li>
   </ol>
   <li><strong> **Resources** </strong></li>
   <ol start="i">
