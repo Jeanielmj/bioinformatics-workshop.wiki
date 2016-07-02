@@ -205,7 +205,12 @@ as described above.
 
 ## Resources 
 * [[Supplementary Table 6|https://github.com/griffithlab/rnaseq_tutorial/blob/master/manuscript/supplementary_tables/supplementary_table_6.md]] on Standard file formats and tool-specific files used in RNA-seq analysis from [[Informatics for RNA-seq: A web resource for analysis on the cloud|http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004393]]
-* 
+
+---
+| [[Previous Section|Software for RNA-seq Analysis]] | [[This Section|RNA-seq File Formats and Software-Specific Files]] | [[Next Section|RNA-Seq Input Data]] |
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[Software for RNA-seq Analysis|Software for RNA-seq Analysis]]| [[RNA-seq File Formats and Software-Specific Files|RNA-seq File Formats and Software-Specific Files]]| [[RNA-Seq Input Data|RNA-Seq Input Data]]         |
+ 
 
 
 
