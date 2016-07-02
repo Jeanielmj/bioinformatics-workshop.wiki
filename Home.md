@@ -4,7 +4,7 @@
 * Fill in Tuxedo Protocol Diagram with details for "Overview of RNA-Seq"
 * Intergrate Overview and Software into 1 page
 * maybe mention some NGS platforms under "RNA-seq raw data" section on "RNA-Seq Input Data" page
-* 
+* In File Format, might not need BED File format anymore
 
 ## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis on MGHPCC
 
