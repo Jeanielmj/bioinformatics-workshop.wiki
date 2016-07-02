@@ -11,15 +11,14 @@
    </ol>
   <li><strong>Module 1 Introduction/ Overview </strong></li>
    <ol start="i"> 
-    <li>[[Overview of RNA-seq]]</li>
-    <li>[[Software for RNA-seq Analysis]]</li>
+    <li>[[Overview of RNA-seq and Software for RNA-seq Analysis]]</li>
+    <li>[[RNA-Seq Input Data]]</li>
     <li>[[RNA-seq File Formats and Software-Specific Files]]</li>
   </ol>
   <li><strong>Module 2 Data Pre-processing</strong></li>
   <ol start="i">
-    <li>[[RNA-Seq Input Data]]</li>
     <li>[[Getting Data for Workshop]]</li>
-    <li>[[Data Quality Control]]</li>
+    <li>[[Data Quality Assessment]]</li>
     <li>[[Adapter Removal, Trimming, and Filtering]]</li> 
   </ol>
   <li><strong>Module 3 Analysis: Tuxedo Protocol</strong></li>
