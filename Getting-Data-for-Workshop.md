@@ -71,6 +71,7 @@ $ ln –s ./Drosophila_melanogaster/Ensembl/BDGP5.25/Sequence/Bowtie2Index/genom
 9. Downloading sequencing data into your current directory `~/rnaseq_workshop/data/`
 ```
 $ wget ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE32nnn/GSE32038/suppl/GSE32038_simulated_fastq_files.tar.gz -O GSE32038_simulated_fastq_files.tar.gz
+```
 
 10. Unpack compacted raw sequence files
 ```
