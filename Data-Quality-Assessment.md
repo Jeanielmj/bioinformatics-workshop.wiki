@@ -2,7 +2,7 @@
 
 ![Preprocessing Flowchart](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PreprocessingFlowchart2.jpg)
 
-#### Purpose of pre-processing data quality control
+### Purpose of pre-processing data quality control
 
 (1) assess the quality of DNA sequencing data, and 
 
@@ -10,9 +10,6 @@
 
 in order to achieve better results in the downstream analysis.
 
-In this tutorial, we will assess the quality of raw read data. 
-
-## FASTQ Quality Control 
 Because no sequencing technology is perfect, raw reads inevitably contain sequencing errors. As you now know, the FASTQ format is a next generation sequencing specific format for storing raw sequence reads. This file format contains the sequence as well as the sequencer's assessment of the probability of each base being correctly called (i.e. read quality score). Therefore, the very first step of fragment analysis is quality control and filtering. This step aims to remove low quality reads.
 There are a number of tools for evaluating the quality of sequencing based on the FASTQ file itself, but a commonly used one is [[FastQC|http://www.bioinformatics.babraham.ac.uk/projects/fastqc/]]. 
 
@@ -50,7 +47,7 @@ Reference:
 
 ---
 
-| [[Previous Section|Getting Data for Workshop]] | [[This Section|Data Quality Assessment ]] | [[Next Section|Adapter Removal, Trimming, and Filtering]] |
+| [[Previous Section|Getting Data for Workshop]] | [[This Section|Data Quality Assessment]] | [[Next Section|Adapter Removal, Trimming, and Filtering]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[Getting Data for Workshop|Getting Data for Workshop]]| [Data Quality Assessment|Data Quality Assessment]]| [[Adapter Removal, Trimming, and Filtering|Adapter Removal, Trimming, and Filtering]]         |
+| [[Getting Data for Workshop|Getting Data for Workshop]]| [[Data Quality Assessment|Data Quality Assessment]]| [[Adapter Removal, Trimming, and Filtering|Adapter Removal, Trimming, and Filtering]]         |
  
