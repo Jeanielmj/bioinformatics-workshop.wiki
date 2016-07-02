@@ -1,4 +1,14 @@
-## Setting Up
+## The data we’ll be looking at
+This guide will use __bp, singe/paired end reads generated using the Illumina Genome Analyzer.
+The RNA sample used was a ______ _______ cell line, taken from this experiment [Link](link)
+
+The data comes off the machine in “fastq” format. 
+
+http://bioinf.wehi.edu.au/bioinfosummer2010/materials/RNAseq_Mapping_Tutorial.pdf
+
+
+
+## Getting Data
 
 1. Log in into **ghpcc06 massrc org**
 
@@ -29,7 +39,10 @@ To check:
    $ ls Drosophila_melanogaster/Ensembl/BDGP5.25/ 
    Annotation Sequence
    ```
-   
+You can also have a look at the first few lines of the fastq file using the head command.
+```
+$ head -n 8 ../../Sample_reads.fastq
+```   
 7. The Annotation directory contains another directory called ‘Genes’, which
 contains a file called ‘genes.gtf ’. For the time being, create a link to this file in your example working directory (to simplify the commands needed during the protocol). From your working directory (i.e. rnaseq_workshop/refs), type: 
 ```
