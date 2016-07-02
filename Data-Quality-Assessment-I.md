@@ -37,7 +37,7 @@ Reference:
 
 ---
 
-| [[Previous Section|Getting Data for Workshop]] | [[This Section|Data Quality Assessment]] | [[Next Section|Adapter Removal, Trimming, and Filtering]] |
+| [[Previous Section|Getting Data for Workshop]] | [[This Section|Data Quality Assessment ]] | [[Next Section|Adapter Removal, Trimming, and Filtering]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
 | [[Getting Data for Workshop|Getting Data for Workshop]]| [Data Quality Assessment|Data Quality Assessment]]| [[Adapter Removal, Trimming, and Filtering|Adapter Removal, Trimming, and Filtering]]         |
  
