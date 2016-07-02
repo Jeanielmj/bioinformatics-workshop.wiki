@@ -1,20 +1,57 @@
 ##File Formats
-
 Before attempting to perform any RNA-seq data analysis, we must first develop an understanding of the input file formats used in most RNA-seq analysis workflows and several file formats specific to the analysis tools used in this workshop. 
 
 Input file formats commonly used in sequencing analysis:
-* FASTA
-* FASTQ  
-* GTF
+* [FASTQ](http://maq.sourceforge.net/fastq.shtml)
+* [FASTA](http://www.ncbi.nlm.nih.gov/BLAST/blastcgihelp.shtml)  
+* [GTF](http://useast.ensembl.org/info/website/upload/gff.html)
 
 File types specific to analysis tools:
-* SAM/BAM 
-* BED file
+* [SAM/BAM](http://samtools.sourceforge.net/SAMv1.pdf) 
+* [BED file](http://useast.ensembl.org/info/website/upload/bed.html)
 * junctions.bed file
 * Cufflinks output files 
 
+---
 
--------------
+### [[FASTQ Format|http://maq.sourceforge.net/fastq.shtml]] 
+FASTQ format is a next generation sequencing specific format for storing
+read sequence data. It includes a read quality score along with FASTA-like
+sequence information. This format is used to describe each RNA-seq read
+individually and is an accepted input to most sequence aligners. 
+
+A FASTQ file normally uses four lines per sequence:
+- Line 1 begins with a '@' character and is followed by a sequence identifier and an optional description (like a FASTA title line).
+- Line 2 is the raw sequence letters.
+- Line 3 begins with a '+' character and is optionally followed by the same sequence identifier (and any description) again.
+- Line 4 encodes the quality values encoded in ASCII space for the sequence in Line 2
+
+As such the 2nd and 4th line must have the same length.
+
+Example of a FASTQ file containing multiple sequences:
+```
+@EAS54_6_R1_2_1_413_324
+CCCTTCTTGTCTTCAGCGTTTCTCC
++
+;;3;;;;;;;;;;;;7;;;;;;;88
+@EAS54_6_R1_2_1_540_792
+TTGGCAGGCCAAGGCCGATGGATCA
++
+;;;;;;;;;;;7;;;;;-;;;3;83
+@EAS54_6_R1_2_1_443_348
+GTTGCTTCTGGCGTGGGTGGGGGGG
++EAS54_6_R1_2_1_443_348
+;;;;;;;;;;;9;7;;.7;393333
+```
+**On quality encodings**: The quality scores are “Q scores”, which differ depending on the sequencer
+and even the version number of the base calling software, but typically are something like
+Q = −10log10(p), where p is the probability that the corresponding base call is incorrect.
+In order to keep the size of the fastq files down, this Q score is rounded to the nearest
+integer and then converted to the ascii character corresponding to that integer. It is this
+string of ascii characters that appears on the fourth line for each read in a fastq file
+
+---
+
 ###[[FASTA format|http://www.ncbi.nlm.nih.gov/BLAST/blastcgihelp.shtml]]
 
 A sequence in FASTA format begins with a single-line description, followed by lines of sequence data. The description line (defline) is distinguished from the sequence data by a greater-than (">") symbol at the beginning. It is recommended that all lines of text be shorter than 80 characters in length. An example sequence in FASTA format is:
@@ -54,36 +91,6 @@ For those programs that use amino acid query sequences (BLASTP and TBLASTN), the
 
 
 ---------------
-### [[FASTQ Format|http://maq.sourceforge.net/fastq.shtml]] 
-
-FASTQ format is a next generation sequencing specific format for storing
-read sequence data. It includes a read quality score along with FASTA-like
-sequence information. This format is used to describe each RNA-seq read
-individually and is an accepted input to most sequence aligners. 
-
-A FASTQ file normally uses four lines per sequence:
-- Line 1 begins with a '@' character and is followed by a sequence identifier and an optional description (like a FASTA title line).
-- Line 2 is the raw sequence letters.
-- Line 3 begins with a '+' character and is optionally followed by the same sequence identifier (and any description) again.
-- Line 4 encodes the quality values for the sequence in Line 2, and must contain the same number of symbols as letters in the sequence.
-
-Example of a FASTQ file containing multiple sequences:
-```
-@EAS54_6_R1_2_1_413_324
-CCCTTCTTGTCTTCAGCGTTTCTCC
-+
-;;3;;;;;;;;;;;;7;;;;;;;88
-@EAS54_6_R1_2_1_540_792
-TTGGCAGGCCAAGGCCGATGGATCA
-+
-;;;;;;;;;;;7;;;;;-;;;3;83
-@EAS54_6_R1_2_1_443_348
-GTTGCTTCTGGCGTGGGTGGGGGGG
-+EAS54_6_R1_2_1_443_348
-;;;;;;;;;;;9;7;;.7;393333
-```
-
----
 
 ### [[GTF format|http://useast.ensembl.org/info/website/upload/gff.html]]
 
