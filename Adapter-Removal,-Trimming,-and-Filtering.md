@@ -24,5 +24,12 @@ Trimmomatic report
 Input Reads: 9619406 Surviving: 7443332 (77.38%) Dropped: 2176074 (22.62%) TrimmomaticSE: Completed successfully
 ```
 
-When the task is completed, create a new FastQC report, to verify that the adaptor has been removed. 
+To assess the quality of processed data you should run FastQC for the files with the index “paired”. You will see that there are no longer any red crosses in the FastQC report for these files, which suggests that our processing was successful.
 
+Now we can use these reads for our downstream analysis.
+
+---
+
+| [[Previous Section|Data Quality Assessment]] | [[This Section|Adapter Removal, Trimming, and Filtering]] | [[Next Section|Overview of Tuxedo Protocol]] |
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[Data Quality Assessment|Data Quality Assessment]]| [[Adapter Removal, Trimming, and Filtering|Adapter Removal, Trimming, and Filtering]]| [[Overview of Tuxedo Protocol|Overview of Tuxedo Protocol]]   
