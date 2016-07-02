@@ -1,11 +1,10 @@
 ## The data we’ll be looking at
-This guide will use __bp, singe/paired end reads generated using the Illumina Genome Analyzer.
+This guide will use __ bp, singe/paired end reads generated using the Illumina Genome Analyzer.
 The RNA sample used was a ______ _______ cell line, taken from this experiment [Link](link)
 
 The data comes off the machine in “fastq” format. 
 
 http://bioinf.wehi.edu.au/bioinfosummer2010/materials/RNAseq_Mapping_Tutorial.pdf
-
 
 
 ## Getting Data
