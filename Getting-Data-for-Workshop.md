@@ -83,3 +83,8 @@ In your current directory, you should have, in addition to "Drosophila_melanogas
 We can now remove the compacted file. Run: `rm GSE32038_simulated_fastq_files.tar.gz`
 
 Now that we have got all the required data sets, we are ready to run pre-processing on our raw sequence data before analysis.
+
+---
+| [[Previous Section|RNA-seq File Formats and Software-Specific Files]] | [[This Section|Getting Data for Analysis]] | [[Next Section|Data Quality Assessment]] |
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[RNA-seq File Formats and Software-Specific Files|RNA-seq File Formats and Software-Specific Files]]| [[Getting Data for Analysis|Getting Data for Analysis]]| [[Data Quality Assessment|Data Quality Assessment]]         |
