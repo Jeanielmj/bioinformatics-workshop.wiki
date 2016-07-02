@@ -32,7 +32,8 @@ Use the [[FastQC Documentation on Analysis Modules|http://www.bioinformatics.bab
 These FastQC quality plots give valid and important insights into the read quality and might potentially raise awareness about library preparation problems that might have occurred. After potential problems have been identified and noted down, one would try to remove several errors by using trimming tools such as Trimmomatic to remove low quality bases from the sequence end and (potentially more importantly) to also remove remaining adapters from the reads. 
 
 Reference:
-* https://www.biostars.org/p/191504/
+* https://www.biostars.org/p/191504/ -- A tutorial on the basics of the Phred score concept and introduction of important quality metrics used in a majority of quality control bioinformatics tools such as FastQC 
+* 
 
 ---
 
