@@ -50,6 +50,10 @@ In order to keep the size of the fastq files down, this Q score is rounded to th
 integer and then converted to the ascii character corresponding to that integer. It is this
 string of ascii characters that appears on the fourth line for each read in a fastq file
 
+For example, if the probability of an error p equals 0.01, then the corresponding quality score will be -10log10(0.01)=20; if p = 0.001, then Q=-10log10(0.001)=30. But, as we can see in the fourth line of the example, the FASTQ file does not contain any double-digit numbers and instead has only some odd characters. These are special ASCII characters that are used to encode quality values with a single symbol, rather than a double or triple digit. Such single character encoding is necessary because we want to have one-to-one correspondence between each nucleotide on line 2 and each score on line 4. This is only achievable with the use of a single character on both lines.
+
+The first 32 items in the ASCII table are non-printing characters. Therefore, to assign a printing symbol to a quality value, we should start from the 33rd item. It means that the quality value of 1 will correspond to the symbol “!”, a quality value of 10 to “*”, and so on. This type of quality encoding is called Phred33 and is the most common way of storing sequence quality information. For example, Phred33 is used in the output files of Illumina sequencing platforms.
+
 ---
 
 ###[[FASTA format|http://www.ncbi.nlm.nih.gov/BLAST/blastcgihelp.shtml]]
