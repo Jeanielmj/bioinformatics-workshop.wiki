@@ -1,7 +1,8 @@
 > To complete:
 * Decide which Unix Tutorial to use (how many hours can we allocate?)
 * Complete Version Control with Git--trim tutorial & include cloning. 
-* Fill in Tuxedo Protocol with details for "Overview of RNA-Seq"
+* Fill in Tuxedo Protocol Diagram with details for "Overview of RNA-Seq"
+* Intergrate Overview and Software into 1 page
 * maybe mention some NGS platforms under "RNA-seq raw data" section on "RNA-Seq Input Data" page
 * 
 
