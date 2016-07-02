@@ -30,14 +30,9 @@ FASTQC has many parameters, but in a simple case we only need to specify -o (pat
           
           $  bsub -q short -W 1:00 -R rusage[mem=2048] -J "fastQC_job" -o fastQC_report fastqc -t 8 *.fq.gz
  
-When the task is completed, the FastQC report, will be in the folder specified as the output location. Since it takes a while to run FastQC in our raw sequence data, it has been done a head of time for you. You can download the FastQC report at this [link]().
+When the task is completed, the FastQC report, will be in the folder specified as the output location. Since it takes a while to run FastQC in our raw sequence data, it has been done ahead of time for you. You can download the FastQC reports at this [link]().
 
-The graphic report, which is the most interesting output for us, is the .html file. 
-Download it, and open it in any browser.
-
-The FASTQC report is divided into several sections. For example, you can find general information about number and length of reads in the first section, called, “Basic statistics”. The list of potentially undeleted adapters will be in the section, titled, “overrepresented sequences”. Detailed explanation related to the meaning of, and potential problems with, each section of the FASTQC report can be found on this page.
-
-Use the [[FastQC Documentation on Analysis Modules|http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/]] to help interpret the results in the report.
+The graphic report, which is the most interesting output for us, is the .html file. Open it in any browser.
 
 [Link to discussion of our dataset quality](link)
 
@@ -48,7 +43,7 @@ Reference:
 
 ---
 
-| [[Previous Section|Getting Data for Workshop]] | [[This Section|Data Quality Assessment]] | [[Next Section|Adapter Removal, Trimming, and Filtering]] |
+| [[Previous Section|Getting Data for Analysis]] | [[This Section|Data Quality Assessment]] | [[Next Section|Adapter Removal, Trimming, and Filtering]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[Getting Data for Workshop|Getting Data for Workshop]]| [[Data Quality Assessment|Data Quality Assessment]]| [[Adapter Removal, Trimming, and Filtering|Adapter Removal, Trimming, and Filtering]]         |
+| [[Getting Data for Analysis|Getting Data for Analysis]]| [[Data Quality Assessment|Data Quality Assessment]]| [[Adapter Removal, Trimming, and Filtering|Adapter Removal, Trimming, and Filtering]]|
  
