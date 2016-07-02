@@ -28,11 +28,12 @@ FASTQC has many parameters, but in a simple case we only need to specify -o (pat
 
 * Perform QC 
           
-          $ fastqc –t 8 filename.fastq
+          $  bsub -q short -W 1:00 -R rusage[mem=2048] -J "fastQC_job" -o fastQC_report fastqc -t 8 *.fq.gz
+ 
+When the task is completed, the FastQC report, will be in the folder specified as the output location. Since it takes a while to run FastQC in our raw sequence data, it has been done a head of time for you. You can download the FastQC report at this [link]().
 
-This creates 2 directories with output in HTML format for visual inspection in a browser, key statistics and tests are in text file. 
-
-The graphic report, which is the most interesting output for us, is the .html file. Download it, and open it in any browser.
+The graphic report, which is the most interesting output for us, is the .html file. 
+Download it, and open it in any browser.
 
 The FASTQC report is divided into several sections. For example, you can find general information about number and length of reads in the first section, called, “Basic statistics”. The list of potentially undeleted adapters will be in the section, titled, “overrepresented sequences”. Detailed explanation related to the meaning of, and potential problems with, each section of the FASTQC report can be found on this page.
 
