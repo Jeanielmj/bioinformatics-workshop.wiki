@@ -2,8 +2,8 @@
 
 ![Preprocessing Flowchart](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PreprocessingFlowchart2.jpg)
 
-> Data Quality Assessment :
-* **Identify poor/ bad sample and contaminates**
+> Purpose of Data Quality Assessment:
+* **Identify poor/ bad sample and contaminates**  (e.g. problems during library preparation, sequencing that might have occurred)
 * Trimming: remove bad bases from read
 * Filtering: remove bad reads from library 
 
@@ -28,6 +28,8 @@ Try to run FastQC on your FASTQ files:
 This creates 2 directories with output in HTML format for visual inspection in a browser, key statistics and tests are in text file.
 
 Use the [[FastQC Documentation on Analysis Modules|http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/]] to help interpret the results in the report.
+
+These FastQC quality plots give valid and important insights into the read quality and might potentially raise awareness about library preparation problems that might have occurred. After potential problems have been identified and noted down, one would try to remove several errors by using trimming tools such as Trimmomatic to remove low quality bases from the sequence end and (potentially more importantly) to also remove remaining adapters from the reads. 
 
 Reference:
 * https://www.biostars.org/p/191504/
