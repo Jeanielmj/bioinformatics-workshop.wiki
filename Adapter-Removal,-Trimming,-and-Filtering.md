@@ -1,3 +1,7 @@
+* https://wiki.hpcc.msu.edu/display/Bioinfo/Trimmomatic
+* http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
+* https://www.biostars.org/p/191505/
+
 Based on the results of our FastQC quality reports, we will now run appropriate trimming and filtering of the sequencing reads. In this tutorial we are going to filter and trim sequences using [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).
 
 [Trimmomatic Manual: V0.32](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
