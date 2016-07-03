@@ -15,7 +15,7 @@
     <li>[[RNA-Seq Input Data]]</li>
     <li>[[RNA-seq File Formats and Software-Specific Files]]</li>
   </ol>
-  <li><strong>Module 2 Data Pre-processing</strong></li>
+  <li><strong>Module 2 Initial Read Assessment and Processing </strong></li>
   <ol start="i">
     <li>[[Getting Data for Analysis]]</li>
     <li>[[Data Quality Assessment]]</li>
