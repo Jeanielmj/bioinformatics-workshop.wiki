@@ -1,6 +1,5 @@
 A typical RNA-seq experiment consists of the following steps:
 ![RNA-Seq Workflow](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/RNA-SeqWorkflow.PNG)
-
 Source: [The RNA-seqlopedia](http://rnaseq.uoregon.edu/#exp-design) 
 
 ### Pre-Analysis: Experimental Design, RNA Preparation, Library Preparation, and Sequencing
@@ -22,12 +21,10 @@ The focus of this workshop is to outline current standards and resources for the
 In this tutorial, we address most of the major analysis steps for a typical RNA-seq experiment, which involve quality control, read alignment with a reference genome, obtaining metrics for gene and transcript expression, and approaches for detecting differential gene expression.
 
 #### Outline of RNA-seq data analysis workflow in this tutorial
-
 ##### 1. Pre-processing of sequencing reads (Module 2)
 ![Preprocessing Flowchart](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PreprocessingFlowchart2.jpg)
 
-*Quality control checks should be applied pertinently at different stages of the analysis to ensure both reproducibility and reliability of the results.**
-
+**Quality control checks should be applied pertinently at different stages of the analysis to ensure both reproducibility and reliability of the results.**
 Before alignment/mapping of RNA-seq reads to a reference, they must be processed for a number of reasons, including:
 * Demultiplex by index or barcode
 * Remove adapter sequences
@@ -36,7 +33,7 @@ Before alignment/mapping of RNA-seq reads to a reference, they must be processed
 * Filter reads by k-mer coverage
 * Normalize k-mer coverage
 
-#### Software/ Tool
+###### Software/ Tool
 i. FastQC, for raw sequence data QC and post-alignment QC
 
 ii. Trimmomatic, for trimming and filtering Illumina sequence data as well as removing adapters
@@ -50,17 +47,15 @@ sequencer to biological insights through the use of popular RNA-seq analysis pac
 
 ![TuxedoProtocol](link) 
 
-#### Software/ Tool
-#### For analysis stage:
+###### Software/ Tool
 i. TopHat2, for read alignment;
 
 ii. Cufflinks, for transcript assembly or genome annotation; and
 
 iii. Cuffdiff, for transcript and gene quantification.
 
-
+### Installation
 MGHPCC servers have many bioinformatics programs/ softwares installed already.
-
 The biocluster uses 'modules' to systematically organize, version control, and load software and libraries.
 
 Try the command ` module ` to see all of your available options with the tool.
