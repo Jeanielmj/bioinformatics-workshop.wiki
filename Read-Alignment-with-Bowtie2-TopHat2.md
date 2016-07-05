@@ -15,6 +15,7 @@ Use Tophat2 to aligns RNA-Seq reads to mammalian-sized genomes using the ultra h
 * [Tophat Tutorial](https://ccb.jhu.edu/software/tophat/tutorial.shtml) 
 
 TopHat2 usage:
+
 `tophat2 [options]* <genome_index_base> <reads1_1[,...,readsN_1]> [reads1_2,...readsN_2]`
 
 > When running TopHat with _paired reads_ it is _critical_ that the *_1 files and the *_2 files appear in separate comma-delimited lists, and that the order of the files in the two lists is the same. 
