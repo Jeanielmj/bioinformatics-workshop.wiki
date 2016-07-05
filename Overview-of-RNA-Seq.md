@@ -26,7 +26,9 @@ In this tutorial, we address most of the major analysis steps for a typical RNA-
 ##### 1. Pre-processing of sequencing reads (Module 2)
 ![Preprocessing Flowchart](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PreprocessingFlowchart2.jpg)
 
-Before either de novo assembly or alignment/mapping of RNA-seq reads to a reference, they must be processed for a number of reasons:
+*Quality control checks should be applied pertinently at different stages of the analysis to ensure both reproducibility and reliability of the results.**
+
+Before alignment/mapping of RNA-seq reads to a reference, they must be processed for a number of reasons, including:
 * Demultiplex by index or barcode
 * Remove adapter sequences
 * Trim reads by quality
@@ -35,7 +37,13 @@ Before either de novo assembly or alignment/mapping of RNA-seq reads to a refere
 * Normalize k-mer coverage
 
 ##### 2. Analysis (Module 3)
-![TuxedoProtocol](link)
+RNA-seq has a wide variety of applications (such as differential expression, alternative splicing detection, allele
+specific expression), thus there is no single analysis pipeline for all the analysis scenarios. Scientists plan experiments and adopt different analysis strategies depending on the organism being studied and, most importantly, their research goals.
+
+The purpose of this workshop is to take users from the raw fastq files produced by the
+sequencer to biological insights through the use of popular RNA-seq analysis packages based on the Tuxedo protocol.
+
+![TuxedoProtocol](link) 
 
 ### References: 
 * For more comprehensive outline of RNA-Seq Data Analysis Workflow, visit [RNA-Seqlopedia](http://rnaseq.uoregon.edu/#analysis-aligning-reads-to-a-reference) - an overview of RNA-seq and of the choices necessary to carry out a successful RNA-seq experiment, written by the [Cresko Lab](http://creskolab.uoregon.edu/) of the University of Oregon
