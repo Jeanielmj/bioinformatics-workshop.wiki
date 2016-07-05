@@ -1,4 +1,5 @@
 [[Home]]
+[[Overview of Tuxedo Protocol ]]
 
 #Table of Contents
 <ol start="1">
@@ -23,8 +24,8 @@
   </ol>
   <li><strong>Module 3 Analysis: Tuxedo Protocol</strong></li>
   <ol start="i">
-    <li>[[Overview of Tuxedo Protocol ]]</li>
-    <li>[[Read Alignment with TopHat]]</li>
+    <li></li>
+    <li>[[Read Alignment with Bowtie2/TopHat2]]</li>
     <li>[[Transcript Assembly with Cufflinks]]</li>
     <li>[[Differential Analysis with Cuffdiff]]</li>
     <li>[[Visualization with CummeRbund]]</li>
