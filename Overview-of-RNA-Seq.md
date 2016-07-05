@@ -37,14 +37,12 @@ Before either de novo assembly or alignment/mapping of RNA-seq reads to a refere
 ##### 2. Analysis (Module 3)
 ![TuxedoProtocol](link)
 
-For more comprehensive outline of RNA-Seq Data Analysis Workflow, visit [RNA-Seqlopedia](http://rnaseq.uoregon.edu/#analysis-aligning-reads-to-a-reference) - an overview of RNA-seq and of the choices necessary to carry out a successful RNA-seq experiment, written by the [Cresko Lab](http://creskolab.uoregon.edu/) of the University of Oregon
-
 ### References: 
-* [The RNA-seqlopedia](http://rnaseq.uoregon.edu/) 
+* For more comprehensive outline of RNA-Seq Data Analysis Workflow, visit [RNA-Seqlopedia](http://rnaseq.uoregon.edu/#analysis-aligning-reads-to-a-reference) - an overview of RNA-seq and of the choices necessary to carry out a successful RNA-seq experiment, written by the [Cresko Lab](http://creskolab.uoregon.edu/) of the University of Oregon
+* Conesa et al. (2016) [A survey of best practices for RNA-seq data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
 * [[Next Generation Sequencing (NGS)/RNA Wikibooks|https://en.wikibooks.org/wiki/Next_Generation_Sequencing_(NGS)/RNA#Typical_workflow]]
 * [[Bioinformatics UCDavis September 2014 Workshop - Using the Command-Line for Analysis of High Throughput Sequence Data|http://bioinformatics.ucdavis.edu/docs/2014-september-workshop/]]
 * Anders, S, W Huber. (2010) [[Differential expression analysis for sequence count data|https://genomebiology.biomedcentral.com/articles/10.1186/gb-2010-11-10-r106]]. Genome Biol 11:R106.
-* Conesa et al. (2016) [A survey of best practices for RNA-seq data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
 
 ---
 
