@@ -2,7 +2,7 @@
 
 http://studylib.net/doc/10128759/rnaseq-analysis
 
-## Read Alignmnet with Bowtie2/ TopHat2 
+### Read Alignmnet with Bowtie2/ TopHat2 
 Alignment of sequencing reads to a reference genome is a core step
 in the analysis workflows for many high-throughput sequencing
 assays, including RNA-seq.
@@ -50,7 +50,7 @@ in library preparation protocols.
 Cuffdiff, a part of the Cufflinks package, takes the aligned reads from two or more conditions and reports genes and transcripts that are differentially expressed using a rigorous statistical analysis.
 
 
-#### Visualization with CummeRbund
+### Visualization with CummeRbund
 
 CummeRbund renders Cuffdiff output in publication-ready fig-ures and plots.
 
