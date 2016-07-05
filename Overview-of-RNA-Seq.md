@@ -36,6 +36,11 @@ Before alignment/mapping of RNA-seq reads to a reference, they must be processed
 * Filter reads by k-mer coverage
 * Normalize k-mer coverage
 
+#### Software/ Tool
+i. FastQC, for raw sequence data QC and post-alignment QC
+
+ii. Trimmomatic, for trimming and filtering Illumina sequence data as well as removing adapters
+
 ##### 2. Analysis (Module 3)
 RNA-seq has a wide variety of applications (such as differential expression, alternative splicing detection, allele
 specific expression), thus there is no single analysis pipeline for all the analysis scenarios. Scientists plan experiments and adopt different analysis strategies depending on the organism being studied and, most importantly, their research goals.
@@ -44,6 +49,23 @@ The purpose of this workshop is to take users from the raw fastq files produced 
 sequencer to biological insights through the use of popular RNA-seq analysis packages based on the Tuxedo protocol.
 
 ![TuxedoProtocol](link) 
+
+#### Software/ Tool
+#### For analysis stage:
+i. TopHat2, for read alignment;
+
+ii. Cufflinks, for transcript assembly or genome annotation; and
+
+iii. Cuffdiff, for transcript and gene quantification.
+
+
+MGHPCC servers have many bioinformatics programs/ softwares installed already.
+
+The biocluster uses 'modules' to systematically organize, version control, and load software and libraries.
+
+Try the command ` module ` to see all of your available options with the tool.
+
+Try the command ` module avail ` to see all of the loaded modules on the server.
 
 ### References: 
 * For more comprehensive outline of RNA-Seq Data Analysis Workflow, visit [RNA-Seqlopedia](http://rnaseq.uoregon.edu/#analysis-aligning-reads-to-a-reference) - an overview of RNA-seq and of the choices necessary to carry out a successful RNA-seq experiment, written by the [Cresko Lab](http://creskolab.uoregon.edu/) of the University of Oregon
