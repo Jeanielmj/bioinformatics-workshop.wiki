@@ -5,9 +5,11 @@ In this module, you will explore a fairly typical RNA-seq analysis workflow usin
 * Raw sequence data (fastq)
   * Simulated RNA-seq data are provided to you; the data contains 75 bp paired-end reads that have been generated in silico to replicate real gene count data from Drosophila. 
 The data simulates two biological groups with three biological replicates per group (6 samples total). 
-12 raw data files have been provided for all our further RNA-seq analysis:
-    *c1_r1, c1_r2, c1_r3 from the first biological condition
-    *c2_r1, c2_r2, and c2_r3 from the second biological condition
+
+      12 raw data files have been provided for all our further RNA-seq analysis:  
+      * c1_r1, c1_r2, c1_r3 from the first biological condition 
+      * c2_r1, c2_r2, and c2_r3 from the second biological condition
+
 * A reference genome, indexed for the Bowtie or Bowtie2 aligner 
 * Optionally, a set of known splice variants in the form of a GTF (gene transfer format) or GFF (gene feature format) file
 
