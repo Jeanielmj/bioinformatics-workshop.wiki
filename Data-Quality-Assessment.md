@@ -27,10 +27,34 @@ FASTQC has many parameters, but in a simple case we only need to specify -o (pat
 
     $  bsub -q short -W 1:00 -R rusage[mem=2048] -J "fastQC_job" -o fastQC_report fastqc -t 8 *.fq
 
-Or, we could write a shell script that would run the program for us. The script has already been written for you and is locted at `/home/username/rna_workshop/data/fastqc_job.sh`.
+Or, we could write a shell script that would run the program for us. (Due to time constraint, you will not be running the script, but we will spend some time looking through these commands to understand them.) 
 
-Due to time constraint, you will not be running the script, but we will spend some time looking through these commands to understand them. 
- 
+1. Change directory to where the raw sequence data are located.
+2. Open a new text called fastqc_job.sh using nano editor
+   ```
+   nano fastqc_job.sh
+   ```
+3. Start writing into the shell script as below: 
+   ```
+   #!/bin/bash
+
+   #BSUB -q short
+#BSUB -W 1:00
+#BSUB -n 8
+#BSUB -R "rusage[mem=2048]"
+#BSUB -J "fastQC_job"
+#BSUB -o myfastqc.out
+#BSUB -e myfastqc.err
+
+module load fastqc/0.10.1
+fastqc -t 8 *.fq
+```
+
+4. Submit your fastqc_job.sh 
+   ```
+   bsub < fastqc_job.sh
+   ```  
+
 When the task is completed, the FastQC reports will be in the folder specified as the output location. Since it takes a while to run FastQC on our raw sequence data, it has been done ahead of time for you. You can see the FastQC reports [here](link link link!!!).
 
 The graphic reports (.html files) contain quality plots which provide important insights into the read quality and might potentially raise awareness about library preparation problems or low sequence qualities. After potential problems have been identified and noted down, one would try to remove several errors by using trimming tools such as Trimmomatic to remove low quality bases from the sequence end and (potentially more importantly) to also remove remaining adapters from the reads. 
