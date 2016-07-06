@@ -1,3 +1,8 @@
+> Issues
+* `ln -s` command won't run at all to create softlink to Bowtie2Index 
+* Step 6-10 have not been tested
+* upload directory to tophat2 result
+
 ## Read Alignment with TopHat2
 
 TopHat2 is a fast splice junction mapper for RNA-Seq reads. Tophat2 does a transcriptome-aware alignment of the input sequences to a reference genome using the ultra high-throughput short read aligner [Bowtie2
@@ -22,7 +27,6 @@ TopHat2 command usage:
 > When running TopHat with _paired reads_ it is _critical_ that the *_1 files and the *_2 files appear in separate comma-delimited lists, and that the order of the files in the two lists is the same. 
 
 ## Running on MGHPCC
-
 1.   Load the following modules.
      ```
      $ module load bowtie2/2-2.1.0
@@ -75,21 +79,48 @@ tophat -p 2 -r 200 -G genes.gtf -o C2_R3_thout genome.fa data/GSM794488_C2_R3_1.
    $ bsub < tophat2_job.s
    ```
 
-6. Examine tophat2 results. Take a minute to look at the output files produced by one tophat run.
+6. Examine tophat2 results. Take a look at the output files produced by one tophat2 run.
    ```
    cd ../somewhere
-cd C1_R1_thout
-ls -l
- 
--rw-rw---- 1 daras G-801020 331M May 16 23:35 accepted_hits.bam
--rw------- 1 daras G-801020  563 May 16 23:35 align_summary.txt
--rw------- 1 daras G-801020   52 May 16 23:35 deletions.bed
--rw------- 1 daras G-801020   54 May 16 23:35 insertions.bed
--rw------- 1 daras G-801020 2.9M May 16 23:35 junctions.bed
-drwx------ 2 daras G-801020  32K May 16 23:35 logs
--rw------- 1 daras G-801020  184 May 16 23:35 prep_reads.info
--rw------- 1 daras G-801020  442 May 16 23:35 unmapped.bam
-```
+   cd C1_R1_thout
+   ls 
+   ```
 
+7. Examine a BAM file
+   ```
+   $ head accepted_hits.bam
+   $ samtools view accepted_hits.bam | head
+   ```
+
+8. Find a spliced alignment. 
+   
+   How is a spliced sequence represented in the BAM file?
+   Which field in our file contains the cigar score?
+   ```
+   # Finding Cigar score field
+   $ samtools view accepted_hits.sorted.bam | head  
+
+   # Let's parse the bam file to pull out just spliced alignments.
+   $ samtools view accepted_hits.sorted.bam | cut -f 1,6 | grep 'N'|head
+   ```
+  The CIGAR string "66M76N9M" represents a spliced sequence. The codes mean:
+   * 66M - the first 66 bases match the reference
+   * 76N - there are then 76 bases on the reference with no corresponding bases in the sequence (an intron)
+   * 9M - the last 17 bases match the reference
+ 
+9. Let's count spliced sequences
+   
+   How many spliced sequences are there in the C1_R1 alignment file?
+   ```
+   $ samtools view accepted_hits.sorted.bam | cut -f 6 | grep 'N' | wc -
+   ```
+
+10. Samtools flagstat
+   ```
+   # Lets run samtools flagstat on our tophat bam file:
+   $ samtools flagstat accepted_hits.sorted.bam
+   ```
+   
 Reference:
 * http://genomebiology.biomedcentral.com/articles/10.1186/gb-2013-14-4-r36
+* https://wikis.utexas.edu/display/bioiteam/Mapping+with+Tophat+Exercises
