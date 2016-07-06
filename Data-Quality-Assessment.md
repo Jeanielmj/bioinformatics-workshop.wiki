@@ -27,9 +27,11 @@ FASTQC has many parameters, but in a simple case we only need to specify -o (pat
 
     $  bsub -q short -W 1:00 -R rusage[mem=2048] -J "fastQC_job" -o fastQC_report fastqc -t 8 *.fq
 
-Or, we could write a shell script that would run the program for us. (Due to time constraint, you will not be running the script, but we will spend some time looking through these commands to understand them.) 
+Or, we could write a shell script that would run the program for us. 
+**(Due to time constraint, you will not be running the script, but we will spend some time looking through these commands to understand them.)**
 
 1. Change directory to where the raw sequence data are located.
+
 2. Open a new text called fastqc_job.sh using nano editor
    ```
    nano fastqc_job.sh
