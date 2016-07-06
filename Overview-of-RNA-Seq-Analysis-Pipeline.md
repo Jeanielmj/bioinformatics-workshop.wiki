@@ -190,7 +190,7 @@ computing environment, making RNA-seq expression analysis
 with Cuffdiff more compatible with many other advanced statistical
 analysis and plotting packages.
 
-### Software/ Tools Installation
+## Software/ Tools Installation
 MGHPCC servers have many bioinformatics programs/ softwares installed already.
 The biocluster uses 'modules' to systematically organize, version control, and load software and libraries.
 
@@ -198,6 +198,6 @@ Try the command ` module ` to see all of your available options with the tool.
 
 Try the command ` module avail ` to see all of the loaded modules on the server.
 
-Reference
+### Reference
 * Trapnell, C., Roberts, A., Goff, L., Pertea, G., Kim, D., Kelley, D. R., … Pachter, L. (2012). Differential gene and transcript expression analysis of RNA-seq experiments with TopHat and Cufflinks. Nature Protocols, 7(3), 562–78. doi:10.1038/nprot.2012.016
 * http://studylib.net/doc/10128759/rnaseq-analysis
