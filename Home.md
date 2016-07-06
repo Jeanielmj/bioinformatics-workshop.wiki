@@ -1,12 +1,10 @@
 > To complete:
 * Decide which Unix Tutorial to use (how many hours can we allocate?)
 * Complete Version Control with Git--trim tutorial & include cloning. 
-* Fill in Tuxedo Protocol Diagram with details for "Overview of RNA-Seq"
-* Intergrate Overview and Software into 1 page
-* maybe mention some NGS platforms under "RNA-seq raw data" section on "RNA-Seq Input Data" page
-* In File Format, might not need BED File format anymore
+* Intergrate Input data and file format into 1 page and In File Format, might not need BED File format anymore
 * Setting PATH/Environment Variable(Apa tu??!!!!) under "Getting Data for Analysis"
-*
+* Separate data set for QC and Analysis
+
 
 ## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis on MGHPCC
 
