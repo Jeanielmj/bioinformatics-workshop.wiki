@@ -1,3 +1,8 @@
+> Progress 
+* populate this page accordingly https://wikis.utexas.edu/display/bioiteam/Differential+expression+with+splice+variant+analysis+aug2012#Differentialexpressionwithsplicevariantanalysisaug2012-Step2:Runcufflinks 
+* more on exercises https://wikis.utexas.edu/display/bioiteam/Tuxedo+Suite+For+Splice+Variant+Analysis+and+Identifying+Novel+Transcripts+II
+* examining output file https://wikis.utexas.edu/display/bioiteam/Introduction+to+RNA+Seq+Short+Course+Commands
+
 ### Cufflinks
 Basic cufflinks command:
 `cufflinks accepted_hits.bam -G <gtffile> -o <outputdirectory> &>cufflinks.log &`
