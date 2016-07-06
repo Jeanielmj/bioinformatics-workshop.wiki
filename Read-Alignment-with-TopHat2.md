@@ -4,7 +4,7 @@
 * upload directory to tophat2 result
 * work on explanation on how TopHat works
 
-## Read Alignment with TopHat2
+## Step 1| Read Alignment with TopHat2
 
 TopHat2 is a fast splice junction mapper for RNA-Seq reads. Tophat2 does a transcriptome-aware alignment of the input sequences to a reference genome using the ultra high-throughput short read aligner [Bowtie2
 ](http://bowtie-bio.sourceforge.net/index.shtml), and then analyzes the mapping results to identify splice junctions between exons.
