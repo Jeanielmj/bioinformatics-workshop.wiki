@@ -2,6 +2,7 @@
 * `ln -s` command won't run at all to create softlink to Bowtie2Index 
 * Step 6-10 have not been tested
 * upload directory to tophat2 result
+* work on explanation on how TopHat works
 
 ## Read Alignment with TopHat2
 
