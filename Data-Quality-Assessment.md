@@ -25,9 +25,13 @@ First, load the module file for FastQC:
 
 FASTQC has many parameters, but in a simple case we only need to specify -o (path to output directory) and provide a list of FASTQ files on which we want to run quality control. In our example we should type the following:
 
-    $  bsub -q short -W 1:00 -R rusage[mem=2048] -J "fastQC_job" -o fastQC_report fastqc -t 8 *.fq.gz
+    $  bsub -q short -W 1:00 -R rusage[mem=2048] -J "fastQC_job" -o fastQC_report fastqc -t 8 *.fq
+
+Or, we could write a shell script that would run the program for us. The script has already been written for you and is locted at `/home/username/rna_workshop/data/fastqc_job.sh`.
+
+Due to time constraint, you will not be running the script, but we will spend some time looking through these commands to understand them. 
  
-When the task is completed, the FastQC reports will be in the folder specified as the output location. Since it takes a while to run FastQC on our raw sequence data, it has been done ahead of time for you. You can download the FastQC reports [here]().
+When the task is completed, the FastQC reports will be in the folder specified as the output location. Since it takes a while to run FastQC on our raw sequence data, it has been done ahead of time for you. You can see the FastQC reports [here](link link link!!!).
 
 The graphic reports (.html files) contain quality plots which provide important insights into the read quality and might potentially raise awareness about library preparation problems or low sequence qualities. After potential problems have been identified and noted down, one would try to remove several errors by using trimming tools such as Trimmomatic to remove low quality bases from the sequence end and (potentially more importantly) to also remove remaining adapters from the reads. 
 
