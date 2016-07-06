@@ -12,18 +12,17 @@
   <li><strong>Module 1 Introduction/ Overview </strong></li>
    <ol start="i"> 
     <li>[[Overview of RNA-seq]]</li>
-    <li>[[RNA-Seq Input Data]]</li>
-    <li>[[RNA-seq File Formats and Software-Specific Files]]</li>
-  </ol>
-  <li><strong>Module 2 Initial Read Assessment and Processing </strong></li>
-  <ol start="i">
+    <li>[[Overview of RNA-Seq Analysis Pipeline]]</li>
+    <li>[[RNA-Seq Input Data]] and [[RNA-seq File Formats and Software-Specific Files]]</li>
     <li>[[Getting Data for Analysis]]</li>
+  </ol>
+  <li><strong>Module 2 Quality Control </strong></li>
+  <ol start="i">
     <li>[[Data Quality Assessment]]</li>
     <li>[[Adapter Removal, Trimming, and Filtering]]</li> 
   </ol>
   <li><strong>Module 3 Analysis: Tuxedo Protocol</strong></li>
   <ol start="i">
-    <li>[[Overview of Tuxedo Protocol ]]</li>
     <li>[[Read Alignment with Bowtie2/TopHat2]]</li>
     <li>[[Transcript Assembly with Cufflinks]]</li>
     <li>[[Differential Analysis with Cuffdiff]]</li>
