@@ -1,4 +1,14 @@
-## Differential analysis with Cuffdiff
+### Cuffdiff
+
+Cuffdiff identifies differentially expressed transcripts.
+
+Basic cudddiff command:
+`cuffdiff <transcripts.combined.gtf> <sample1_replicate1.sam[GSAF:,...,sample1_replicateM]> <sample2_replicate1.sam[GSAF:,...,sample2_replicateM.sam]>... [sampleN.sam_replicate1.sam[GSAF:,...,sample2_replicateM.sam]] &>cuffdiff.log &`
+
+Input:
+* transcripts.combined.gtf : Combined gtf for all samples output by cuffcompare
+
+sam files :  Alignment files for each replicate of sample1 (seperated by commas) followed by Alignment files for each replicate of sample2 (seperated by commas)
 
 Identify differentially expressed genes and transcripts  
 5| Run Cuffdiff by using the merged transcriptome assembly along with the BAM files from TopHat for each replicate:
