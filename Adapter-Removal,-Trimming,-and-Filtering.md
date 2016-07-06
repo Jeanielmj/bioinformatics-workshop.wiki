@@ -1,8 +1,10 @@
+> In progress (July 6th)
+
 * https://wiki.hpcc.msu.edu/display/Bioinfo/Trimmomatic
 * http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
 * https://www.biostars.org/p/191505/
 
-Based on the results of our FastQC quality reports, we will now run appropriate trimming and filtering of the sequencing reads. In this tutorial we are going to filter and trim sequences using [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).
+Based on the results of our FastQC quality reports, we will then run appropriate trimming and filtering of the sequencing reads. In this tutorial we are going to filter and trim sequences using [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).
 
 [Trimmomatic Manual: V0.32](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
 
@@ -28,11 +30,36 @@ We will use Trimmomatic to remove adapters (ILLUMINACLIP) and use a sliding wind
 
 First, load the module file for FastQC:
 
-    $ module load Trimmomatic
+    $ module load trimmomatic/0.32
 
 then you will get information on how to run Trimmomatic
 
     To run Trimmomatic use 'java -jar $TRIM/trimmomatic'.
+
+You can then run Trimmomatic with any of its given parameters (examples below)
+
+##### Adapter sequences
+The MGHPCC has many of the typical adapter sequences already available.  Those files are in
+`/share/pkg/trimmomatic/0.32/adapters`
+
+A current list (2016-07-026):
+* NexteraPE-PE.fa
+* TruSeq2-PE.fa  
+* TruSeq2-SE.fa  
+* TruSeq3-PE-2.fa  
+* TruSeq3-PE.fa  
+* TruSeq3-SE.fa
+
+#### Examples
+Adapter Trimming Example
+
+An example of a Trimmomatic command that trims off adapter sequences from paired-end data would be
+```
+java -jar $TRIM/trimmomatic PE seqfile_R1_001.fastq seqfile_R2_001.fastq s1_pe s1_se s2_pe s2_se ILLUMINACLIP:/mnt/research/common-data/Bio/Trimmomatic/adapters/TruSeq3-PE.fa:2:30:10
+```
+
+
+
 
 
 
