@@ -21,7 +21,7 @@
     <li>[[Data Quality Assessment]]</li>
     <li>[[Adapter Removal, Trimming, and Filtering]]</li> 
   </ol>
-  <li><strong>Module 3 Analysis: Tuxedo Protocol</strong></li>
+  <li><strong>Module 3 Tuxedo Pipeline</strong></li>
   <ol start="i">
     <li>[[Introduction: The Tuxedo Pipeline]]</li>
     <li>[[Read Alignment with TopHat2]]</li>
