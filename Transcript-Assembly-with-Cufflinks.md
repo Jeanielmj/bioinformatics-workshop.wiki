@@ -25,8 +25,7 @@ Examine cufflinks results
 bla bla bla
 ```
 
-
-### Step 3| Create a file called assemblies.txt that lists the assembly file for each sample. The file should contain the following lines: 
+3.Create a file called assemblies.txt that lists the assembly file for each sample. The file should contain the following lines: 
 ```
 ./C1_R1_clout/transcripts.gtf 
 ./C2_R2_clout/transcripts.gtf 
@@ -35,8 +34,7 @@ bla bla bla
 ./C1_R3_clout/transcripts.gtf 
 ./C2_R3_clout/transcripts.gtf
 ```
-
-#### Step 4| Run Cuffmerge on all your assemblies to create a single merged transcriptome annotation: 
+4. Run Cuffmerge on all your assemblies to create a single merged transcriptome annotation: 
 ```
 cuffmerge -g genes.gtf -s genome.fa -p 8 assemblies.txt
 ```
