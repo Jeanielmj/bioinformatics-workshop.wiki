@@ -21,43 +21,6 @@ For example, in sequence alignment, the strategy to be adopted depends on the or
 The focus of this workshop is to outline current standards and resources for the bioinformatics analysis of RNA-seq data.
 In this tutorial, we address most of the major analysis steps for a typical RNA-seq experiment, which involve quality control, read alignment with a reference genome, obtaining metrics for gene and transcript expression, and approaches for detecting differential gene expression.
 
-#### Outline of RNA-seq data analysis workflow in this tutorial
-##### 1. Pre-processing of sequencing reads (Module 2)
-![Preprocessing Flowchart](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PreprocessingFlowchart2.jpg)
-
-**Quality control checks should be applied pertinently at different stages of the analysis to ensure both reproducibility and reliability of the results.**
-
-Quality control for sequence reads data involves the analysis of
-* sequence quality, 
-* GC content, 
-* presence of adaptors,
-* overrepresented k-mers, and
-* duplicated reads, 
-in order to detect sequencing errors, PCR artifacts, or contaminations.
- 
-FastQC is a popular tool to perform these analyses, pre-alignment and post-alignmnet, on Illumina reads.
-Software tool such as Trimmomatic can then be used to filter low-quality reads, trim adaptor sequences, and eliminate poor-quality bases.
-
-##### 2. Analysis (Module 3)
-The Tuxedo protocol will take users from the raw fastq files to biological insights (on differential gene/ transcript expression) through the use of TopHat2 and Cufflinks.
-
-![TuxedoProtocol](link) 
-
-###### Software/ Tool
-i. TopHat2, for read alignment;
-
-ii. Cufflinks, for transcript assembly or genome annotation; and
-
-iii. Cuffdiff, for transcript and gene quantification.
-
-### Installation
-MGHPCC servers have many bioinformatics programs/ softwares installed already.
-The biocluster uses 'modules' to systematically organize, version control, and load software and libraries.
-
-Try the command ` module ` to see all of your available options with the tool.
-
-Try the command ` module avail ` to see all of the loaded modules on the server.
-
 ### References: 
 * For more comprehensive outline of RNA-Seq Data Analysis Workflow, visit [RNA-Seqlopedia](http://rnaseq.uoregon.edu/#analysis-aligning-reads-to-a-reference) - an overview of RNA-seq and of the choices necessary to carry out a successful RNA-seq experiment, written by the [Cresko Lab](http://creskolab.uoregon.edu/) of the University of Oregon
 * Conesa et al. (2016) [A survey of best practices for RNA-seq data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
