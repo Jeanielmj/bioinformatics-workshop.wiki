@@ -30,7 +30,7 @@ In this tutorial, we address most of the major analysis steps for a typical RNA-
 
 ---
 
-| [[Previous Section|Version Control with Git]] | [[This Section|Overview of RNA-seq]] | [[Next Section|Software for RNA-seq Analysis]] |
+| [[Previous Section|Git Tutorial]] | [[This Section|Overview of RNA-seq]] | [[Next Section|Software for RNA-seq Analysis]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[Version Control with Git|Version Control with Git]]| [[Overview of RNA-seq|Overview of RNA-seq]]| [[Software for RNA-seq Analysis|Software for RNA-seq Analysis]]         |
+| [[Git Tutorial|Git Tutorial]]| [[Overview of RNA-seq|Overview of RNA-seq]]| [[Software for RNA-seq Analysis|Software for RNA-seq Analysis]]         |
  
