@@ -1,14 +1,7 @@
-**Pre-processing Flowchart**
-
-![Preprocessing Flowchart](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PreprocessingFlowchart2.jpg)
-
-### Purpose of pre-processing data quality control (garbage in, garbage out)
-
-(1) assess the quality of DNA sequencing data, and 
-
-(2) filter out low quality sequences,
-
-in order to achieve better results in the downstream analysis. 
+### Purpose of data quality control
+* assess the quality of DNA sequencing data, and 
+* filter out low quality sequences,
+in order to achieve better results in the downstream analysis.  (garbage in, garbage out)
 
 Because no sequencing technology is perfect, raw reads inevitably contain sequencing errors. 
 Common problems that can affect downstream analysis:
@@ -17,11 +10,10 @@ Common problems that can affect downstream analysis:
 * Overabundant sequence duplicates
 * Library contamination
 
-## Quick Read Assessment 
+### Read Quality Assessment 
 As you now know, the FASTQ format is a next generation sequencing specific format for storing raw sequence reads as well as the sequencer's assessment of the probability of each base being correctly called (i.e. read quality score). Therefore, the very first step of fragment analysis is quality control and filtering. This step aims to remove low quality reads.
 There are a number of tools for evaluating the quality of sequencing based on the FASTQ file itself, but a commonly used one is [[FastQC|http://www.bioinformatics.babraham.ac.uk/projects/fastqc/]].
 
-## Software/ Tool
 ### What is FastQC? 
 FastQC is an application which reads raw sequence data from high throughput sequencers and runs a set of quality checks to produce a report which allows you to quickly assess the overall quality of your run, and to spot any potential problems or biases.
 This software can be run in one of two modes. It can either run as a stand alone interactive application (i.e. desktop application) for the immediate analysis of small numbers of FASTQ files, or it can be run in a non-interactive mode (i.e. linux command-line) where it would be suitable for integrating into a larger analysis pipeline for the systematic processing of large numbers of files. In either case, the result is a set of files, including an web report of the results. 
