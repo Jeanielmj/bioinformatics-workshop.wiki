@@ -5,8 +5,7 @@
 * upload directory to tophat2 result
 * work on explanation on how TopHat works
 
-## Step 1| Read Alignment with TopHat2
-
+### Tophat2
 TopHat2 is a fast splice junction mapper for RNA-Seq reads. Tophat2 does a transcriptome-aware alignment of the input sequences to a reference genome using the ultra high-throughput short read aligner [Bowtie2
 ](http://bowtie-bio.sourceforge.net/index.shtml), and then analyzes the mapping results to identify splice junctions between exons.
 
@@ -29,6 +28,7 @@ TopHat2 command usage:
 > When running TopHat with _paired reads_ it is _critical_ that the *_1 files and the *_2 files appear in separate comma-delimited lists, and that the order of the files in the two lists is the same. 
 
 ## Running on MGHPCC
+### Step 1| Read Alignment with TopHat2
 1.   Load the following modules.
      ```
      $ module load bowtie2/2-2.1.0
