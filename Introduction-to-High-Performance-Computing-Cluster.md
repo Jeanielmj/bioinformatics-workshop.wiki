@@ -57,6 +57,7 @@ Job should be submitted with parameters such as queue name, estimated runtime, j
      $ bsub -q short -W 1:00 –R rusage[mem=2048] -J "Myjob" -o hpc.out -e hpc.err wc –l reads.fq
 
 Common Job Submission "options"
+
 | Option flag | Description|
 |----------|:---------------------| 
 | -q | Name of queue to use. On our systems, possible values are “short” (<=4 hrs execution time), “long” and “interactive” |
