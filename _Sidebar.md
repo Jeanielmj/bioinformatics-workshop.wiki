@@ -4,7 +4,6 @@
 <ol start="1">
   <li><strong>Module 0 Setting Up for Data Analysis</strong></li>
    <ol start="i">
-    <li>[[UNIX Introduction]]</li>
     <li>[[Introduction to High Performance Computing Cluster]]</li>
     <li>[[The Unix Shell Bootcamp]]</li>
     <li>[[Git Tutorial]]</li>
