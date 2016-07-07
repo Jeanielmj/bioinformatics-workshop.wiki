@@ -19,9 +19,9 @@ Output:
 ### Running on MGHPCC
 Step 1. Read alignment with tophat2 which we did in previous section. 
 
-Step 2. Assemble transcripts for each sample
+### Step 2. Run cufflinks
 
-Create a script, `cufflinks_job.sh` in the current directory where we have Tophat2 outputs
+To assemble transcripts for each sample, first create a script, `cufflinks_job.sh` in the current directory where we have the Tophat2 outputs.
 
 ```
 #!/bin/bash
@@ -44,22 +44,18 @@ cufflinks -p 8 -o C2_R2_clout C2_R2_thout/accepted_hits.bam
 cufflinks -p 8 -o C2_R3_clout C2_R3_thout/accepted_hits.bam
 ```
 
-Submit the job 
-
-`bsub < cufflinks_job.sh`
+Submit the job: `bsub < cufflinks_job.sh`
 
 When the job is done, go to one of the output directory, say `C1_R1_clout`
-
 ````
 cd ./C1_R1_clout
 ls 
-``` 
-You should see all the files as listed below:
-```
+# You should see all the files as listed below:
 genes.fpkm_tracking  isoforms.fpkm_tracking  transcripts.gtf
 ```
 
-Step 3. Create a file called assemblies.txt that lists the assembly file for each sample. 
+### Step 3. Merging assemblies using cuffmerge 
+Create a file listing the paths of all per-sample transcripts.gtf files, then pass that to cuffmerge:
 
 `nano assemblies.txt`
 
@@ -73,10 +69,28 @@ Write in the file the following lines and save it.
 ./C2_R3_clout/transcripts.gtf
 ```
 
-Step 4. Run Cuffmerge on all your assemblies to create a single merged transcriptome annotation: 
+Then, run Cuffmerge on all your assemblies to create a single merged transcriptome annotation: 
 ```
 cuffmerge -g genes.gtf -s genome.fa -p 8 assemblies.txt
 ```
+
+Take a look at the output files produced by cuffmerge in `./merged_sam`
+```
+ls ./merged_sam
+# You should see all the files as listed below:
+genes.fpkm_tracking
+isoforms.fpkm_tracking
+logs 
+merged.gtf
+skipped.gtf
+tmp
+transcripts.gtf
+```
+
+The most important file is merged.gif, which contains the consensus transcriptome annotations cuffmerge has calculated.
+
+Next up, we will identify differentially expressed genes and isoforms using cuffdiff.
+
 
 
 
