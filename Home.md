@@ -1,7 +1,7 @@
 > To complete:
-* Decide which Unix Tutorial to use (how many hours can we allocate?)
+* Trim Unix Tutorial??? 
 * Complete Version Control with Git--trim tutorial & include cloning. 
-* Intergrate Input data and file format into 1 page and In File Format, might not need BED File format anymore
+* Integrate Input data and file format into 1 page and In File Format, might not need BED File format anymore
 * Setting PATH/Environment Variable(Apa tu??!!!!) under "Getting Data for Analysis"
 * Separate data set for QC and Analysis
 
