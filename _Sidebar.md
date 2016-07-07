@@ -29,7 +29,7 @@
     <li>[[Differential Analysis with Cuffdiff]]</li>
     <li>[[Visualization with CummeRbund]]</li>
   </ol>
-  <li><strong> **Resources** </strong></li>
+  <li><strong> Resources and Reference</strong></li>
   <ol start="i">
     <li>[[Resource: RNA-Seq Analysis Techniques]]</li>
     <li>[[Resource: Tools for RNA seq Analysis]]</li>
