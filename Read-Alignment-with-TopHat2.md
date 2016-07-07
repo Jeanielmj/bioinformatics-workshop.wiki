@@ -1,6 +1,7 @@
 > Issues
 * `ln -s` command won't run at all to create softlink to Bowtie2Index 
 * Step 6-10 have not been tested
+* Step 1 and 2 might be obselete
 * upload directory to tophat2 result
 * work on explanation on how TopHat works
 
@@ -74,7 +75,6 @@ tophat -p 2 -r 200 -G genes.gtf -o C2_R3_thout genome.fa data/GSM794488_C2_R3_1.
 
    Due to the size of the data and length of run time, the program has already been run for you. We will submit the job, but because we cannot wait for it to complete, we will be looking through already generated results.
 
-
 5. Submit your tophat2_job.sh
    ```
    $ bsub < tophat2_job.s
@@ -86,7 +86,16 @@ tophat -p 2 -r 200 -G genes.gtf -o C2_R3_thout genome.fa data/GSM794488_C2_R3_1.
    cd C1_R1_thout
    ls 
    ```
+You will see all files as listed below:
+   `accepted_hits.bam  deletions.bed  insertions.bed  junctions.bed  left_kept_reads.info  logs`
 
+The mapping result is saved in BAM format in accepted_hits.bam. 
+Splice junctions are saved in BED format in junctions.bed. 
+Deletions and insertions are also in BED format in deletions.bed and insertions.bed. 
+You can take a look at junctions.bed using “less” command. 
+However, you cannot look at accepted_hits.bam because it is in binary format. 
+
+##### Optional Exercises
 7. Examine a BAM file
    ```
    $ head accepted_hits.bam
