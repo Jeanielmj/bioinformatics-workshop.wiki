@@ -32,7 +32,8 @@ Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq
 
 ##### Prerequisites for attendance 
 Must be able to follow and understand the following simple Unix and R tutorials before attending.
-* https://github.com/Jeanielmj/bioinformatics-workshop/wiki/UNIX-Bootcamp
+1. https://github.com/Jeanielmj/bioinformatics-workshop/wiki/UNIX-Introduction
+2. https://github.com/Jeanielmj/bioinformatics-workshop/wiki/UNIX-Bootcamp
 * 
 
 
