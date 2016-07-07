@@ -16,10 +16,10 @@ Input:
 Output:
 * transcript.gtf file
 
-### Running on MGHPCC
+## Running on MGHPCC
 Step 1. Read alignment with tophat2 which we did in previous section. 
 
-### Step 2. Run cufflinks
+### Step 2. Transcript Assembly with cufflinks
 
 To assemble transcripts for each sample, first create a script, `cufflinks_job.sh` in the current directory where we have the Tophat2 outputs.
 
