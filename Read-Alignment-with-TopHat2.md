@@ -87,6 +87,7 @@ tophat -p 2 -r 200 -G genes.gtf -o C2_R3_thout genome.fa data/GSM794488_C2_R3_1.
    ls 
    ```
 You will see all files as listed below:
+
    `accepted_hits.bam  deletions.bed  insertions.bed  junctions.bed  left_kept_reads.info  logs`
 
 The mapping result is saved in BAM format in accepted_hits.bam. 
