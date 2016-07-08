@@ -15,7 +15,7 @@ File types specific to analysis tools:
 ---
 
 ### FASTQ
-[[FASTQ||http://maq.sourceforge.net/fastq.shtml]]  format is a next generation sequencing specific format for storing
+[[FASTQ|http://maq.sourceforge.net/fastq.shtml]]  format is a next generation sequencing specific format for storing
 read sequence data. It includes a read quality score along with FASTA-like
 sequence information. This format is used to describe each RNA-seq read
 individually and is an accepted input to most sequence aligners. 
