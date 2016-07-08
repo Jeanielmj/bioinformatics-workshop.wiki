@@ -1,5 +1,6 @@
 ## Cuffdiff
 Cuffdiff identifies differentially expressed transcripts.
+Comparing expression levels of genes and transcripts in RNA-Seq experiments is a hard problem. Cuffdiff is a highly accurate tool for performing these comparisons, and can tell you not only which genes are up- or down-regulated between two or more conditions, but also which genes are differentially spliced or are undergoing other types of isoform-level regulation.
 
 ## Running Cuffdiff
 Basic cudddiff command:
