@@ -7,15 +7,15 @@ Input file formats commonly used in sequencing analysis:
 * [[GTF|RNA-seq-File-Formats-and-Software-Specific-Files#gtf]]
 
 File types specific to analysis tools:
-* [SAM/BAM](http://samtools.sourceforge.net/SAMv1.pdf) 
-* [BED file](http://useast.ensembl.org/info/website/upload/bed.html)
-* junctions.bed file
-* Cufflinks output files 
+* [[SAM/BAM|RNA-seq-File-Formats-and-Software-Specific-Files#sam/bam]] 
+* [[BED|RNA-seq-File-Formats-and-Software-Specific-Files#bed]] 
+* [[junctions.bed file|RNA-seq-File-Formats-and-Software-Specific-Files#junctions.bed]] 
+* [[Cufflinks output files|RNA-seq-File-Formats-and-Software-Specific-Files#cufflinks-output-files]]
 
 ---
 
-### [[FASTQ Format|http://maq.sourceforge.net/fastq.shtml]] 
-FASTQ format is a next generation sequencing specific format for storing
+### FASTQ
+[[FASTQ||http://maq.sourceforge.net/fastq.shtml]]  format is a next generation sequencing specific format for storing
 read sequence data. It includes a read quality score along with FASTA-like
 sequence information. This format is used to describe each RNA-seq read
 individually and is an accepted input to most sequence aligners. 
@@ -56,9 +56,8 @@ The first 32 items in the ASCII table are non-printing characters. Therefore, to
 
 ---
 
-###[[FASTA format|http://www.ncbi.nlm.nih.gov/BLAST/blastcgihelp.shtml]]
-
-A sequence in FASTA format begins with a single-line description, followed by lines of sequence data. The description line (defline) is distinguished from the sequence data by a greater-than (">") symbol at the beginning. It is recommended that all lines of text be shorter than 80 characters in length. An example sequence in FASTA format is:
+###FASTA
+A sequence in [[FASTA|http://www.ncbi.nlm.nih.gov/BLAST/blastcgihelp.shtml]] format begins with a single-line description, followed by lines of sequence data. The description line (defline) is distinguished from the sequence data by a greater-than (">") symbol at the beginning. It is recommended that all lines of text be shorter than 80 characters in length. An example sequence in FASTA format is:
 
 		>gi|129295|sp|P01013|OVAX_CHICK GENE X PROTEIN (OVALBUMIN-RELATED)
 		QIKDLLVSSSTDLDTTLVLVNAIYFKGMWKTAFNAEDTREMPFHVTKQESKPVQMMCMNNSFNVATLPAE
@@ -96,9 +95,8 @@ For those programs that use amino acid query sequences (BLASTP and TBLASTN), the
 
 ---------------
 
-### [[GTF format|http://useast.ensembl.org/info/website/upload/gff.html]]
-
-GTF (a constrained version of GFF) stands for Gene Transfer Format. This format is used by many software packages for describing the structure of transcripts (introns, exons, start sites, UTRs, etc.) and how transcripts are related to the genes they encode. 
+### GTF
+[[GTF |http://useast.ensembl.org/info/website/upload/gff.html]] (a constrained version of GFF) stands for Gene Transfer Format. This format is used by many software packages for describing the structure of transcripts (introns, exons, start sites, UTRs, etc.) and how transcripts are related to the genes they encode. 
 
 ####[[GTF Field Definitions|http://mblab.wustl.edu/GTF22.html]]
 
@@ -150,8 +148,8 @@ http://genome.ucsc.edu/FAQ/FAQformat#format3
 <br><br><br>
 
 
-### [[SAM/BAM format|http://samtools.sourceforge.net/SAMv1.pdf]]
-The standard data format produced by alignment softwares is the SAM/BAM formats. It is a **tab-delimited** text format consisting of a header section, which is optional, and an alignment section. If present, the header must be prior to the alignments. Header lines start with "@", while alignment lines do not. Each alignment line has 11 mandatory fields for essential alignment information such as mapping position, and variable number of optional fields for flexible or aligner specific information. The binary representation of a SAM file is a BAM file, which is a compressed SAM file. SAM files can be analysed and edited with the software SAMtools.
+### SAM/BAM
+The standard data format produced by alignment softwares is the [[SAM/BAM|http://samtools.sourceforge.net/SAMv1.pdf]] formats. It is a **tab-delimited** text format consisting of a header section, which is optional, and an alignment section. If present, the header must be prior to the alignments. Header lines start with "@", while alignment lines do not. Each alignment line has 11 mandatory fields for essential alignment information such as mapping position, and variable number of optional fields for flexible or aligner specific information. The binary representation of a SAM file is a BAM file, which is a compressed SAM file. SAM files can be analysed and edited with the software SAMtools.
 
 The [SAM format specification](http://samtools.sourceforge.net/SAMv1.pdf) describes this format in great detail.  While there is no need to know this format in great detail, it is important to understand some of the basics of what is contained in the SAM format.
 
@@ -192,21 +190,19 @@ HWI-BRUNOP16X_0001:1:61:19757:138797#0  153     chr1    18357   0       10M6371N
 
 --------
 
-### [[BED format| http://www.ensembl.org/info/website/upload/bed.html]]
-
-BED (Browser Extensible Data) is a file format that is used to store location-annotation genome coordinate pairs to be displayed in a genome browser.
+### BED
+[[BED| http://www.ensembl.org/info/website/upload/bed.html]] (Browser Extensible Data) is a file format that is used to store location-annotation genome coordinate pairs to be displayed in a genome browser.
 
 ### junction.bed
-
 This file format is somewhat specific to the TopHat tool though it follows the
 general convention of BED files as described above. The junctions.bed file
 is produced by running TopHat on a set of read sequences. It contains
 exon-exon junction (and exon boundary) information and counts for all reads
 spanning two exons across an intron. 
 
-### [[Cufflinks output files|http://cole-trapnell-lab.github.io/cufflinks/cufflinks/index.html#cufflinks-outputfiles]]
-
-Cufflinks produces two main output files. (1) A transcripts.gtf file, an
+### Cufflinks output files
+[[Cufflinks|http://cole-trapnell-lab.github.io/cufflinks/cufflinks/index.html#cufflinks-outputfiles]] 
+produces two main output files. (1) A transcripts.gtf file, an
 annotated file of the transcript sequences/structures predicted by Cufflinks
 by examining RNA-seq read alignments. (2) fpkm_tracking files, that are
 used to summarize expression values at both the gene and the transcript
