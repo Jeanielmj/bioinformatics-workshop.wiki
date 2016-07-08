@@ -9,7 +9,7 @@ Input file formats commonly used in sequencing analysis:
 File types specific to analysis tools:
 * [[SAM/BAM|RNA-seq-File-Formats-and-Software-Specific-Files#sambam]] 
 * [[BED|RNA-seq-File-Formats-and-Software-Specific-Files#bed]] 
-* [[junctions.bed|RNA-seq-File-Formats-and-Software-Specific-Files#junctions-bed]] 
+* [[junctions.bed|RNA-seq-File-Formats-and-Software-Specific-Files#junctions.bed]] 
 * [[Cufflinks output files|RNA-seq-File-Formats-and-Software-Specific-Files#cufflinks-output-files]]
 
 ---
@@ -193,7 +193,7 @@ HWI-BRUNOP16X_0001:1:61:19757:138797#0  153     chr1    18357   0       10M6371N
 ### BED
 [[BED| http://www.ensembl.org/info/website/upload/bed.html]] (Browser Extensible Data) is a file format that is used to store location-annotation genome coordinate pairs to be displayed in a genome browser.
 
-### junction.bed
+### junctions.bed
 This file format is somewhat specific to the TopHat tool though it follows the
 general convention of BED files as described above. The junctions.bed file
 is produced by running TopHat on a set of read sequences. It contains
