@@ -1,5 +1,7 @@
 ## CummeRbund
 
+## Running CummeRbund
+
 ## Running on MGHPCC
 ### Step 5. Explore differential analysis results with CummeRbund
 
