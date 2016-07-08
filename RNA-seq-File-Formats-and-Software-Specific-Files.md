@@ -9,7 +9,7 @@ Input file formats commonly used in sequencing analysis:
 File types specific to analysis tools:
 * [[SAM/BAM|RNA-seq-File-Formats-and-Software-Specific-Files#sambam]] 
 * [[BED|RNA-seq-File-Formats-and-Software-Specific-Files#bed]] 
-* [[junctions.bed|RNA-seq-File-Formats-and-Software-Specific-Files#junctions-bed]] 
+* [[junctions.bed|RNA-seq-File-Formats-and-Software-Specific-Files#junctionsbed]] 
 * [[Cufflinks output files|RNA-seq-File-Formats-and-Software-Specific-Files#cufflinks-output-files]]
 
 ---
