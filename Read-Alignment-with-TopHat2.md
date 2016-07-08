@@ -17,7 +17,7 @@ Sequences that do not align to the transcriptome are subjected to further analys
 At the end of the Tophat process, you have a BAM file describing the alignment of the input data to genomic coordinates.  This file can be used as input for downstream applications like Cuffmerge-Cufflinks-Cuffdiff, which will be described in further sections. You will also have files describing the junctions found.
 
 * [Tophat Manual](https://ccb.jhu.edu/software/tophat/manual.shtml) 
-* [Tophat Tutorial](https://ccb.jhu.edu/software/tophat/tutorial.shtml) 
+* [Tophat Quick Tutorial](https://ccb.jhu.edu/software/tophat/tutorial.shtml) 
 
 ## Running TopHat2 
 TopHat2 command usage:
