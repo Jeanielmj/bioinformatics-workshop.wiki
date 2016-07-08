@@ -3,23 +3,35 @@
 * more on exercises https://wikis.utexas.edu/display/bioiteam/Tuxedo+Suite+For+Splice+Variant+Analysis+and+Identifying+Novel+Transcripts+II
 * examining output file https://wikis.utexas.edu/display/bioiteam/Introduction+to+RNA+Seq+Short+Course+Commands
 
-### Cufflinks
-Basic cufflinks command:
+## Cufflinks 
+Cufflinks assembles transcripts, estimates their abundances, and tests for differential expression and regulation in RNA-Seq samples. It accepts aligned RNA-Seq reads and assembles the alignments into a parsimonious set of transcripts. Cufflinks then estimates the relative abundances of these transcripts based on how many reads support each one, taking into account biases in library preparation protocols.
 
-`cufflinks accepted_hits.bam -G <gtffile> -o <outputdirectory> &>cufflinks.log &`
+* [[Cufflinks manual|http://cole-trapnell-lab.github.io/cufflinks/cufflinks/index.html]]
+
+## Running Cufflinks
+Cufflinks command usage:
+
+`cufflinks [options] <aligned_reads.(sam/bam)>`
+
+Example of basic cufflinks command:
+
+`cufflinks -G <gtffile> -o <outputdirectory> accepted_hits.bam`
 
 Input:
-* accepted_hits.bam : bam file produced by tophat
-* gtffile : gtf file with transcript information 
-* outputdirectory: Directory to place output files in
+* `accepted_hits.bam` : bam file produced by tophat
+* `gtffile` : gtf file with transcript information 
+* `outputdirectory`: Directory to place output files in
 
-Output:
-* transcript.gtf file
+Output: [[See link here for more details on Cufflinks output files format|http://cole-trapnell-lab.github.io/cufflinks/cufflinks/index.html#cufflinks-output-files]]
+Cufflinks produces three output files:
+* `transcripts.gtf` : This GTF file contains Cufflinks’ assembled isoforms.
+* ` isoforms.fpkm_tracking` : This file contains the estimated isoform-level expression values in the generic [[FPKM Tracking Format|http://cole-trapnell-lab.github.io/cufflinks/file_formats/#fpkm-tracking-format]]. 
+* `genes.fpkm_tracking` : This file contains the estimated gene-level expression values in the generic [[FPKM Tracking Format|http://cole-trapnell-lab.github.io/cufflinks/file_formats/#fpkm-tracking-format]].
 
 ## Running on MGHPCC
-Step 1. Read alignment with tophat2 which we did in previous section. 
+Step 1| Read alignment with tophat2 which we did in previous section. 
 
-### Step 2. Transcript Assembly with cufflinks
+### Step 2| Transcript Assembly with cufflinks
 
 To assemble transcripts for each sample, first create a script, `cufflinks_job.sh` in the current directory where we have the Tophat2 outputs.
 
@@ -44,9 +56,12 @@ cufflinks -p 8 -o C2_R2_clout C2_R2_thout/accepted_hits.bam
 cufflinks -p 8 -o C2_R3_clout C2_R3_thout/accepted_hits.bam
 ```
 
-Submit the job: `bsub < cufflinks_job.sh`
+Submit the job: 
+
+`bsub < cufflinks_job.sh`
 
 When the job is done, go to one of the output directory, say `C1_R1_clout`
+
 ````
 cd ./C1_R1_clout
 ls 
@@ -54,7 +69,7 @@ ls
 genes.fpkm_tracking  isoforms.fpkm_tracking  transcripts.gtf
 ```
 
-### Step 3. Merging assemblies using cuffmerge 
+### Step 3| Merging assemblies using cuffmerge 
 Create a file listing the paths of all per-sample transcripts.gtf files, then pass that to cuffmerge:
 
 `nano assemblies.txt`
@@ -90,9 +105,3 @@ transcripts.gtf
 The most important file is merged.gif, which contains the consensus transcriptome annotations cuffmerge has calculated.
 
 Next up, we will identify differentially expressed genes and isoforms using cuffdiff.
-
-
-
-
-
-
