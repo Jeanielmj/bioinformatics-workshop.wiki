@@ -1,10 +1,7 @@
 > To complete:
-* Trim Unix Tutorial??? 
-* Complete Version Control with Git--trim tutorial & include cloning. 
-* Integrate Input data and file format into 1 page and In File Format, might not need BED File format anymore
-* Setting PATH/Environment Variable(Apa tu??!!!!) under "Getting Data for Analysis"
+* Trim Unix Tutorial (+ shell scripting) and Git Tutorial (+ cloning) 
+* Setting PATH/Environment Variable under "Getting Data for Analysis"
 * Separate data set for QC and Analysis
-
 
 ## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis on MGHPCC
 
