@@ -1,5 +1,7 @@
+## Cuffdiff
 Cuffdiff identifies differentially expressed transcripts.
 
+## Running Cuffdiff
 Basic cudddiff command:
 
 `cuffdiff [options] <merged.gtf> <sample1_rep1.bam,sample1_rep2.bam> <sample2_rep1.bam,sample2_rep2.bam>`
@@ -10,7 +12,7 @@ Input:
 
 
 ## Running on MGHPCC
-### Step 4. Identify differentially expressed genes and transcripts  
+### Step 4| Identify differentially expressed genes and transcripts  
 Run Cuffdiff by using the merged transcriptome assembly along with the BAM files from TopHat2 for each replicate:
 
 ```
