@@ -4,7 +4,7 @@ Before attempting to perform any RNA-seq data analysis, we must first develop an
 Input file formats commonly used in sequencing analysis:
 * [[FASTQ|RNA-seq-File-Formats-and-Software-Specific-Files#fastq]]
 * [[FASTA|RNA-seq-File-Formats-and-Software-Specific-Files#fasta]]
-* [GTF](http://useast.ensembl.org/info/website/upload/gff.html)
+* [[GTF|RNA-seq-File-Formats-and-Software-Specific-Files#gtf]]
 
 File types specific to analysis tools:
 * [SAM/BAM](http://samtools.sourceforge.net/SAMv1.pdf) 
