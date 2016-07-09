@@ -68,45 +68,27 @@ ii. Threaded jobs requiring 4 cores, a run time of 50 minutes, and 1GB of memory
 
 To run a threaded application, we need to make sure that all cores/slots are on the same host and all memory is in the same name space. We use the `-R "span[hosts=1]"` resource request to make sure we have all cores on 1 host.
     
+
+
 iii. Job requiring 15GB of available RAM, and 4 slots/CPUs to run"
     
     $ bsub -R "rusage[mem=15360]" –n 4 ./myjob.sh
 
 Upon submission, we get the job id, Eg. `Job <3483897> is submitted to queue <short>`
 
-To look up a job, run the “bjobs” command:
-```
-$ bjobs
-JOBID   USER    STAT  QUEUE      FROM_HOST   EXEC_HOST   JOB_NAME   SUBMIT_TIME
-3483897 sn34w   PEND  short      ghpcc06                 myJob      Jun 15 11:35
+| Command | Description|
+|----------|:---------------------| 
+|`bjobs` | To look up a job|
+| `bjobs –a` | To show all jobs |
+| `bkill <JOBID>` | To kill a specific running job using JOBID |
+| `bkill 0` | To kill all running jobs |
+| `bkill -q 0` | To kill stop all jobs in long queue | 
+| `bpeek <JOBID>` | To view output (stderr/out) of a running job |
+| `bstop <JOBID>` | To suspend a job |
+| `bresume <JOBID>` | To resume a job |
+| `bqueues <JOBID>` | To list available queue resources |
+| `bhosts`| To show hosts and their status |
 
-$ bjobs –a		# Show all jobs
-JOBID   USER    STAT  QUEUE      FROM_HOST   EXEC_HOST   JOB_NAME   SUBMIT_TIME
-3483893 sn34w   DONE  short      ghpcc06     ghpcc-sgi   -o         Jun 15 11:29
-3483896 sn34w   DONE  long       ghpcc06     c11b02      myJob      Jun 15 11:33
-3483897 sn34w   DONE  short      ghpcc06     ghpcc-sgi   myJob      Jun 15 11:35
-```
-
-To kill a running job, run 
-````
-$ bkill <JOBID>   # kill a specific job using JOBID
-$ bkill 0         # kill all your jobs  
-$ bkill -q 0      # stop all jobs in long queue 
-```
-To view output (stderr/out) of a running job, run
-```
-$ bpeek <JOBID> 
-```
-
-To suspend a job, run
-```
-$ bstop <JOBID>
-```
-
-To resume a job, run
-```
-$ bresume <JOBID>
-```
 
 **However, to use HPC, we need to first learn the Linux command line.** 
 Let's go to our next page.
