@@ -6,8 +6,8 @@
    <ol start="i">
     <li>[[Introduction to High Performance Computing Cluster]]</li>
     <li>[[Connecting to MGHPCC]]</li>
-    <li>[[Submitting computing jobs to HPC using LSF ]]</li>
     <li>[[The Unix Shell Bootcamp]]</li>
+    <li>[[Submitting computing jobs to HPC using LSF ]]</li>
     <li>[[Git Tutorial]]</li>
    </ol>
   <li><strong>Module 1 Introduction/ Overview </strong></li>
