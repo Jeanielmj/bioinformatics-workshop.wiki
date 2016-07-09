@@ -1,6 +1,5 @@
 > To complete:
-* Trim Unix Tutorial (+ shell scripting) and Git Tutorial (+ cloning) 
-* Setting PATH/Environment Variable under "Getting Data for Analysis"
+* Trim Unix Tutorial (+ shell scripting) and Git Tutorial (+ cloning)
 * Separate data set for QC and Analysis
 
 ## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis on MGHPCC
