@@ -1,6 +1,9 @@
 > To complete:
-* Trim Unix Tutorial (+ shell scripting) and Git Tutorial (+ cloning)
+* HPC + Unix Tutorial (+ shell scripting) 
+* Git Tutorial (+ cloning)
 * Separate data set for QC and Analysis
+* Cufflinks + Cuffmerge 
+* Visualization
 
 ## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis on MGHPCC
 
