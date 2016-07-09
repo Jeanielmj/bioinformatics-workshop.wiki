@@ -41,61 +41,6 @@ To learn more about MGHPCC, visit [mghpcc.org](http://www.mghpcc.org/).
 | Cloud computing | A variant of HPC infrastructure which is not limited to a particular organization, where computing resources are requested on demand |
 | Distributed/ Parallel computing | Buzzword similar to High Performance Computing |
 
-### What is a computing "job"?
-A computing “job” is an instruction to the HPC system to execute a command or script. Simple linux commands that can be executed within miliseconds would probably not qualify to be submitted as a “job”. Any command that is expected to take up a big portion of CPU or memory for more than a few seconds on a node would qualify to be submitted as a “job”. 
-
-#### How to submit a "job"
-The basic syntax is 
-    
-      $ bsub <valid linux command>
-
-`bsub` is a LSF command for submitting a job
-
-> Platform Load Sharing Facility (LSF) is a workload management platform, job scheduler, for distributed HPC environments.
- 
-Job should be submitted with parameters such as queue name, estimated runtime, job name, memory required, output and error files, etc. for better job tracking and resource management. These can be passed on in the bsub command, for example:
-
-     $ bsub -q short -W 1:00 –R rusage[mem=2048] -J "Myjob" -o hpc.out -e hpc.err wc –l reads.fq
-
-Common Job Submission "options"
-
-| Option flag | Description|
-|----------|:---------------------| 
-| -q | Name of queue to use. On our systems, possible values are “short” (<=4 hrs execution time), “long” and “interactive” |
-| -W | Allocation of node time. Specify hours and minutes as HH:MM |
-| -J | Job name. Eg “Myjob” |
-| -o | Output file. Eg. “hpc.out” |
-| -e | Error file. Eg. “hpc.err” |
-| -R | Resources requested from assigned node. Eg. “-R rusage[mem=1024]”, “-R hosts[span=1]” for 1GB of memory per job slot; -R "rusage[mem=2048]" for 2GB; -R "rusage[mem=16000]" for 16GB; etc.  |
-| -n | Number of cores to use on assigned node. Eg. "-n 8"|
-
-### Submitting scripts to LSF 
-You can include bsub options in a shell script at the top of the file by prefixing each line with #BSUB. 
-
-Example:
-Create a script "hello_job.sh"
-```
-#!/bin/bash
-
-#BSUB -q short
-#BSUB -W 00:10
-#BSUB -n 1
-#BSUB -R "rusage[mem=1024]"
-#BSUB -J "myJob"
-#BSUB -o lsf.out
-#BSUB -e lsf.err
-
-# Rest of script is a normal shell script
-echo "Hello Job $LSB_JOBID. I was run on `hostname`"
-```
-
-To execute on shell, run
-
-     $ bsub < hello_job.sh 
-
-**However, to use HPC, we need to first learn the Linux command line.** 
-Let's go to our next page.
-
 ### Reference and Resources for help
 * This [tutorial slides](http://wiki.umassrc.org/wiki/images/1/1a/SN_Intro_to_High_Performance_Computing_using_LSF_%28120_mins%29.pptx) provides **comprehensive introduction to the use of MGHPCC** (Helpful!).
 
