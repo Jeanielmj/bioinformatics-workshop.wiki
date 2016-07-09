@@ -37,5 +37,6 @@
     <li>[[Resource: RNA-Seq Analysis Techniques]]</li>
     <li>[[Resource: Tools for RNA seq Analysis]]</li>
     <li>[[Resource: Concepts in sample preparation and library construction that can influence study design, analysis and interpretation]]</li>
+    <li>[[Common RNA seq analysis questions and their answers]]</li>
  </ol>
 </ol>
