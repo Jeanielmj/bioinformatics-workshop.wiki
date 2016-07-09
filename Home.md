@@ -27,11 +27,19 @@ Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq
 ##### Where TBD
 
 ##### Prerequisites for attendance 
-Must be able to follow and understand the following simple Unix and R tutorials before attending.
-1. https://github.com/Jeanielmj/bioinformatics-workshop/wiki/UNIX-Introduction
-2. https://github.com/Jeanielmj/bioinformatics-workshop/wiki/UNIX-Bootcamp
-* 
+Must be able to follow and understand the following simple Unix, Git, and R tutorials before attending.
 
+1. https://github.com/Jeanielmj/bioinformatics-workshop/wiki/UNIX-Introduction
+
+2. https://github.com/Jeanielmj/bioinformatics-workshop/wiki/UNIX-Bootcamp
+
+3. Git is a version control system for tracking changes to files.
+You may have used SVN, an older version control system. git is different in some important ways:
+git is distributed: everyone has a copy of the repository, so you can work offline and things happen fast.
+git is all about a branch-based workflow.
+[Here is an interactive tutorial](http://try.github.com/) to give you the basics.
+
+4. 
 
 ### Schedule TBD
 
