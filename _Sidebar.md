@@ -21,6 +21,7 @@
   <li><strong>Module 2 Quality Control </strong></li>
   <ol start="i">
     <li>[[Data Quality Assessment]]</li>
+    <li>[[Analyzing FastQC Report]]</li> 
     <li>[[Adapter Removal, Trimming, and Filtering]]</li> 
   </ol>
   <li><strong>Module 3 Tuxedo Pipeline</strong></li>
