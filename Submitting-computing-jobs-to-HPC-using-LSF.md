@@ -68,17 +68,17 @@ Example:
 
 1. Non-threaded job requiring 4 cores, a run time of 50 minutes, and 1GB of memory per job slot:
    
-    $ bsub -q short -n 4 -W 0:50 –R "rusage[mem=1024]" -R "span[hosts=1]" ./myparalleljob.sh 
+        $ bsub -q short -n 4 -W 0:50 –R "rusage[mem=1024]" -R "span[hosts=1]" ./myparalleljob.sh 
 
 2. Threaded jobs requiring 4 cores, a run time of 50 minutes, and 1GB of memory per job slot: 
    
-    $ bsub -q parallel -n 4 -W 0:50 -R "span[hosts=1]" -R "rusage[mem=1024]" ./mythreadedjob.sh
+        $ bsub -q parallel -n 4 -W 0:50 -R "span[hosts=1]" -R "rusage[mem=1024]" ./mythreadedjob.sh
 
-To run a threaded application, we need to make sure that all cores/slots are on the same host and all memory is in the same name space. We use the `-R "span[hosts=1]"` resource request to make sure we have all cores on 1 host.
+   To run a threaded application, we need to make sure that all cores/slots are on the same host and all memory is in the same name space. We use the `-R "span[hosts=1]"` resource request to make sure we have all cores on 1 host.
 
 3. Job requiring 15GB of available RAM, and 4 slots/CPUs to run"
     
-    $ bsub -R "rusage[mem=15360]" –n 4 ./myjob.sh
+        $ bsub -R "rusage[mem=15360]" –n 4 ./myjob.sh
 
 Upon submission, we get the job id, Eg. `Job <3483897> is submitted to queue <short>`
 
