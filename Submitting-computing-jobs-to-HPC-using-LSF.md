@@ -27,7 +27,7 @@ Common Job Submission "options"
 | -n | Number of cores to use on assigned node. Eg. "-n 8"|
 
 ### Submitting scripts to LSF 
-You can include bsub options in a shell script at the top of the file by prefixing each line with #BSUB. 
+You can include bsub options in a shell script at the top of the file by prefixing each line with `#BSUB`. 
 
 Example:
 Create a script "hello_job.sh"
@@ -51,8 +51,8 @@ To execute on shell, run
 
      $ bsub < hello_job.sh 
 
-This will generate `output.txt` in your current directory that has the line "Hello Job $LSB_JOBID. I was run on `hostname`" printed.
-
+This will generate `output.txt` in your current directory that has the line "Hello Job $LSB_JOBID. I was run on `hostname`" printed. View by running `cat output.txt`. 
+      
 #### Why manage resources/ specify options in job submission? 
 We manage resources because accurately listing requirements means that jobs can get dispatched faster.  
 
