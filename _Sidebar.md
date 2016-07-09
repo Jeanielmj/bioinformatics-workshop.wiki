@@ -5,6 +5,7 @@
   <li><strong>Module 0 Setting Up for Data Analysis</strong></li>
    <ol start="i">
     <li>[[Introduction to High Performance Computing Cluster]]</li>
+    <li>[[Submitting jobs to HPC using LSF ]]</li>
     <li>[[Connecting to MGHPCC]]</li>
     <li>[[The Unix Shell Bootcamp]]</li>
     <li>[[Git Tutorial]]</li>
