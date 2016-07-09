@@ -46,7 +46,8 @@ A computing “job” is an instruction to the HPC system to execute a command o
 
 #### How to submit a "job"
 The basic syntax is 
-     $ bsub <valid linux command>
+    
+      $ bsub <valid linux command>
 
 `bsub` is a LSF command for submitting a job
 
@@ -65,7 +66,7 @@ Common Job Submission "options"
 | -J | Job name. Eg “Myjob” |
 | -o | Output file. Eg. “hpc.out” |
 | -e | Error file. Eg. “hpc.err” |
-| -R | Resources requested from assigned node. Eg. “-R rusage[mem=1024]”, “-R hosts[span=1]” |
+| -R | Resources requested from assigned node. Eg. “-R rusage[mem=1024]”, “-R hosts[span=1]” for 1GB of memory per job slot; -R "rusage[mem=2048]" for 2GB; -R "rusage[mem=16000]" for 16GB; etc.  |
 | -n | Number of cores to use on assigned node. Eg. "-n 8"|
 
 ### Submitting scripts to LSF 
