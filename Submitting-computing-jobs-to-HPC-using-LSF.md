@@ -82,6 +82,10 @@ Example:
 
 Upon submission, we get the job id, Eg. `Job <3483897> is submitted to queue <short>`
 
+### Useful MGHPCC command: Job submission and monitoring
+
+ You can type man <command_name> in the command line to learn to use these commands.
+
 | Command | Description|
 |----------|:---------------------| 
 |`bjobs` | To look up a job.|
@@ -107,6 +111,7 @@ JOBID   USER    STAT  QUEUE      FROM_HOST   EXEC_HOST   JOB_NAME   SUBMIT_TIME
 3483896 sn34w   DONE  long       ghpcc06     c11b02      myJob      Jun 15 11:33
 3483897 sn34w   DONE  short      ghpcc06     ghpcc-sgi   myJob      Jun 15 11:35
 ```
+
 
  STAT:
 * PEND- wainting in the queue
