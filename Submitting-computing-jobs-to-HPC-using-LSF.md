@@ -57,6 +57,7 @@ This will generate `output.txt` in your current directory that has the line "Hel
 We manage resources because accurately listing requirements means that jobs can get dispatched faster.  
 
 ##### Parallel versus single job
+|          | Description|
 |----------|:---------------------|
 | Single job | Uses one core/slot and runs in a single namespace|
 | Paralle job | Uses more than one core/slot and runs in a single or multiple namespace context|
