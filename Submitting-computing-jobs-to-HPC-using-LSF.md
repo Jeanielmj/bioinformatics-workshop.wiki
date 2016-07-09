@@ -56,21 +56,26 @@ This will generate `output.txt` in your current directory that has the line "Hel
 #### Why manage resources/ specify options in job submission? 
 We manage resources because accurately listing requirements means that jobs can get dispatched faster.  
 
+##### Parallel versus single job
+|----------|:---------------------|
+| Single job | Uses one core/slot and runs in a single namespace|
+| Paralle job | Uses more than one core/slot and runs in a single or multiple namespace context|
+| Threaded job | A parallel job which runs in a single namespace |
+| MPI job | A parallel job which runs in multiple namespaces |
+
 Example:
 
-i. Non-threaded job requiring 4 cores, a run time of 50 minutes, and 1GB of memory per job slot:
+1. Non-threaded job requiring 4 cores, a run time of 50 minutes, and 1GB of memory per job slot:
    
     $ bsub -q short -n 4 -W 0:50 –R "rusage[mem=1024]" -R "span[hosts=1]" ./myparalleljob.sh 
 
-ii. Threaded jobs requiring 4 cores, a run time of 50 minutes, and 1GB of memory per job slot: 
+2. Threaded jobs requiring 4 cores, a run time of 50 minutes, and 1GB of memory per job slot: 
    
     $ bsub -q parallel -n 4 -W 0:50 -R "span[hosts=1]" -R "rusage[mem=1024]" ./mythreadedjob.sh
 
 To run a threaded application, we need to make sure that all cores/slots are on the same host and all memory is in the same name space. We use the `-R "span[hosts=1]"` resource request to make sure we have all cores on 1 host.
-    
 
-
-iii. Job requiring 15GB of available RAM, and 4 slots/CPUs to run"
+3. Job requiring 15GB of available RAM, and 4 slots/CPUs to run"
     
     $ bsub -R "rusage[mem=15360]" –n 4 ./myjob.sh
 
@@ -78,7 +83,7 @@ Upon submission, we get the job id, Eg. `Job <3483897> is submitted to queue <sh
 
 | Command | Description|
 |----------|:---------------------| 
-|`bjobs` | To look up a job|
+|`bjobs` | To look up a job.|
 | `bjobs –a` | To show all jobs |
 | `bkill <JOBID>` | To kill a specific running job using JOBID |
 | `bkill 0` | To kill all running jobs |
@@ -89,6 +94,23 @@ Upon submission, we get the job id, Eg. `Job <3483897> is submitted to queue <sh
 | `bqueues <JOBID>` | To list available queue resources |
 | `bhosts`| To show hosts and their status |
 
+Eg.
+```
+$ bjobs
+JOBID   USER    STAT  QUEUE      FROM_HOST   EXEC_HOST   JOB_NAME   SUBMIT_TIME
+3483897 sn34w   PEND  short      ghpcc06                 myJob      Jun 15 11:35
+
+$ bjobs –a		# Show all jobs
+JOBID   USER    STAT  QUEUE      FROM_HOST   EXEC_HOST   JOB_NAME   SUBMIT_TIME
+3483893 sn34w   DONE  short      ghpcc06     ghpcc-sgi   -o         Jun 15 11:29
+3483896 sn34w   DONE  long       ghpcc06     c11b02      myJob      Jun 15 11:33
+3483897 sn34w   DONE  short      ghpcc06     ghpcc-sgi   myJob      Jun 15 11:35
+```
+
+ STAT:
+* PEND- wainting in the queue
+* RUN: dispatched to a host and running
+* DONE: terminated normally
 
 **However, to use HPC, we need to first learn the Linux command line.** 
 Let's go to our next page.
