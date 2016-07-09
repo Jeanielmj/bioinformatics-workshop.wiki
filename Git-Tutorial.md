@@ -1,5 +1,6 @@
 >Progress
-* Cloning step is not working
+* + Cloning step 
+* how to do .gitignore
 
 ## What is Git?
 Git is a version control system that lets you track who made changes to what when and has options for easily updating a shared or public version of your code on [[github.com|https://github.com/]]. 
