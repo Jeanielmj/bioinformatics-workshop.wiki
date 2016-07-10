@@ -1,8 +1,6 @@
 > Progress
 * https://wiki.hpcc.msu.edu/display/Bioinfo/Using+the+Nano+Editor
-< Intro to shell scripting presentation
-
-<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a> by [[Software Carpentry|http://swcarpentry.github.io//shell-novice/]].
+* Intro to shell scripting presentation
 
 ---
 The Unix shell has been around longer than most of its users have been alive.
@@ -38,3 +36,13 @@ connected to a remote Unix machine at MGHPCC.**
 5.  [Loops](http://swcarpentry.github.io//shell-novice/04-loop.html)
 6.  [Shell Scripts](http://swcarpentry.github.io//shell-novice/05-script.html)
 7.  [Finding Things](http://swcarpentry.github.io//shell-novice/06-find.html)
+
+## Reference
+*
+*
+
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a> by [[Software Carpentry|http://swcarpentry.github.io//shell-novice/]].
+
+| [[Previous Section| Computing Environment]] | [[This Section| The Unix Shell Bootcamp]] | [[Next Section|Submitting computing jobs to HPC using LSF]] | 
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[Computing Environment]] | [[The Unix Shell Bootcamp]] | [[Submitting computing jobs to HPC using LSF]]|
