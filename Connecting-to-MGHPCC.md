@@ -54,3 +54,8 @@ The computer you are working on may be running on Windows, Mac OSX, or Linux. Ho
     ![PuTTY Login Windows](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PuTTYLoginWindow.PNG)
 
 You can begin typing commands at the prompt.
+
+| [[Previous Section|Introduction to High Performance Computing Cluster]] | [[This Section|Connecting to MGHPCC]] | [[Next Section|Computing Environment]] |
+ |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+ | [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]| [[Connecting to MGHPCC|Connecting to MGHPCC]]| [[Computing Environment|Computing Environment]]         |
+  
