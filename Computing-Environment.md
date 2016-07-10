@@ -1,0 +1,49 @@
+> Progress
+* https://wiki.hpcc.msu.edu/display/hpccdocs/Documentation+and+User+Manual
+
+## Computing Environment
+### Unix Shell
+A Unix/Linux shell is a command-line interpreter which provides a user interface for the Unix/Linux operating system. Users control the operation of a computer by submitting single commands or by submitting one or more commands via a shell script. Whatever you type at the command line is understood and interpreted by a program and then that program gives you an output after executing your command. This program that understands what you type is called the shell. Several common shell choices are available on MGHPCC:
+
+|Shell     | Description |
+|----------|:---------------------|
+| bash | a Bourne-shell (sh) compatible shell with many newer advanced features as well |
+| tcsh | an advanced variant on csh with all the features of modern shells
+| zsh  | an advanced shell which incorprates all the functionality of bash, tcsh, and ksh combined |
+| csh  | the original C-style shell
+
+The default shell provided to MGHPCC users is the bash shell. To discover your current shell:
+~~~ {.bash}
+echo $SHELL
+~~~~
+
+## Environment Variables
+Environment variables are a set of dynamically named values which can control the way running processes will behave on a computer. Many of the UNIX commands and tools require certain environment variables to be set. Many of these are set automatically for the users when they log in or load applications via the module command. To view your current set of environment variables do the following command:
+~~~ {.bash}
+env
+~~~
+
+Environment variables provide a way to influence the behaviour of software on the system. For example, the "LANG" environment variable determines the language in which software programs communicate with the user.
+
+Environment variables consist of names that have values assigned to them. For example, on a typical system in the US we would have the value "en_US.UTF-8" assigned to the "LANG" variable.
+
+To print the value of a variable:
+~~~ {.bash}
+echo $<NAME> # Eg. echo $HOME
+~~~
+
+## Modules 
+A module manages environment variables needed to load a particular piece of software.
+
+| Command  | Description |
+|----------|:---------------------|
+| module list | To see a list of modules that are currently loaded
+| module avail | To see a list of modules that are available to be loaded
+| module show <module_name> | To see what environment variables would be set/changed if you load a specific module
+| module load <module_name> | To load a module
+| module unload <module_name> | To unload a module
+
+Click [here](http://wiki.umassrc.org/wiki/index.php/Provided_Software) for a complete list of available modules and module names.
+
+## Reference
+* https://wiki.hpcc.msu.edu/display/hpccdocs/Documentation+and+User+Manual#DocumentationandUserManual-ComputingEnvironment
