@@ -1,6 +1,3 @@
-> Progress
-* https://wiki.hpcc.msu.edu/display/hpccdocs/Documentation+and+User+Manual
-
 ## Computing Environment
 ### Unix Shell
 A Unix/Linux shell is a command-line interpreter which provides a user interface for the Unix/Linux operating system. Users control the operation of a computer by submitting single commands or by submitting one or more commands via a shell script. Whatever you type at the command line is understood and interpreted by a program and then that program gives you an output after executing your command. This program that understands what you type is called the shell. Several common shell choices are available on MGHPCC:
@@ -47,3 +44,8 @@ Click [here](http://wiki.umassrc.org/wiki/index.php/Provided_Software) for a com
 
 ## Reference
 * https://wiki.hpcc.msu.edu/display/hpccdocs/Documentation+and+User+Manual#DocumentationandUserManual-ComputingEnvironment
+
+| [[Previous Section| Connecting to MGHPCC]] | [[This Section|Computing Environment]] | [[Next Section|The Unix Shell Bootcamp]] | 
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[Connecting to MGHPCC]] | [[Computing Environment]] | [[The Unix Shell Bootcamp]]|
+  
