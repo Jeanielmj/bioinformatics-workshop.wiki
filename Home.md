@@ -1,8 +1,10 @@
 > To complete:
-* HPC + Unix Tutorial (+ shell scripting) 
+* Unix Tutorial (+ shell scripting) 
 * Git Tutorial (+ cloning)
-* Separate data set for QC and Analysis
-* Cufflinks + Cuffmerge 
+* Analysis of FASTQC report
+* Trimmomatic 
+
+* Tophat2 + Cufflinks + Cuffmerge 
 * Visualization
 
 ## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis on MGHPCC
