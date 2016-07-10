@@ -17,14 +17,43 @@ These lessons will start you on a path towards using these resources effectively
 **The rest of the tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
 connected to a remote Unix machine at MGHPCC.**
 
-## Topics
-1.  [Introducing the Shell](http://swcarpentry.github.io//shell-novice/00-intro.html)
-2.  [Navigating Files and Directories](http://swcarpentry.github.io//shell-novice/01-filedir.html)
-3.  [Working With Files and Directories](http://swcarpentry.github.io//shell-novice/02-create.html)
-4.  [Pipes and Filters](http://swcarpentry.github.io//shell-novice/03-pipefilter.html)
-5.  [Loops](http://swcarpentry.github.io//shell-novice/04-loop.html)
-6.  [Shell Scripts](http://swcarpentry.github.io//shell-novice/05-script.html)
-7.  [Finding Things](http://swcarpentry.github.io//shell-novice/06-find.html)
+## Typeset Conventions 
+
+Command-line examples that you are meant to type into a terminal window will be shown indented in a constant-width font, e.g. 
+
+    ls -lrh
+
+Sometimes the accompanying text will include a reference to a Unix command. Any such text will also  be in a constant-width, boxed font. E.g.
+
+>Type the `pwd` command again.
+
+From time to time this documentation will contain [web links][] to pages that will help you find out more about certain Unix commands. Usually, the _first_ mention of a command or function will be a hyperlink to Wikipedia. Important or critical points will be styled like so:
+
+>***This is an important point!***
+
+[web links]: http://en.wikipedia.org/wiki/Hyperlink
+
+
+## 25: Editing small text files with nano ##
+
+Nano is a lightweight editor installed on most Unix systems. There are many more powerful editors (such as 'emacs' and 'vi'), but these have steep learning curves. Nano is very simple. You can edit (or create) files by typing:
+
+```bash
+nano opening_lines.txt
+```
+
+You should see the following appear in your terminal:
+
+![](http://korflab.ucdavis.edu/Unix_and_Perl/nano2.png)
+
+The bottom of the nano window shows you a list of simple commands which are all accessible by typing 'Control' plus a letter. E.g. Control + X exits the program.
+
+
+
+---
+
+
+
 
 ## Reference
 *
