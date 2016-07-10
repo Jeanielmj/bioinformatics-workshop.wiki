@@ -116,9 +116,6 @@ JOBID   USER    STAT  QUEUE      FROM_HOST   EXEC_HOST   JOB_NAME   SUBMIT_TIME
 * RUN: dispatched to a host and running
 * DONE: terminated normally
 
-** To use HPC, we need to first learn the Linux command line.** 
-Let's go to our next page.
-
 ### Reference
 * http://wiki.umassrc.org/wiki/images/1/1a/SN_Intro_to_High_Performance_Computing_using_LSF_%28120_mins%29.pptx
 * http://wiki.umassrc.org/wiki/index.php/Submitting_Cluster_Jobs
