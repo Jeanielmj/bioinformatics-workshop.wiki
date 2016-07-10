@@ -1,3 +1,7 @@
+> Progress
+* https://wiki.hpcc.msu.edu/display/Bioinfo/Using+the+Nano+Editor
+< Intro to shell scripting presentation
+
 <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a> by [[Software Carpentry|http://swcarpentry.github.io//shell-novice/]].
 
 ---
@@ -26,21 +30,6 @@ These lessons will start you on a path towards using these resources effectively
 **The rest of the tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
 connected to a remote Unix machine at MGHPCC.**
 
-> #### Getting ready
->
-> You need to download some files to follow this lesson:
-> 
-> 1. Download [shell-novice-data.zip](https://github.com/swcarpentry/shell-novice/blob/gh-pages/shell-novice-data.zip) and move the file to your Desktop.
-> 2. Unzip/extract the file (ask your instructor if you need help with this step). You should end up with a new folder called data-shell on your Desktop.
-> 3. Open a terminal and type:
->
-> ~~~ {.input}
-> $ cd
-> ~~~
->
-> In the lesson, you will find out how to access the data in this folder.  
-
-
 ## Topics
 1.  [Introducing the Shell](http://swcarpentry.github.io//shell-novice/00-intro.html)
 2.  [Navigating Files and Directories](http://swcarpentry.github.io//shell-novice/01-filedir.html)
@@ -49,26 +38,3 @@ connected to a remote Unix machine at MGHPCC.**
 5.  [Loops](http://swcarpentry.github.io//shell-novice/04-loop.html)
 6.  [Shell Scripts](http://swcarpentry.github.io//shell-novice/05-script.html)
 7.  [Finding Things](http://swcarpentry.github.io//shell-novice/06-find.html)
-
-## Other Resources 
-*   [Reference](http://swcarpentry.github.io//shell-novice/reference.html)
-*   [Discussion](http://swcarpentry.github.io//shell-novice/discussion.html)
-*   [Instructor's Guide](http://swcarpentry.github.io//shell-novice/instructors.html)
-* **http://explainshell.com/** will dissect any shell command you type in and display help text for each piece.
-
-### Answers to end-of-topic questions
-#### Navigating Files and Directories
-1. Many ways to do the same thing: 9. `cd ..`
-2. Relative path resolution: 4. `original pnas_final pnas_sub`
-3.  `ls` reading comprehension: 4. Either #2 or #3 above, but not #1.
-
-#### Working With Files and Directories
-1. Renaming files:
-2. Moving and Copying:
-3. Organizing Directories and Files:
-4. Copy with Multiple Filenames:
-
-#### Pipes and Filters
-#### Loops
-#### Shell Scripts
-#### Finding Things
