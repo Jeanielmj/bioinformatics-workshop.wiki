@@ -47,7 +47,7 @@ To learn more about MGHPCC, visit [mghpcc.org](http://www.mghpcc.org/).
 
 ---
 
-| [[Previous Section|UNIX Introduction]] | [[This Section|Introduction to High Performance Computing Cluster]] | [[Next Section|The Unix Shell Bootcamp]] |
+[[This Section|Introduction to High Performance Computing Cluster]] | [[Next Section|Connecting to MGHPCC]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[UNIX Introduction|UNIX Introduction]]| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]| [[The Unix Shell Bootcamp|The Unix Shell Bootcamp]]         |
+[[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]]| [[Connecting to MGHPCC|Connecting to MGHPCC]]         |
  
