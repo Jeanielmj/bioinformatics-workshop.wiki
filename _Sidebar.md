@@ -8,7 +8,6 @@
     <li>[[Connecting to MGHPCC]]</li>
     <li>[[Computing Environment]]</li>
     <li>[[The Unix Shell Bootcamp]]</li>  
-    <li>[[Using the Nano editor]]</li>
     <li>[[Submitting computing jobs to HPC using LSF ]]</li>
     <li>[[Git Tutorial]]</li>
    </ol>
