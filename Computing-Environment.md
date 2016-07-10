@@ -28,6 +28,19 @@ To print the value of a variable:
 echo $<NAME> # Eg. echo $HOME
 ~~~
 
+Some Examples:
+```bash
+$ echo $USER
+ml23a
+$ echo $HOME
+/home/ml23a
+$ echo $PATH
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games
+```
+The last one shows the content of the `$PATH` environment variable, which displays a — colon separated — list of directories that are expected to contain programs that you can run. This includes all the the Unix commands, eg. `ls`, `cd`, `pwd`. These are files that live in directories which are run like programs (e.g. `ls` is just a special type of file in the `/bin` directory).
+
+Knowing how to change your $PATH to include custom directories can be necessary sometimes (e.g. if you install some new bioinformatics software in a non-standard location).
+
 ## Modules 
 A module manages environment variables needed to load a particular piece of software.
 
