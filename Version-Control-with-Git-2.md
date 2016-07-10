@@ -1,60 +1,3 @@
-## What is Git?
-Git is a version control system that lets you track who made changes to what when and has options for easily updating a shared or public version of your code on [[github.com|https://github.com/]]. 
-
-To start, you will need an account at [[github.com|https://github.com/]]. Basic GitHub accounts are free. We encourage you to create a GitHub account if you don't have one already. Please consider what personal information you'd like to reveal. For example, you may want to review these [[instructions for keeping your email address private|https://help.github.com/articles/keeping-your-email-address-private/]] provided at GitHub.
-
-### Topics
-1. [Automated Version Control](Version-Control-with-Git#Automated-Version-Control)
-2. [Setting Up Git](Version-Control-with-Git#Setting-Up-Git)
-3. [Creating a Repository](Version Control with Git#Creating a Repository)
-4. [Tracking Changes](Version Control with Git#Tracking Changes)
-5. Exploring History
-6. Ignoring Things
-7. Remotes in GitHub
-8. Collaborating
-9. Conflicts
-10. Open Science
-11. Licensing
-12. Citation
-13. Hosting
-
-## Automated Version Control
-
-> #### Learning Objectives
->
-> *   Understand the benefits of an automated version control system.
-> *   Understand the basics of how Git works.
-
-We'll start by exploring how version control can be used to keep track of what one person did and when. Even if you aren't collaborating with other people, automated version control is much better than this situation:
-
-[![Piled Higher and Deeper by Jorge Cham, http://www.phdcomics.com/comics/archive_print.php?comicid=1531](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/fig/phd101212s.gif)](http://www.phdcomics.com)
-
-"Piled Higher and Deeper" by Jorge Cham, http://www.phdcomics.com
-
-We've all been in this situation before: it seems ridiculous to have multiple nearly-identical versions of the same document. Some word processors let us deal with this a little better, such as Microsoft Word's "Track Changes" or Google Docs' [version history](https://support.google.com/docs/answer/190843?hl=en).
-
-Version control systems start with a base version of the document and then save just the changes you made at each step of the way. You can think of it as a tape: if you rewind the tape and start at the base document, then you can play back each change and end up with your latest version.
-
-![Changes are saved sequentially](http://swcarpentry.github.io/git-novice/fig/play-changes.svg)
-
-Once you think of changes as separate from the document itself, you can then think about "playing back" different sets of changes onto the base document and getting different versions of the document. For example, two users can make independent sets of changes based on the same document.
-
-![Different versions can be saved](http://swcarpentry.github.io/git-novice/fig/versions.svg)
-
-If there aren't conflicts, you can even play two sets of changes onto the same base document.
-
-![Multiple versions can be merged](http://swcarpentry.github.io/git-novice/fig/merge.svg)
-
-A version control system is a tool that keeps track of these changes for us and
-helps us version and merge our files. It allows you to
-decide which changes make up the next version, called a
-[commit](http://swcarpentry.github.io/git-novice/reference.html#commit), and keeps useful metadata about them. The
-complete history of commits for a particular project and their metadata make up
-a [repository](http://swcarpentry.github.io/git-novice/reference.html#repository). Repositories can be kept in sync
-across different computers facilitating collaboration among different people.
-
----
-
 ## Setting Up Git
 
 > #### Learning Objectives
@@ -579,19 +522,21 @@ repository (`git commit`):
 
 ---
 ## Exploring History
+
+
 ---
 ## Ignoring Things
+
+
 ---
 ## Remotes in GitHub
+
+
 ---
 ## Collaborating
 ---
 ## Conflicts
 ---
-## Open Science
-## Licensing
-## Citation
-## Hosting
 
 
 Resources:
