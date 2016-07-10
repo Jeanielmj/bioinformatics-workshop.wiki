@@ -1,6 +1,7 @@
 >Progress
-* + Cloning step 
-* how to do .gitignore
+* Ignoring Things
+* Remotes in GitHub
+* Collaborating
 
 ## What is Git?
 Git is a version control system that lets you track who made changes to what when and has options for easily updating a shared or public version of your code on [[github.com|https://github.com/]]. 
@@ -529,17 +530,6 @@ repository (`git commit`):
 ## Remotes in GitHub
 
 ## Collaborating
-## Cloning an Existing Repository
-The `git clone [URL]` command copies an existing Git repository.
-
-As a convenience, cloning automatically creates a remote connection called origin pointing back to the original repository. This makes it very easy to interact with a central repository.
-
-~~~ {.bash}
-git clone https://github.com/Jeanielmj/rnaseq_workshop.git
-~~~
-
-That creates a directory named “rnaseq_workshop.gitcd ”, initializes a .git directory inside it, pulls down all the data for that repository, and checks out a working copy of the latest version. If you go into the new rnaseq_repo directory, you’ll see the project files in there, ready to be worked on or used. 
-
 
 ## Open Science
 ## Licensing
