@@ -68,22 +68,100 @@ across different computers facilitating collaboration among different people.
 | `fetch` |	Download GitHub repository history with no other action
 
 ## Setting Up Git 
+When we use Git on a new machine for the first time, we need to configure a few things. 
 
-## Creating a Repository
+On a command line, Git commands are written as `git verb`,
+where `verb` is what we actually want to do. Here's how
+to set up new laptop:
+
+~~~ {.bash}
+$ git config --global user.name "Jeanie Lim"
+$ git config --global user.email "jeanielmj@gmail.com"
+~~~
+(Please use your own name and email address. 
+This user name and email will be associated with your subsequent Git activity, 
+which means that any changes pushed to GitHub in a later lesson will include this information. 
+If you are concerned about privacy, please review [GitHub's instructions for keeping your email address private](https://help.github.com/articles/keeping-your-email-address-private/).)
+
+The commands we just ran above only need to be run once: the flag `--global` tells Git
+to use the settings for every project, in your user account, on this computer.
+
+You can check your settings at any time:
+~~~ {.bash}
+$ git config --list
+~~~
+
+You can change your configuration as many times as you want: just use the
+same commands to update your email address or user name.
+
+## Creating a Local Git Repository
+Once Git is configured, we can start using it.
+Let's create a directory for our work and then move into that directory:
+~~~ {.bash}
+$ mkdir rnaseq_workshop
+$ cd rnaseq_workshop
+~~~
+
+Then we tell Git to make `rnaseq_workshop` a repository; a place where
+Git can store versions of our files:
+~~~ {.bash}
+$ git init
+~~~
+
+If we use `ls` to show the directory's contents,
+it appears that nothing has changed:
+
+~~~ {.bash}
+$ ls
+~~~
+
+But if we add the `-a` flag to show everything,
+we can see that Git has created a hidden directory within `planets` called `.git`:
+
+~~~ {.bash}
+$ ls -a
+~~~
+~~~ {.output}
+.	..	.git
+~~~
+
+Git stores information about the project in this special sub-directory.
+If we ever delete it,
+we will lose the project's history.
+
+We can check that everything is set up correctly
+by asking Git to tell us the status of our project:
+
+~~~ {.bash}
+$ git status
+~~~
+~~~ {.output}
+# On branch master
+#
+# Initial commit
+#
+nothing to commit (create/copy files and use "git add" to track)
+~~~
 
 ## Cloning an Existing Repository
+The `git clone [URL]` command copies an existing Git repository.
+
+As a convenience, cloning automatically creates a remote connection called origin pointing back to the original repository. This makes it very easy to interact with a central repository.
+
+~~~ {.bash}
+git clone http://github.com/Jeanielmj/fastqc_data
+~~~
+
+That creates a directory named “rnaseq_repo”, initializes a .git directory inside it, pulls down all the data for that repository, and checks out a working copy of the latest version. If you go into the new rnaseq_repo directory, you’ll see the project files in there, ready to be worked on or used. 
 
 ## Tracking Changes
 
-## Exploring History
-
 ## Ignoring Things
+
+## Exploring History
 
 ## Remotes in GitHub
 
-## Collaborating
-
-## Conflicts
 ### Reference and Resources
 * Git cheatsheet: https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf
 * [Interactive visualisation](http://ndpsoftware.com/git-cheatsheet.html) about the relationships between workspace, staging area, local repository, upstream repository, and the commands associated with each (with explanations).
