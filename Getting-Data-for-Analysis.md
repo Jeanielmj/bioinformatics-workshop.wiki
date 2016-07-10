@@ -1,6 +1,19 @@
 > Progress
 * Git clone
 
+## Cloning an Existing Repository
+The `git clone [URL]` command copies an existing Git repository.
+
+As a convenience, cloning automatically creates a remote connection called origin pointing back to the original repository. This makes it very easy to interact with a central repository.
+
+~~~ {.bash}
+git clone https://github.com/Jeanielmj/rnaseq_workshop.git
+~~~
+
+That creates a directory named “rnaseq_workshop.gitcd ”, initializes a .git directory inside it, pulls down all the data for that repository, and checks out a working copy of the latest version. If you go into the new rnaseq_repo directory, you’ll see the project files in there, ready to be worked on or used. 
+
+
+
 ## The data we’ll be looking at
 This guide will use __ bp, singe/paired end reads generated using the Illumina Genome Analyzer.
 The RNA sample used was a ______ _______ cell line, taken from this experiment [Link](link)
