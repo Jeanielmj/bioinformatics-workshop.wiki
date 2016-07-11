@@ -34,23 +34,28 @@ From time to time this documentation will contain [web links][] to pages that wi
 
 [web links]: http://en.wikipedia.org/wiki/Hyperlink
 
+### What is Shell Scripting?
 
-## 25: Editing small text files with nano ##
+
+
+
+## Editing small text files using nano editor ##
 
 Nano is a lightweight editor installed on most Unix systems. There are many more powerful editors (such as 'emacs' and 'vi'), but these have steep learning curves. Nano is very simple. You can edit (or create) files by typing:
 
-```bash
+~~~ {.bash}
 nano opening_lines.txt
-```
+~~~
 
 You should see the following appear in your terminal:
 
 ![](http://korflab.ucdavis.edu/Unix_and_Perl/nano2.png)
 
+Once nano is running, you can type stuff into it and move around with the arrow keys. (The mouse won’t work, sorry. That’s attached to your local computer, which doesn’t send mouse information to the remote computer – UNIX was invented before mice.) 
 The bottom of the nano window shows you a list of simple commands which are all accessible by typing 'Control' plus a letter. E.g. Control + X exits the program.
+Try typing something, then hitting “CTRL-X”. It will ask you if you REALLY want to save... type “y” for Yes. It will again ask you if you want to save the file under the given filename, hit "ENTER".
 
-
-
+And that’s it, you’re done! You’ve edited your first text file!
 ---
 
 
