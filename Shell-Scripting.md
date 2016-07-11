@@ -1,6 +1,7 @@
 > Progress
 * https://wiki.hpcc.msu.edu/display/Bioinfo/Using+the+Nano+Editor
 * Intro to shell scripting presentation
+* http://swcarpentry.github.io//shell-novice/05-script.html
 
 ---
 The Unix shell has been around longer than most of its users have been alive.
