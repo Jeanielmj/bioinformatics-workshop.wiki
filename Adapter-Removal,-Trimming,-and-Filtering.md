@@ -80,6 +80,6 @@ Now we can use these reads for our downstream analysis.
 
 ---
 
-| [[Previous Section|Data Quality Assessment]] | [[This Section|Adapter Removal, Trimming, and Filtering]] | [[Next Section|Overview of Tuxedo Protocol]] |
+| [[Previous Section|Analyzing FastQC Report]] | [[This Section|Adapter Removal, Trimming, and Filtering]] | [[Next Section|Overview of Tuxedo Protocol]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[Data Quality Assessment|Data Quality Assessment]]| [[Adapter Removal, Trimming, and Filtering|Adapter Removal, Trimming, and Filtering]]| [[Overview of Tuxedo Protocol|Overview of Tuxedo Protocol]]   
+| [[Analyzing FastQC Report]]| [[Adapter Removal, Trimming, and Filtering]]| [[Introduction: The Tuxedo Pipeline]]   
