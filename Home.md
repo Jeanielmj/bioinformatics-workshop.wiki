@@ -1,6 +1,7 @@
 > To complete:
 * Unix Tutorial ++ shell scripting (pipeline) 
 * Git Tutorial (issue on git push origin master)
+* "Getting Data for Analysis" page
 * Analysis of FASTQC report
 * Tophat2 + Cufflinks + Cuffmerge 
 * Visualization
