@@ -1,6 +1,5 @@
-> In progress (July 6th)
-*
-*
+> In progress
+* Look thru given examples again
 
 Based on the results of our FastQC quality reports, we will then run appropriate trimming and filtering of the sequencing reads. In this tutorial we are going to filter and trim sequences using [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).
 
