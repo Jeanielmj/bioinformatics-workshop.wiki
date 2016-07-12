@@ -27,7 +27,7 @@
   </ol>
   <li><strong>Module 3 Tuxedo Pipeline</strong></li>
   <ol start="i">
-    <li>[[Introduction: The Tuxedo Pipeline]]</li>
+    <li>[[The Tuxedo Pipeline]]</li>
     <li>[[Read Alignment with TopHat2]]</li>
     <li>[[Transcript Assembly with Cufflinks]]</li>
     <li>[[Differential Analysis with Cuffdiff]]</li>
