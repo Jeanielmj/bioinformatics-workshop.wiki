@@ -78,7 +78,7 @@ The program above will generate 12 self-contained directories:
  GSM794488_C2_R3_1.fq_fastqc
  GSM794488_C2_R4_1.fq_fastqc
 ```
-each containing a HTML formatted report that can be loaded into a browser, as well as a file named "summary.txt".   
+Each of these folder contains a HTML formatted report that can be loaded into a browser, as well as a file named "summary.txt".   
 The graphic reports (.html files) contain quality plots which provide important insights into the read quality and might potentially raise awareness about library preparation problems or low sequence qualities.
 
 If we change into one of the directory and list the contents of the file "summary.txt" we can see which tests passed and which failed:
