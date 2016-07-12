@@ -2,11 +2,11 @@ This pipeline uses an annotated genome to identify differential expressed genes/
 
 ![RNA-Seq Pipeline](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/RNA-SeqPipeline.png)
 
-### 1. Quality Assessment with FastQC
+### 1. Quality Assessment (with FastQC)
 Quality of raw sequence (reads) data assessed by FastQC. 
 FastQC generates quality summaries of data (e.g. Per base sequence quality report, sequence duplication levels, overrepresented sequences) which will be evaluated in order to detect sequencing errors, PCR artifacts, or contaminations prior to downstream analysis.
 
-### 2. FASTQ Pre-processing with Trimmomatic/ Fastx-toolkit + Cutadapt
+### 2. FASTQ Pre-processing (with Trimmomatic)
 Quality assessment process will determine if any preprocessing of the raw data is required, and if so, preprocessing is performed using Trimmomatic to filter low-quality reads, trim adaptor sequences, and/ or eliminate poor-quality.
 
 ##### The Tuxedo protocol will take users from the raw fastq files to biological insights (on differential gene/ transcript expression) through the use of TopHat2 and Cufflinks.
