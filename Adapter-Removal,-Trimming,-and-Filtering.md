@@ -1,7 +1,6 @@
 > In progress (July 6th)
-* https://wiki.hpcc.msu.edu/display/Bioinfo/Trimmomatic
-* http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
-* https://www.biostars.org/p/191505/
+*
+*
 
 Based on the results of our FastQC quality reports, we will then run appropriate trimming and filtering of the sequencing reads. In this tutorial we are going to filter and trim sequences using [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).
 
@@ -10,7 +9,11 @@ Based on the results of our FastQC quality reports, we will then run appropriate
 ## Software/ Tools
 Trimmomatic is a tool for trimming Illumina FASTQ data and removing sequence adapters.  When data is sequenced on Illumina, adapters are added for the fragments to attach to the beads.  If these adapters are not removed they can result in false assembly or other issues.  Additionally, the quality of the sequences varies across the length of the read, and poorer quality regions can be trimmed using Trimmomatic. The output of this step will be trimmed FASTQ files.
 
->### Trimmomatic Quick Reference
+Trimmomatic Command Usage:
+~~~{.bash}
+java -jar <path to trimmomatic jar> [PE/SE] -encoding [PATH/NAME OF THE INPUT FILE OR FILES] [PATH/NAME OF THE OUTPUT FILES] [OPTIONS OF READS PROCESSING]
+~~~
+
 The selection of trimming steps and their associated parameters are supplied on the command line. The current trimming steps are:
 * ILLUMINACLIP: Cut adapter and other illumina-specific sequences from the read.
 * SLIDINGWINDOW: Performs a sliding window trimming approach. It starts scanning at the 5‟ end and clips the read once the average quality within the window falls below a threshold.
@@ -113,6 +116,11 @@ Input Reads: 9619406 Surviving: 7443332 (77.38%) Dropped: 2176074 (22.62%) Trimm
 To assess the quality of processed data you should run FastQC for the files with the index “paired”. You will see that there are no longer any red crosses in the FastQC report for these files, which suggests that our processing was successful.
 
 Now we can use these reads for our downstream analysis.
+
+## Reference
+* https://wiki.hpcc.msu.edu/display/Bioinfo/Trimmomatic
+* http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
+* https://www.biostars.org/p/191505/
 
 ---
 
