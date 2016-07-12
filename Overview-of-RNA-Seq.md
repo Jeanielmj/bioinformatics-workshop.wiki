@@ -47,7 +47,7 @@ In this tutorial, we address most of the major analysis steps for a typical RNA-
 
 ---
 
-| [[Previous Section|Git Tutorial]] | [[This Section|Overview of RNA-seq]] | [[Next Section|Software for RNA-seq Analysis]] |
+| [[Previous Section]] | [[This Section]] | [[Next Section]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[Git Tutorial|Git Tutorial]]| [[Overview of RNA-seq|Overview of RNA-seq]]| [[Software for RNA-seq Analysis|Software for RNA-seq Analysis]]         |
+| [[Git Tutorial]]| [[Overview of RNA-seq]]| [[Overview of RNA-Seq Analysis Pipeline]]         |
  
