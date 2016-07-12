@@ -1,5 +1,5 @@
 > To complete:
-* Unix Tutorial + shell scripting (pipeline) 
+* Unix Tutorial ++ shell scripting (pipeline) 
 * Git Tutorial (issue on git push origin master)
 * Analysis of FASTQC report
 * Tophat2 + Cufflinks + Cuffmerge 
