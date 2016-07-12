@@ -4,11 +4,28 @@ Source: [The RNA-seqlopedia](http://rnaseq.uoregon.edu/#exp-design)
 
 ### Pre-Analysis: Experimental Design, RNA Preparation, Library Preparation, and Sequencing
 
+**Experimental Design**
 Before beginning an RNA-seq experiment one should have an understanding of each step in order to devise a good experimental design to ensure that the data generated have the potential to answer the biological questions of interest. 
 
 When designing an RNA-seq experiment researchers are faced with choosing between many experimental options (e.g. choosing the library type, sequencing depth and number of replicates), and decisions must be made at each step of the process. In some cases the choice one makes will have little impact on the quality of the experimental data. However, in other cases inappropriate decisions can result in spending a great deal of time and money only to obtain nearly useless data. It is therefore imperative that one carefully considers these choices before launching into a time consuming and costly RNA-seq experiment.
 
-In all cases an RNA-seq experiment involves making a collection of cDNA fragments which are flanked by specific constant sequences (known as adapters) that are necessary for sequencing (see figure below). This collection (referred to as a library) is then sequenced using short-read sequencing which produces millions of short sequence reads that correspond to individual cDNA fragments.
+**RNA Preparation**
+Since the goal of RNA-seq is to characterize the transcriptome the first step naturally involves isolating and purifying cellular RNAs. Isolation and purification of RNA typically involves disrupting cells in the presence of detergents and chaotropic agents. Depending upon the starting material mechanical disruption is also recommended. After homogenization, RNA can be recovered and purified from the total cell lysate using either liquid-liquid partitioning or solid-phase extraction. Typically the total RNA is then enriched for messenger RNA (mRNA). This can be done by either directly selecting mRNA or by selectively removing ribosomal RNA (rRNA). To make the RNA suitable for RNA-seq it is typically fragmented and then the quality and fragmentation are assessed.
+
+
+**Library Preparation** 
+In all cases an RNA-seq experiment involves making a collection of cDNA fragments which are flanked by specific constant sequences (known as [adapters](https://en.wikipedia.org/wiki/Adapter_(genetics))) that are necessary for sequencing (see figure below). This collection (referred to as a library) is then sequenced using short-read sequencing which produces millions of short sequence reads that correspond to individual cDNA fragments.
+
+![Library Preparation](http://rnaseq.uoregon.edu/img/fig-rna-seq.png)
+
+**Sequencing Platforms**
+Sequencing technologies are rapidly expanding and new sequencing platforms are being developed at a rapid pace for different sequencing needs, Eg. whole genome DNA and RNA sequencing, targeted sequencing (exome, enriched target), and gene regulation (methylation, ChIP, small RNA) studies.
+
+A number of sequencing platforms are widely available, including Roche, Illumina, Ion Torrent, and PacBio. Comparison of some sequencing platforms:
+
+![Sequencing Platforms](http://www.apallergy.org/ArticleImage/9996APA/apa-1-93-i001-l.jpg)
+
+
 
 **In this workshop, we will be focusing on the last and final step of the RNA-Seq experiment which is the analysis and interpretation of the genomic data.**
 
