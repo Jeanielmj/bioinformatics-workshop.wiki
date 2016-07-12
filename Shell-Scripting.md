@@ -4,6 +4,10 @@
 * Environment of a Shell
 
 ---
+
+> **The rest of the tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
+connected to a remote Unix machine at MGHPCC.**
+
 The Unix shell has been around longer than most of its users have been alive.
 It has survived so long because it's a power tool
 that allows people to do complex things with just a few keystrokes.
@@ -15,22 +19,7 @@ Use of the shell is fundamental to using a wide range of other powerful tools
 and computing resources (including "high-performance computing" supercomputers).
 These lessons will start you on a path towards using these resources effectively.
 
-**The rest of the tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
-connected to a remote Unix machine at MGHPCC.**
-
-## Typeset Conventions 
-
-Command-line examples that you are meant to type into a terminal window will be shown indented in a constant-width font, e.g. 
-
-    ls -lrh
-
-Sometimes the accompanying text will include a reference to a Unix command. Any such text will also  be in a constant-width, boxed font. E.g.
-
->Type the `pwd` command again.
-
-----
-
-## Recap: Linux Commands
+## Recap: Linux/Unix Commands
 ### Navigating Files and Directories
 
 |Command     | Description |
