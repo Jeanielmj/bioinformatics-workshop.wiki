@@ -1,3 +1,6 @@
+> Issue
+* Haven't tried on Mac OS
+
 ### Connecting to the Cluster
 To connect to the cluster, you will need a computer with access to the internet, command line terminal application (eg. `Terminal` on a Mac, `putty` on Windows, etc.), and a MGHPCC account. A MGHPCC account has been set up for you, with username and password provided at ??. 
 
@@ -57,5 +60,5 @@ You can begin typing commands at the prompt.
 
 | [[Previous Section|Introduction to High Performance Computing Cluster]] | [[This Section|Connecting to MGHPCC]] | [[Next Section|Computing Environment]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[Introduction to High Performance Computing Cluster|Introduction to High Performance Computing Cluster]] | [[Connecting to MGHPCC|Connecting to MGHPCC]] | [[Computing Environment|Computing Environment]]|
+| [[Introduction to High Performance Computing Cluster]] | [[Connecting to MGHPCC]] | [[Computing Environment]]|
   
