@@ -1,5 +1,5 @@
 > Progress
-* Git clone
+* Git clone or wget??!
 
 ## Cloning an Existing Repository
 The `git clone [URL]` command copies an existing Git repository.
