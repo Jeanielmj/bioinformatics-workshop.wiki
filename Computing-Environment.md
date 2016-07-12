@@ -1,8 +1,8 @@
 > ## Typeset Conventions 
-> Command-line examples that you are meant to type into a terminal window will be shown indented in a constant-width font, >e.g. 
->
->    ls -lrh
->
+> Command-line examples that you are meant to type into a terminal window will be shown indented in a constant-width font, e.g. 
+>   ~~~{.bash}
+>   ls -lrh`
+>   ~~~
 >Sometimes the accompanying text will include a reference to a Unix command. Any such text will also  be in a constant width, boxed font. E.g.
 >
 >Type the `pwd` command again.
@@ -77,7 +77,16 @@ A module manages environment variables needed to load a particular piece of soft
 | module load <module_name> | To load a module
 | module unload <module_name> | To unload a module
 
-Click [here](http://wiki.umassrc.org/wiki/index.php/Provided_Software) for a complete list of available modules and module names.
+## Software/ Tools on HPC
+MGHPCC servers have many bioinformatics programs/ softwares installed already.
+
+The biocluster uses 'modules' to systematically organize, version control, and load software and libraries.
+
+Try the command ` module ` to see all of your available options with the tool.
+
+Try the command ` module avail ` to see all of the loaded modules on the server.
+
+Or, click [here](http://wiki.umassrc.org/wiki/index.php/Provided_Software) for a complete list of available modules and module names.
 
 ## Reference
 * https://wiki.hpcc.msu.edu/display/hpccdocs/Documentation+and+User+Manual#DocumentationandUserManual-ComputingEnvironment
