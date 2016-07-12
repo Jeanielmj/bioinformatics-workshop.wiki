@@ -150,6 +150,6 @@ Now we can use these reads for our downstream analysis.
 
 ---
 
-| [[Previous Section]] | [[This Section]] | [[Next Section]] |
+| [[Previous Section|Analyzing FastQC Report]] | [[This Section|Adapter Removal, Trimming, and Filtering]] | [[Next Section|The Tuxedo Pipeline]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[Analyzing FastQC Report]]| [[Adapter Removal, Trimming, and Filtering]]| [[Introduction: The Tuxedo Pipeline]]   
+| [[Analyzing FastQC Report]]| [[Adapter Removal, Trimming, and Filtering]]| [[The Tuxedo Pipeline]]   
