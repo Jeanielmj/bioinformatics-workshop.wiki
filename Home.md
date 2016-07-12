@@ -12,7 +12,7 @@ This page contains the materials and links to materials that you will need for t
 
 ### General Information
 This 2-day workshop aims to equip life-scientists with basic lab skills for scientific computing and to provide an introduction to RNA-seq data analysis followed by tutorials demonstrating the use of popular RNA-seq analysis packages.
-It will cover basic concepts and tools, including program design, version control, data management, and task automation. Participants will be encouraged to help one another and to apply what they have learned to their own research problems.
+It will cover basic concepts and tools to leverage HPC environment (Linux and LSF command). Participants will be encouraged to help one another and to apply what they have learned to their own research problems.
 
 ##### By the end of the workshop, participants will gain practical experience and skills to be able to:
 * Recognize input and output file formats commonly used in RNA-seq data analysis
