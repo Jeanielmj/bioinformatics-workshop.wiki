@@ -71,4 +71,8 @@ mygene2 <- getGene(cuff_data, 'Rala')
 expressionBarplot(mygene2)
 expressionBarplot(isoforms(mygene2))
 ```
+---
 
+| [[Previous Section|Differential Analysis with Cuffdiff]] | [[This Section|Visualization with CummeRbund]]
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[Differential Analysis with Cuffdiff]]| [[Visualization with CummeRbund]]
