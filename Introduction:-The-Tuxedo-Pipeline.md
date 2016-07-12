@@ -1,5 +1,8 @@
 #### The Tuxedo Pipeline is a suite of tools for RNA-seq analysis, also known as the Tophat/Cufflinks 
-In this module, you will explore a fairly typical RNA-seq analysis workflow using the Tuxedo pipeline.
+
+![Tuxedo Protocol](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/tuxedo_workflow.png)
+
+In this module, you will explore a fairly typical RNA-seq analysis workflow using the Tuxedo pipeline based on the original [RNA-seq analysis protocol using Tuxedo in Nature Protocol by Trapnell et al. 2012](http://www.nature.com/nprot/journal/v7/n3/full/nprot.2012.016.html).
 
 ### Tuxedo data requirements
 * Raw sequence data (fastq)
@@ -26,5 +29,4 @@ Due to the size of the data and length of run time, most of the programs have al
 Resources:
 * [Differential gene and transcript expression analysis of RNA-seq experiments with TopHat and Cufflinks](http://www.nature.com/nprot/journal/v7/n3/full/nprot.2012.016.html) -- The original RNA-seq analysis protocol using Tuxedo in Nature Protocol by Trapnell et al. 2012
 * [Cufflinks project webpage and link to source code](http://cole-trapnell-lab.github.io/cufflinks/)
-* Link to example data we will be using in this tutorial [](http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32038)
- 
+* [Link to example data we will be using in this tutorial](http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32038)
