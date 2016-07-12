@@ -58,6 +58,10 @@ The computer you are working on may be running on Windows, Mac OSX, or Linux. Ho
 
 You can begin typing commands at the prompt.
 
+
+The window above is called a *terminal*. A *terminal* is the common name for the program that does two main things. It allows you to type input to the computer (i.e. run programs, move/view files etc.) and it allows you to see output from those programs. All Unix machines will have a terminal program available.
+
+
 | [[Previous Section|Introduction to High Performance Computing Cluster]] | [[This Section|Connecting to MGHPCC]] | [[Next Section|Computing Environment]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
 | [[Introduction to High Performance Computing Cluster]] | [[Connecting to MGHPCC]] | [[Computing Environment]]|
