@@ -107,3 +107,9 @@ transcripts.gtf
 The most important file is merged.gif, which contains the consensus transcriptome annotations cuffmerge has calculated.
 
 Next up, we will identify differentially expressed genes and isoforms using cuffdiff.
+
+---
+
+| [[Previous Section|Read Alignment with TopHat2]] | [[This Section|Transcript Assembly with Cufflinks]] | [[Next Section|Differential Analysis with Cuffdiff]] |
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[Read Alignment with TopHat2]]| [[Transcript Assembly with Cufflinks]]| [[Differential Analysis with Cuffdiff]]   
