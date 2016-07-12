@@ -1,7 +1,7 @@
 > ## Typeset Conventions 
 > Command-line examples that you are meant to type into a terminal window will be shown indented in a constant-width font, e.g. 
 >   ~~~{.bash}
->   ls -lrh`
+>   ls -lrh
 >   ~~~
 >Sometimes the accompanying text will include a reference to a Unix command. Any such text will also  be in a constant width, boxed font. E.g.
 >
