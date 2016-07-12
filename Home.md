@@ -32,11 +32,9 @@ Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq
 
 ##### Prerequisites for attendance 
 
-**You must have a UMass MGHPCC account to participate in the workshop. Follow the instructions [here](http://wiki.umassrc.org/wiki/index.php/Requesting_Access) to request for a MGHPCC account.**
+1. **You must have a UMass MGHPCC account to participate in the workshop. Follow the instructions [here](http://wiki.umassrc.org/wiki/index.php/Requesting_Access) to request for a MGHPCC account.**
 
-
-**Registration**:
-
+2. **Registration ** Fill in this Google Form after 
 
 Must be able to follow and understand the following simple Unix, Git, and R tutorials before attending.
 1. [UNIX Tutorial for Beginners]( http://www.ee.surrey.ac.uk/Teaching/Unix/). (Tutorial 1-4)
