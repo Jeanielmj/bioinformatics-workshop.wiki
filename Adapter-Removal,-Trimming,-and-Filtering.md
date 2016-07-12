@@ -1,7 +1,7 @@
 > Progress
 * Look thru given examples again 
 
-Based on the results of our FastQC quality reports, we will then run appropriate trimming and filtering of the sequencing reads. In this tutorial we are going to filter and trim sequences using [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).
+Based on the results of our FastQC quality reports, one would then run appropriate trimming and filtering of the sequencing reads. In this tutorial we are going to show examples of raw sequence filtering and trimming using [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).
 
 [Trimmomatic Manual: V0.32](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
 
@@ -29,7 +29,7 @@ computers. If not specified, it will be chosen automatically.
 
 
 Most processing steps (`[OPTIONS OF READS PROCESSING]`) take one or more settings, delimited by ':' (a colon).
-The current trimming steps (v 0.32) are:
+The current trimming steps (v0.32) are:
 * ILLUMINACLIP: Cut adapter and other illumina-specific sequences from the read.
 * SLIDINGWINDOW: Performs a sliding window trimming approach. It starts scanning at the 5‟ end and clips the read once the average quality within the window falls below a threshold.
 * MAXINFO: An adaptive quality trimmer which balances read length and error rate to maximise the value of each read
