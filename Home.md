@@ -34,13 +34,16 @@ Must be able to follow and understand the following simple Unix, Git, and R tuto
 
 1. [UNIX Tutorial for Beginners]( http://www.ee.surrey.ac.uk/Teaching/Unix/). (Tutorial 1-4)
 
-2. Git is a version control system for tracking changes to files.
+2. Try the tutorial below (8 section) to start learning R
+tryr.codeschool.com
+
+3. Git is a version control system for tracking changes to files.
 You may have used SVN, an older version control system. git is different in some important ways:
 git is distributed: everyone has a copy of the repository, so you can work offline and things happen fast.
 git is all about a branch-based workflow.
 [Here is an 15 min interactive tutorial](http://try.github.com/) to give you the basics.
 
-
+4. Please bring your own laptop.
 
 ### Schedule TBD
 
