@@ -54,3 +54,9 @@ Here is a basic command useful for parsing/sorting the gene_exp.diff or isoform_
 `cat isoform_exp.diff | awk '{print $10 "\t" $4}' | sort -n -r | head`
 
 Finally, we are going to use cummeRbund to visualize the differential expression data.
+
+---
+
+| [[Previous Section|Transcript Assembly with Cufflinks]] | [[This Section|Differential Analysis with Cuffdiff]] | [[Next Section|Visualization with CummeRbund]] |
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[Transcript Assembly with Cufflinks]]| [[Differential Analysis with Cuffdiff]]| [[Visualization with CummeRbund]]   
