@@ -1,3 +1,6 @@
+> Progress
+* Add in Bowtie Index
+
 ##File Formats
 Before attempting to perform any RNA-seq data analysis, we must first develop an understanding of the input file formats used in most RNA-seq analysis workflows and several file formats specific to the analysis tools used in this workshop. 
 
@@ -5,6 +8,7 @@ Input file formats commonly used in sequencing analysis:
 * [[FASTQ|RNA-seq-File-Formats-and-Software-Specific-Files#fastq]]
 * [[FASTA|RNA-seq-File-Formats-and-Software-Specific-Files#fasta]]
 * [[GTF|RNA-seq-File-Formats-and-Software-Specific-Files#gtf]]
+* Bowtie Index 
 
 File types specific to analysis tools:
 * [[SAM/BAM|RNA-seq-File-Formats-and-Software-Specific-Files#sambam]] 
