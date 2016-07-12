@@ -2,7 +2,6 @@
 * Unix Tutorial + shell scripting (pipeline) 
 * Git Tutorial
 * Analysis of FASTQC report
-* Trimmomatic 
 * Tophat2 + Cufflinks + Cuffmerge 
 * Visualization
 
