@@ -1,5 +1,5 @@
-> In progress
-* Look thru given examples again
+> Progress
+* Look thru given examples again 
 
 Based on the results of our FastQC quality reports, we will then run appropriate trimming and filtering of the sequencing reads. In this tutorial we are going to filter and trim sequences using [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).
 
@@ -144,8 +144,8 @@ To assess the quality of processed data you should run FastQC for the files with
 Now we can use these reads for our downstream analysis.
 
 ## Reference
-* https://wiki.hpcc.msu.edu/display/Bioinfo/Trimmomatic
 * http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
+* https://wiki.hpcc.msu.edu/display/Bioinfo/Trimmomatic
 * https://www.biostars.org/p/191505/
 
 ---
