@@ -15,7 +15,8 @@
    <ol start="i"> 
     <li>[[Overview of RNA-seq Experiment]]</li>
     <li>[[RNA-Seq Analysis Pipeline]]</li>
-    <li>[[RNA-Seq Input Data]] and [[RNA-seq File Formats and Software-Specific Files]]</li>
+    <li>[[RNA-Seq Input Data]]</li>
+    <li>[[RNA-seq File Formats and Software-Specific Files]]</li>
     <li>[[Getting Data for Analysis]]</li>
   </ol>
   <li><strong>Module 2 Quality Control </strong></li>
