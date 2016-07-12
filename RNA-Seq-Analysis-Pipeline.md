@@ -9,7 +9,7 @@ FastQC generates quality summaries of data (e.g. Per base sequence quality repor
 ### 2. FASTQ Pre-processing (with Trimmomatic)
 Quality assessment process will determine if any preprocessing of the raw data is required, and if so, preprocessing is performed using Trimmomatic to filter low-quality reads, trim adaptor sequences, and/ or eliminate poor-quality.
 
-##### The Tuxedo protocol will take users from the raw fastq files to biological insights (on differential gene/ transcript expression) through the use of TopHat2 and Cufflinks.
+## The Tuxedo protocol will take users from the raw fastq files to biological insights (on differential gene/ transcript expression) through the use of TopHat2 and Cufflinks.
 
 ### 3. Read Alignment/ Mapping with Tophat2
 Alignment of sequencing reads to a reference genome is a core step
@@ -190,14 +190,23 @@ computing environment, making RNA-seq expression analysis
 with Cuffdiff more compatible with many other advanced statistical
 analysis and plotting packages.
 
-## Software/ Tools Installation
+## Software/ Tools
+ on HPC
 MGHPCC servers have many bioinformatics programs/ softwares installed already.
+
 The biocluster uses 'modules' to systematically organize, version control, and load software and libraries.
 
 Try the command ` module ` to see all of your available options with the tool.
 
 Try the command ` module avail ` to see all of the loaded modules on the server.
 
-### Reference
+## Reference
 * Trapnell, C., Roberts, A., Goff, L., Pertea, G., Kim, D., Kelley, D. R., … Pachter, L. (2012). Differential gene and transcript expression analysis of RNA-seq experiments with TopHat and Cufflinks. Nature Protocols, 7(3), 562–78. doi:10.1038/nprot.2012.016
 * http://studylib.net/doc/10128759/rnaseq-analysis
+
+---
+
+| [[Previous Section| Overview of RNA-seq Experiment]] | [[This Section|RNA Seq Analysis Pipeline]] | [[Next Section|RNA-Seq Input Data]] | 
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[Overview of RNA-seq Experiment]] | [[RNA Seq Analysis Pipeline]] | [[RNA-Seq Input Data]]|
+  
