@@ -25,6 +25,8 @@ A number of sequencing platforms are widely available, including Roche, Illumina
 
 ![Sequencing Platforms](http://www.apallergy.org/ArticleImage/9996APA/apa-1-93-i001-l.jpg)
 
+Source: http://www.apallergy.org/ArticleImage/9996APA/apa-1-93-i001-l.jpg
+
 
 
 **In this workshop, we will be focusing on the last and final step of the RNA-Seq experiment which is the analysis and interpretation of the genomic data.**
