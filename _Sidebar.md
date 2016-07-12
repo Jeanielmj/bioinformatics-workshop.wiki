@@ -14,8 +14,8 @@
    </ol>
   <li><strong>Module 1 Introduction/ Overview </strong></li>
    <ol start="i"> 
-    <li>[[Overview of RNA-seq]]</li>
-    <li>[[Overview of RNA-Seq Analysis Pipeline]]</li>
+    <li>[[Overview of RNA-seq Experiment]]</li>
+    <li>[[RNA-Seq Analysis Pipeline]]</li>
     <li>[[RNA-Seq Input Data]] and [[RNA-seq File Formats and Software-Specific Files]]</li>
     <li>[[Getting Data for Analysis]]</li>
   </ol>
