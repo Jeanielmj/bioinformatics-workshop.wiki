@@ -9,7 +9,7 @@ FastQC generates quality summaries of data (e.g. Per base sequence quality repor
 ### 2. FASTQ Pre-processing (with Trimmomatic)
 Quality assessment process will determine if any preprocessing of the raw data is required, and if so, preprocessing is performed using Trimmomatic to filter low-quality reads, trim adaptor sequences, and/ or eliminate poor-quality.
 
-## The Tuxedo protocol will take users from the raw fastq files to biological insights (on differential gene/ transcript expression) through the use of TopHat2 and Cufflinks.
+### _The Tuxedo protocol will take users from the raw fastq files to biological insights (on differential gene/ transcript expression) through the use of TopHat2 and Cufflinks._
 
 ### 3. Read Alignment/ Mapping with Tophat2
 Alignment of sequencing reads to a reference genome is a core step
@@ -190,8 +190,7 @@ computing environment, making RNA-seq expression analysis
 with Cuffdiff more compatible with many other advanced statistical
 analysis and plotting packages.
 
-## Software/ Tools
- on HPC
+## Software/ Tools on HPC
 MGHPCC servers have many bioinformatics programs/ softwares installed already.
 
 The biocluster uses 'modules' to systematically organize, version control, and load software and libraries.
