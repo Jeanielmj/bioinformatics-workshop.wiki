@@ -1,5 +1,4 @@
 > In progress (July 6th)
-
 * https://wiki.hpcc.msu.edu/display/Bioinfo/Trimmomatic
 * http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
 * https://www.biostars.org/p/191505/
@@ -8,7 +7,7 @@ Based on the results of our FastQC quality reports, we will then run appropriate
 
 [Trimmomatic Manual: V0.32](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
 
-#### Software/ Tools
+## Software/ Tools
 Trimmomatic is a tool for trimming Illumina FASTQ data and removing sequence adapters.  When data is sequenced on Illumina, adapters are added for the fragments to attach to the beads.  If these adapters are not removed they can result in false assembly or other issues.  Additionally, the quality of the sequences varies across the length of the read, and poorer quality regions can be trimmed using Trimmomatic. The output of this step will be trimmed FASTQ files.
 
 >### Trimmomatic Quick Reference
@@ -25,7 +24,7 @@ The selection of trimming steps and their associated parameters are supplied on 
 * TOPHRED33: Convert quality scores to Phred-33
 * TOPHRED64: Convert quality scores to Phred-64
 
-### Running Trimmomatic on MGHPCC
+## Running Trimmomatic on MGHPCC
 We will use Trimmomatic to remove adapters (ILLUMINACLIP) and use a sliding window (SLIDINGWINDOW) approach to remove lower quality bases at the end.
 
 First, load the module file for FastQC:
@@ -38,7 +37,7 @@ then you will get information on how to run Trimmomatic
 
 You can then run Trimmomatic with any of its given parameters (examples below)
 
-##### Adapter sequences
+### Adapter sequences
 The MGHPCC has many of the typical adapter sequences already available.  Those files are in
 `/share/pkg/trimmomatic/0.32/adapters`
 
@@ -51,25 +50,62 @@ A current list (2016-07-026):
 * TruSeq3-SE.fa
 
 #### Examples
-Adapter Trimming Example
+##### Adapter Trimming Example
 
 An example of a Trimmomatic command that trims off adapter sequences from paired-end data would be
-```
-java -jar $TRIM/trimmomatic PE seqfile_R1_001.fastq seqfile_R2_001.fastq s1_pe s1_se s2_pe s2_se ILLUMINACLIP:/mnt/research/common-data/Bio/Trimmomatic/adapters/TruSeq3-PE.fa:2:30:10
-```
+~~~{.bash}
+java -jar $TRIM/trimmomatic PE seqfile_R1_001.fastq seqfile_R2_001.fastq s1_pe s1_se s2_pe s2_se ILLUMINACLIP:/share/research/trimmomatic/0.32/adapters/TruSeq3-PE.fa:2:30:10
+~~~
+
+Input:
+The 'seqfile's are the FASTQ paired-end files you got back from the sequencing center.  
+The s1_se, s1_se, s2_pe, and s2_se files are the output files.  There are four output files because (from the Trimmomatic manual) '2 are for the 'paired' output where both reads survived the processing, and 2 for corresponding 'unpaired' output 
+where a read survived, but the partner read did not.'  You can name them whatever you want. 
+
+The ILLUMINACLIP component is the part that trims off the specified adapters.  We're using the adapter sequence files in /share/research/trimmomatic/0.32/adapters (see above list of adapter files).  The values in this example are the ones typically used, but if you have data where you have different expectation from sequencing, you can change the parameters.  
+
+The ILLUMINACLIP format is:
+~~~{.bash} 
+ILLUMINACLIP:<fastaWithAdaptersEtc>:<seed mismatches>:<palindrome clip threshold>:<simple clip threshold>
+~~~
+
+Parameters:
+`fastaWithAdaptersEtc`: specifies the path to a fasta file containing all the adapters, PCR sequences etc. 
+`seedMismatches`: specifies the maximum mismatch count which will still allow a full match to be performed 
+`palindromeClipThreshold`: specifies how accurate the match between the two 'adapter ligated' reads must be for PE palindrome read alignment 
+`simpleClipThreshold`: specifies how accurate the match between any adapter etc. sequence must be against a read 
+
+So, in this example,
+* `fastaWithAdaptersEtc` = `/share/research/trimmomatic/0.32/adapters`
+* `seedMismatches` = 2
+* `palindromeClipThreshold` = 30
+* `simpleClipThreshold` = 10
+
+##### Adapter trimming plus quality trimming example
+An example of a Trimmomatic command that trims off the adapter sequences and removes low quality base pairs from the beginning and end of the sequence (where low quality bases usually are) is
+
+~~~{.bash}
+java -jar $TRIM/trimmomatic PE seqfile_R1_001.fastq seqfile_R2_001.fastq s1_pe s1_se s2_pe s2_se ILLUMINACLIP:/share/research/trimmomatic/0.32/adapters/TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3
+~~~
+
+This is the same as above, but it specifies the minimum quality required to keep a base at the beginning (LEADING) and end (TRAILING) of the sequence.  Here 3 is used, because low quality segments are marked as '2' by Illumina.  You could also use the SLIDINGWINDOW parameter to trim off low quality regions.
 
 
+##### Adapter trimming plus quality trimming example from Trimmomatic manual
+
+~~~{.bash}
+java -jar $TRIM/trimmomatic PE seqfile_R1_001.fastq seqfile_R2_001.fastq s1_pe s1_se s2_pe s2_se ILLUMINACLIP:/share/research/trimmomatic/0.32/adapters/TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+~~~
+
+This will perform the following in this order
+Remove Illumina adapters provided in the TruSeq3-PE.fa file (provided). Initially Trimmomatic will look for seed matches (16 bases) allowing maximally 2 mismatches. These seeds will be extended and clipped if in the case of paired end reads a score of 30 is reached (about 50 bases), or in the case of single ended reads a score of 10, (about 17 bases).
+Remove leading low quality or N bases (below quality 3).
+Remove trailing low quality or N bases (below quality 3).
+Scan the read with a 4-base wide sliding window, cutting when the average quality per base drops below 15.
+Drop reads which are less than 36 bases long after these steps.
 
 
-
-
-
-```
-java -jar trimmomatic-0.30.jar SE -phred33 SRR074262.fastq aclippedtrim.fq.gz ILLUMINACLIP:TruSeq2-SE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:25
-```
-This tells trimmomatic that the quality encoding is phred 33 (modern Illumina) and it will store the results in the compressed file adapter_clipped.fq.gz. Finally it will use TruSeq3 adapters provided by trimmomatic.
-
-Trimmomatic report
+#### Example of Trimmomatic Report
 ```
 Input Reads: 9619406 Surviving: 7443332 (77.38%) Dropped: 2176074 (22.62%) TrimmomaticSE: Completed successfully
 ```
@@ -80,6 +116,6 @@ Now we can use these reads for our downstream analysis.
 
 ---
 
-| [[Previous Section|Analyzing FastQC Report]] | [[This Section|Adapter Removal, Trimming, and Filtering]] | [[Next Section|Overview of Tuxedo Protocol]] |
+| [[Previous Section]] | [[This Section]] | [[Next Section]] |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
 | [[Analyzing FastQC Report]]| [[Adapter Removal, Trimming, and Filtering]]| [[Introduction: The Tuxedo Pipeline]]   
