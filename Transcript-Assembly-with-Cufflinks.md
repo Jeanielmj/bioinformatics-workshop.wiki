@@ -4,6 +4,11 @@
 * examining output file https://wikis.utexas.edu/display/bioiteam/Introduction+to+RNA+Seq+Short+Course+Commands
 *https://wiki.hpcc.msu.edu/display/TEAC/2015-09-21%3A+RNA-Sequencing+Tools?src=search
 
+> Issue
+* http://seqanswers.com/forums/showthread.php?t=31074
+* https://groups.google.com/forum/#!topic/tuxedo-tools-users/CnCmSlvC9Xc
+* http://seqanswers.com/forums/showthread.php?t=31074
+
 ## Cufflinks 
 Cufflinks assembles transcripts, estimates their abundances, and tests for differential expression and regulation in RNA-Seq samples. It accepts aligned RNA-Seq reads and assembles the alignments into a parsimonious set of transcripts. Cufflinks then estimates the relative abundances of these transcripts based on how many reads support each one, taking into account biases in library preparation protocols.
 
