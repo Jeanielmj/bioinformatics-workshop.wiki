@@ -37,18 +37,18 @@ Step 1| Read alignment with tophat2 which we did in previous section.
 
 To assemble transcripts for each sample, first create a script, `cufflinks_job.sh` in the current directory where we have the Tophat2 outputs.
 
-```
+~~~{.bash}
 #!/bin/bash
 
 #BSUB -q short
-#BSUB -W 1:00
-#BSUB -n 8
-#BSUB -R "rusage[mem=2048]"
+#BSUB -W 5:00
+#BSUB -R "rusage[mem=5125]"
 #BSUB -J "cufflinks_job"
 #BSUB -o cufflinks.out
 #BSUB -e cufflinks.err
 
-module load cufflinks
+module load samtools/1.3
+module load cufflinks/2.2.1
 
 cufflinks -p 8 -o C1_R1_clout C1_R1_thout/accepted_hits.bam
 cufflinks -p 8 -o C1_R2_clout C1_R2_thout/accepted_hits.bam
@@ -56,8 +56,9 @@ cufflinks -p 8 -o C1_R3_clout C1_R3_thout/accepted_hits.bam
 cufflinks -p 8 -o C2_R1_clout C2_R1_thout/accepted_hits.bam
 cufflinks -p 8 -o C2_R2_clout C2_R2_thout/accepted_hits.bam
 cufflinks -p 8 -o C2_R3_clout C2_R3_thout/accepted_hits.bam
-```
+~~~
 
+**Again, this has been run for you and the generated output is in your directory**
 Submit the job: 
 
 `bsub < cufflinks_job.sh`
