@@ -49,7 +49,7 @@ The tophat script produces a number of files in the directory in which it was in
 
     You should see filename `gene.gtf` and 7 `genome.*` filenames: `genome.1.bt2   genome.2.bt2   genome.3.bt2   genome.4.bt2   genome.rev.1.bt2 genome.rev.2.bt2  genome.fa` in your current directory. These are simply _[soft link](http://www.unixtutorial.org/commands/ln/)_ (also referred to as symlink – short for symbolic link) to the Bowtie Index files embedded in the iGenome folder we downloaded.
 
-2. Create a shell script, `tophat2_job.sh`, with all your tophat commands. **This has been provided to you.**
+2. Create a shell script, `tophat2_job.sh`, with all your tophat commands.
    ~~~{.bash}
    nano tophat2_job.sh
    ~~~
