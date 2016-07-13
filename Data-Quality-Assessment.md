@@ -1,4 +1,4 @@
-> Elaborate example FastQC reports
+> Elaborate example FastQC reports or adopt from InsideDNA.com
 
 ### Purpose of data quality control
 * assess the quality of DNA sequencing data, and 
