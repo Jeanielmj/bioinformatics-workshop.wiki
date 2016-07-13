@@ -1,5 +1,6 @@
 [[Home]]
 [[6-iii. Integrated assignment answers]]
+[[Alternative options]]
 
 #Table of Contents
 <ol start="1">
