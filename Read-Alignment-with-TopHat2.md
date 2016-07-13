@@ -141,3 +141,10 @@ However, you cannot look at `accepted_hits.bam` because it is in binary format.
 Reference:
 * http://genomebiology.biomedcentral.com/articles/10.1186/gb-2013-14-4-r36
 * https://wikis.utexas.edu/display/bioiteam/Mapping+with+Tophat+Exercises
+
+---
+
+| [[Previous Section| The Tuxedo Pipeline]] | [[This Section|Read Alignment with TopHat2]] | [[Next Section|Transcript Assembly with Cufflinks]] | 
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[The Tuxedo Pipeline]] | [[Read Alignment with TopHat2]] | [[Transcript Assembly with Cufflinks]]|
+  
