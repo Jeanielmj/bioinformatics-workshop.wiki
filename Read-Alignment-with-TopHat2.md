@@ -1,7 +1,7 @@
 > Issues
-* should we have them submit the job?? 
-* Step 5-8 have not been tested
 * work on explanation on how TopHat works
+* Work on "exercises" section, prepare sample answer
+* Refer to https://github.com/griffithlab/rnaseq_tutorial/wiki/ZIA-Answers
 
 ## Tophat2
 TopHat2 is a fast splice junction mapper for RNA-Seq reads. Tophat2 does a transcriptome-aware alignment of the input sequences to a reference genome using the ultra high-throughput short read aligner [Bowtie2
@@ -31,7 +31,7 @@ Input:
 
 Output:
 
-The tophat script produces a number of files in the directory in which it was invoked. Most of these files are internal, intermediate files that are generated for use within the pipeline.
+The tophat script produces a number of files in the directory in which it was invoked. Most of these files are internal, intermediate files that are generated for use within the pipeline. The output files you will likely want to look at are:
 * `accepted_hits.bam`. A list of read alignments in [SAM](http://samtools.sourceforge.net/) format. SAM is a compact short read alignment format that is increasingly being adopted. The formal specification is [here](http://samtools.github.io/hts-specs/SAMv1.pdf).
 * `junctions.bed`. A [UCSC BED](http://genome.ucsc.edu/FAQ/FAQformat.html#format1) track of junctions reported by TopHat. Each junction consists of two connected BED blocks, where each block is as long as the maximal overhang of any read spanning the junction. The score is the number of alignments spanning the junction.
 * `insertions.bed` and `deletions.bed`. [UCSC BED](http://genome.ucsc.edu/FAQ/FAQformat.html#format1) tracks of insertions and deletions reported by TopHat. 
@@ -42,38 +42,43 @@ The tophat script produces a number of files in the directory in which it was in
 ### Step 1| Read Alignment with TopHat2
 1. Create links to your annotation file (.gtf) and Bowtie2 index (.bt2) included with the iGenome package in your working directory (/home/username/rnaseq_workshop), to simplify following commands.
      ```
-     # take note of the full-stop at the end of each command
+     # Note the full-stop at the end of each command and the space before them
      $ ln –s ./Drosophila_melanogaster/Ensembl/BDGP5.25/Annotation/Genes/genes.gtf . 
-     $ ln –s ./Drosophila_melanogaster/Ensembl/ BDGP5.25/Sequence/BowtieIndex/genome.* .
+     $ ln –s ./Drosophila_melanogaster/Ensembl/ BDGP5.25/Sequence/Bowtie2Index/genome.* .  
      ```
 
-    You should see filename `gene.gtf` and 7 `genome.*` filenames: `genome.1.bt2   genome.2.bt2   genome.3.bt2   genome.4.bt2   genome.rev.1.bt2 genome.rev.2.bt2  genome.fa` in your current directory.
+    You should see filename `gene.gtf` and 7 `genome.*` filenames: `genome.1.bt2   genome.2.bt2   genome.3.bt2   genome.4.bt2   genome.rev.1.bt2 genome.rev.2.bt2  genome.fa` in your current directory. These are simply _[soft link](http://www.unixtutorial.org/commands/ln/)_ (also referred to as symlink – short for symbolic link) to the Bowtie Index files embedded in the iGenome folder we downloaded.
 
-2. Create a shell script, `tophat2_job.sh`, with all your tophat commands.
-
-   ```
+2. Create a shell script, `tophat2_job.sh`, with all your tophat commands. **This has been provided to you.**
+   ~~~{.bash}
+   nano tophat2_job.sh
+   ~~~
+    
+   ~~~{.bash}
    #!/bin/bash
 
-   #BSUB -q short
-#BSUB -W 1:00
-#BSUB -n 8
-#BSUB -R "rusage[mem=2048]"
-#BSUB -J "tophat2_job"
-#BSUB -o tophat2.out
-#BSUB -e tophat2.err
+   #BSUB -q long
+   #BSUB -W 8:00
+   #BSUB -R "rusage[mem=16384]"
+   #BSUB -J "tophat2_job"
+   #BSUB -o tophat2.out
+   #BSUB -e tophat2.err
 
-module load bowtie2/2-2.1.0
+# Load modules 
+module load python/2.6.9   # Tophat2 requires Python version 2.6 or higher
+module load samtools/1.3   # Required because Tophat outputs and handles alignment in BAM formats 
+module load bowtie2/2-2.1.0 
 module load tophat/2.1.1
 
-tophat -p 2 -r 200 -G genes.gtf -o C1_R1_thout ./genome data/GSM794483_C1_R1_1.fq data/GSM794483_C1_R1_2.fq
-tophat -p 2 -r 200 -G genes.gtf -o C1_R2_thout ./genome data/GSM794484_C1_R2_1.fq data/GSM794484_C1_R2_2.fq
-tophat -p 2 -r 200 -G genes.gtf -o C1_R3_thout ./genome data/GSM794485_C1_R3_1.fq data/GSM794485_C1_R3_2.fq
-tophat -p 2 -r 200 -G genes.gtf -o C2_R1_thout ./genome data/GSM794486_C2_R1_1.fq data/GSM794486_C2_R1_2.fq
-tophat -p 2 -r 200 -G genes.gtf -o C2_R2_thout ./genome data/GSM794487_C2_R2_1.fq data/GSM794487_C2_R2_2.fq
-tophat -p 2 -r 200 -G genes.gtf -o C2_R3_thout ./genome data/GSM794488_C2_R3_1.fq data/GSM794488_C2_R3_2.fq
-```
+tophat2 -p 2 -G genes.gtf -o C1_R1_thout ./genome data/GSM794483_C1_R1_1.fq data/GSM794483_C1_R1_2.fq
+tophat2 -p 2 -G genes.gtf -o C1_R2_thout ./genome data/GSM794484_C1_R2_1.fq data/GSM794484_C1_R2_2.fq
+tophat2 -p 2 -G genes.gtf -o C1_R3_thout ./genome data/GSM794485_C1_R3_1.fq data/GSM794485_C1_R3_2.fq
+tophat2 -p 2 -G genes.gtf -o C2_R1_thout ./genome data/GSM794486_C2_R1_1.fq data/GSM794486_C2_R1_2.fq
+tophat2 -p 2 -G genes.gtf -o C2_R2_thout ./genome data/GSM794487_C2_R2_1.fq data/GSM794487_C2_R2_2.fq
+tophat2 -p 2 -G genes.gtf -o C2_R3_thout ./genome data/GSM794488_C2_R3_1.fq data/GSM794488_C2_R3_2.fq
+~~~
 
-   Due to the size of the data and length of run time, the program has already been run for you. We will submit the job, but because we cannot wait for it to complete, we will be looking through already generated results.
+   Due to the size of the data and length of run time, the program has already been run for you and the outputs are under the `./rnaseq_workshop` directory. **We will NOT be submitting the job to the cluster** as it takes approximately 20 hours to complete each job but we will be looking through already generated results.
 
 3. Submit your tophat2_job.sh
    ```
@@ -82,21 +87,22 @@ tophat -p 2 -r 200 -G genes.gtf -o C2_R3_thout ./genome data/GSM794488_C2_R3_1.f
 
 4. Examine tophat2 results. Take a look at the output files produced by one of the tophat2 run.
    ```
-   # current directory should be `/home/username/rnaseq_workshop`
+   # current directory should be `/home/username/rnaseq_workshop/`
    cd C1_R1_thout/
    ls 
    ```
 You will see all files as listed below:
 
-   `accepted_hits.bam  deletions.bed  insertions.bed  junctions.bed  left_kept_reads.info  logs tmp`
+   `accepted_hits.bam  deletions.bed  insertions.bed  junctions.bed  prep_reads.info align_summary.txt unmapped.bam logs `
 
-The mapping result is saved in BAM format in `accepted_hits.bam`. 
-Splice junctions are saved in BED format in `junctions.bed`. 
-Deletions and insertions are also in BED format in `deletions.bed` and `insertions.bed`. 
+* The mapping result is saved in BAM format in `accepted_hits.bam`. 
+* Splice junctions are saved in BED format in `junctions.bed`. 
+* Deletions and insertions are also in BED format in `deletions.bed` and `insertions.bed`. 
+
 You can take a look at `junctions.bed` using “less” command. 
 However, you cannot look at `accepted_hits.bam` because it is in binary format. 
 
-##### Optional Exercises
+##### Exercises
 5. Examine a BAM file
    ```
    $ head accepted_hits.bam
