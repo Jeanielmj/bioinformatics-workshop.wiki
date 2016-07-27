@@ -45,6 +45,7 @@ For more information on MGHPCC, visit [MGHPCC wiki page](http://wiki.umassrc.org
 
 ### Reference and Resources
 * This [tutorial slides](http://wiki.umassrc.org/wiki/images/1/1a/SN_Intro_to_High_Performance_Computing_using_LSF_%28120_mins%29.pptx) by UMASS Medical School provides **comprehensive introduction to the use of HPC using LSF**.
+
 ---
 
 [[This Section|Introduction to High Performance Computing Cluster]] | [[Next Section|Connecting to MGHPCC]] |
