@@ -1,8 +1,10 @@
 > Issue
 * Haven't tried on Mac OS
 
+UMass Medical School maintains a [UMass GHPCC User Wiki page](http://wiki.umassrc.org/wiki/index.php/Main_Page) containing many useful information in utilizing the cluster.
+
 ### Connecting to the Cluster
-To connect to the cluster, you will need a computer with access to the internet, command line terminal application (eg. `Terminal` on a Mac, `putty` on Windows, etc.), and a MGHPCC account. A MGHPCC account has been set up for you, with username and password provided at ??. 
+To connect to the cluster, you will need a computer with access to the internet, command line terminal application (eg. `Terminal` on a Mac, `putty` on Windows, etc.), and a MGHPCC account. 
 
 The computer you are working on may be running on Windows, Mac OSX, or Linux. However, the computer cluster at MGHPCC are Linux machines. You are going to remotely log into the compute cluster from the command line using the terminal application on your computer.
 
@@ -57,7 +59,6 @@ The computer you are working on may be running on Windows, Mac OSX, or Linux. Ho
     ![PuTTY Login Windows](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/PuTTYLoginWindow.PNG)
 
 You can begin typing commands at the prompt.
-
 
 The window above is called a *terminal*. A *terminal* is the common name for the program that does two main things. It allows you to type input to the computer (i.e. run programs, move/view files etc.) and it allows you to see output from those programs. All Unix machines will have a terminal program available.
 
