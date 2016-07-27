@@ -1,23 +1,28 @@
 > Progress
-* http://swcarpentry.github.io//shell-novice/05-script.html
-* Pipeline
-* Environment of a Shell
+* http://swcarpentry.github.io/shell-novice/
+* Shell Scirpting!!
 
 ---
 
-> **The rest of the tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
-connected to a remote Unix machine at MGHPCC.**
+> **This tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
+connected to a remote Linix machine at MGHPCC.**
 
-The Unix shell has been around longer than most of its users have been alive.
-It has survived so long because it's a power tool
-that allows people to do complex things with just a few keystrokes.
-More importantly,
-it helps them combine existing programs in new ways
-and automate repetitive tasks
-so they aren't typing the same things over and over again.
-Use of the shell is fundamental to using a wide range of other powerful tools 
-and computing resources (including "high-performance computing" supercomputers).
-These lessons will start you on a path towards using these resources effectively.
+The computer cluster at MGHPCC are built up of hundreds or thousands of Linux machines connected together with a network, shared storage and softwares. To leverage the environment for "big" computing tasks, we need to first learn some special tools, Linux command, shell scripting, and LSF commands,  to "communicate" with the cluster. 
+
+## Unix/ Linux Shell
+A Unix/Linux shell is a command-line interpreter which provides a user interface for the Unix/Linux operating system. Users control the operation of a computer by submitting single commands or by submitting one or more commands via a shell script. Whatever you type at the command line is understood and interpreted by a program and then that program gives you an output after executing your command. This program that understands what you type is called the shell. Several common shell choices are available on MGHPCC:
+
+|Shell     | Description |
+|----------|:---------------------|
+| bash | a Bourne-shell (sh) compatible shell with many newer advanced features as well |
+| tcsh | an advanced variant on csh with all the features of modern shells
+| zsh  | an advanced shell which incorprates all the functionality of bash, tcsh, and ksh combined |
+| csh  | the original C-style shell
+
+The default shell provided to MGHPCC users is the bash shell. To discover your current shell:
+~~~ {.bash}
+echo $SHELL
+~~~~
 
 ## Recap: Linux/Unix Commands
 ### Navigating Files and Directories
@@ -82,6 +87,7 @@ The bottom of the nano window shows you a list of simple commands which are all 
 Try typing something, then hitting “CTRL-X”. It will ask you if you REALLY want to save... type “y” for Yes. It will again ask you if you want to save the file under the given filename, hit "ENTER".
 
 And that’s it, you’re done! You’ve edited your first text file!
+
 ---
 
 ## Shell Scripting
