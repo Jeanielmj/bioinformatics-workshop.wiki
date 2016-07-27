@@ -41,15 +41,16 @@ Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq
 
 1. **You must have a UMass MGHPCC account to participate in the workshop. Follow the instructions [here](http://wiki.umassrc.org/wiki/index.php/Requesting_Access) to request for a MGHPCC account.**
 
-2. **Registration ** Fill in this Google Form after 
+2. Fill in this Registration Form (Link to Google Form) after registering for MGHPCC account. 
 
-Must be able to follow and understand the following simple Unix, Git, and R tutorials before attending.
-1. [UNIX Tutorial for Beginners]( http://www.ee.surrey.ac.uk/Teaching/Unix/). (Tutorial 1-4)
+3. Must be able to complete the following simple Unix, Git, and R tutorials before attending:-
 
-2. Try the tutorial below (8 section) to start learning R
+   a. [UNIX Tutorial for Beginners]( http://www.ee.surrey.ac.uk/Teaching/Unix/). (Tutorial 1-4)
+
+   b. Try the tutorial below (8 section) to start learning R
 tryr.codeschool.com
 
-3. Git is a version control system for tracking changes to files.
+   c. Git is a version control system for tracking changes to files.
 You may have used SVN, an older version control system. git is different in some important ways:
 git is distributed: everyone has a copy of the repository, so you can work offline and things happen fast.
 git is all about a branch-based workflow.
