@@ -1,29 +1,15 @@
-> ## Typeset Conventions 
+> ### Typeset Conventions 
 > Command-line examples that you are meant to type into a terminal window will be shown indented in a constant-width font, e.g. 
->   ~~~{.bash}
->   ls -lrh
->   ~~~
->Sometimes the accompanying text will include a reference to a Unix command. Any such text will also  be in a constant width, boxed font. E.g.
+> ~~~{.bash}
+> ls -lrh
+> ~~~
+>Sometimes the accompanying text will include a reference to a Unix command. Any such text will also  be in a constant width, boxed font. 
 >
->Type the `pwd` command again.
->
->From time to time this documentation will contain [web links][] to pages that will help you find out more about certain >Unix commands. Usually, the _first_ mention of a command or function will be a hyperlink to Wikipedia. 
-
-[web links]: http://en.wikipedia.org/wiki/Hyperlink
->
->## Assumptions
->
->From this point onwards we will assume very little apart from the following:
->
->1. You have access to a Unix/Linux system
->2. You know how to launch a terminal program on that system
->3. You have a home directory where you can create/edit new files 
->
->In the following documentation, we will also assume that the logged in user has a username 'username' or 'ml23a' and the home directory is located at `/home/username`.
+>E.g. Type the `pwd` command again.
 
 ---
-
-## Unix Shell
+ 
+## Unix/ Linux Shell
 A Unix/Linux shell is a command-line interpreter which provides a user interface for the Unix/Linux operating system. Users control the operation of a computer by submitting single commands or by submitting one or more commands via a shell script. Whatever you type at the command line is understood and interpreted by a program and then that program gives you an output after executing your command. This program that understands what you type is called the shell. Several common shell choices are available on MGHPCC:
 
 |Shell     | Description |
