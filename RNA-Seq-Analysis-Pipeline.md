@@ -1,5 +1,5 @@
 ![RNA-Seq Pipeline](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/RNA-SeqPipeline.png)
-This pipeline uses an annotated genome to identify differential expressed genes/ transcript.
+Figure: This pipeline uses an annotated genome to identify differential expressed genes/ transcript.
 
 ### 1. Quality Assessment (with FastQC)
 Quality of raw sequence (reads) data assessed by FastQC. 
