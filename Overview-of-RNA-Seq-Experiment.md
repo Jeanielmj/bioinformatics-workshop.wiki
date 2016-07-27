@@ -43,7 +43,7 @@ For example, in sequence alignment, the strategy to be adopted depends on the or
 ** The focus of this workshop is to outline current standards and resources for the bioinformatics analysis of RNA-seq data. In this tutorial, we address most of the major analysis steps for a typical RNA-seq experiment, which involve quality control, read alignment with a reference genome, analysis and visualization of differential gene expression.**
 
 ### Works Cited:
-* Voelker R., Small C., Bassham S., Catchen J. _RNA-seqlopedia_. Cresko Lab of the University of Oregon. n.d.. n.p. 27 July 2016.
+* Voelker R., Small C., Bassham S., Catchen J. _RNA-seqlopedia_. Cresko Lab of the University of Oregon. n.d.. n.p. 27 July 2016. http://rnaseq.uoregon.edu/
 * Conesa, Ana, Pedro Madrigal, Sonia Tarazona, David Gomez-Cabrero, Alejandra Cervera, Andrew Mcpherson, Michał Wojciech Szcześniak, Daniel J. Gaffney, Laura L. Elo, Xuegong Zhang, and Ali Mortazavi. "A Survey of Best Practices for RNA-seq Data Analysis." Genome Biol Genome Biology 17, no. 1 (2016). doi:10.1186/s13059-016-0881-8.
 * [[Next Generation Sequencing (NGS)- RNA Wikibooks|https://en.wikibooks.org/wiki/Next_Generation_Sequencing_(NGS)/RNA]]
 * [[Bioinformatics UCDavis September 2014 Workshop - Using the Command-Line for Analysis of High Throughput Sequence Data|http://bioinformatics.ucdavis.edu/docs/2014-september-workshop/]]
