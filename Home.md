@@ -1,6 +1,6 @@
 > To complete:
 * The Unix Shell Part 1 and 2
-* Git Tutorial (issue on git push origin master)
+* Should I forget about Git Tutorial (issue on git push origin master)?? SO TROUBLESOOOOOMEEEEEE
 * "Getting Data for Analysis" page
 * Analysis of FASTQC report
 * Tophat2 + Cufflinks + Cuffmerge 
