@@ -1,5 +1,5 @@
 > To complete:
-* Unix Tutorial ++ shell scripting (pipeline) 
+* The Unix Shell Part 1 and 2
 * Git Tutorial (issue on git push origin master)
 * "Getting Data for Analysis" page
 * Analysis of FASTQC report
