@@ -1,7 +1,7 @@
 > Issue
 * Haven't tried on Mac OS
 
-UMass Medical School maintains a [UMass GHPCC User Wiki page](http://wiki.umassrc.org/wiki/index.php/Main_Page) containing many useful information in utilizing the cluster.
+UMass Medical School maintains a [UMass GHPCC User Wiki page](http://wiki.umassrc.org/wiki/index.php/Main_Page) containing many useful information on utilizing the cluster.
 
 ### Connecting to the Cluster
 To connect to the cluster, you will need a computer with access to the internet, command line terminal application (eg. `Terminal` on a Mac, `putty` on Windows, etc.), and a MGHPCC account. 
