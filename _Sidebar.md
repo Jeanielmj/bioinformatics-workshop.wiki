@@ -11,7 +11,8 @@
     <li>[[Introduction to High Performance Computing Cluster]]</li>
     <li>[[Connecting to MGHPCC]]</li>
     <li>[[Computing Environment]]</li>
-    <li>[[UNIX Bootcamp]] ++ [[Shell Scripting]]</li>   
+    <li>[[The Unix Shell Part 1]]</li>
+    <li>[[The Unix Shell Part 2]]</li>   
     <li>[[Submitting computing jobs to HPC using LSF ]]</li>
     <li>[[Git Tutorial]]</li>
    </ol>
