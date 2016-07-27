@@ -1,4 +1,9 @@
-A typical RNA-seq experiment consists of the following steps:
+> Issues:
+> Rewrite RNA and library preparation section (PLAGIARISM!)
+
+For more comprehensive outline of RNA-Seq Data Analysis Workflow, visit [RNA-Seqlopedia](http://rnaseq.uoregon.edu/) - an overview of RNA-seq and of the choices necessary to carry out a successful RNA-seq experiment, written by the [Cresko Lab](http://creskolab.uoregon.edu/) of the University of Oregon
+
+#### A typical RNA-seq experiment consists of the following steps:
 ![RNA-Seq Workflow](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/RNA-SeqWorkflow.PNG)
 Source: [The RNA-seqlopedia](http://rnaseq.uoregon.edu/#exp-design) 
 
@@ -7,11 +12,10 @@ Source: [The RNA-seqlopedia](http://rnaseq.uoregon.edu/#exp-design)
 **Experimental Design**
 Before beginning an RNA-seq experiment one should have an understanding of each step in order to devise a good experimental design to ensure that the data generated have the potential to answer the biological questions of interest. 
 
-When designing an RNA-seq experiment researchers are faced with choosing between many experimental options (e.g. choosing the library type, sequencing depth and number of replicates), and decisions must be made at each step of the process. In some cases the choice one makes will have little impact on the quality of the experimental data. However, in other cases inappropriate decisions can result in spending a great deal of time and money only to obtain nearly useless data. It is therefore imperative that one carefully considers these choices before launching into a time consuming and costly RNA-seq experiment.
+When designing an RNA-seq experiment researchers are faced with choosing between many experimental options (e.g. choosing the library type, sequencing options (e.g. platform, depth) and number of replicates), and decisions must be made at each step of the process. In some cases the choice one makes will have little impact on the quality of the experimental data; in other cases inappropriate decisions can have undesirable downstream impact. It is therefore imperative that one invest time and thought into designing a robust experiment before launching into a time consuming and costly RNA-seq experiment.
 
 **RNA Preparation**
 Since the goal of RNA-seq is to characterize the transcriptome the first step naturally involves isolating and purifying cellular RNAs. Isolation and purification of RNA typically involves disrupting cells in the presence of detergents and chaotropic agents. Depending upon the starting material mechanical disruption is also recommended. After homogenization, RNA can be recovered and purified from the total cell lysate using either liquid-liquid partitioning or solid-phase extraction. Typically the total RNA is then enriched for messenger RNA (mRNA). This can be done by either directly selecting mRNA or by selectively removing ribosomal RNA (rRNA). To make the RNA suitable for RNA-seq it is typically fragmented and then the quality and fragmentation are assessed.
-
 
 **Library Preparation** 
 In all cases an RNA-seq experiment involves making a collection of cDNA fragments which are flanked by specific constant sequences (known as [adapters](https://en.wikipedia.org/wiki/Adapter_(genetics))) that are necessary for sequencing (see figure below). This collection (referred to as a library) is then sequenced using short-read sequencing which produces millions of short sequence reads that correspond to individual cDNA fragments.
@@ -28,7 +32,6 @@ A number of sequencing platforms are widely available, including Roche, Illumina
 Source: http://www.apallergy.org/ArticleImage/9996APA/apa-1-93-i001-l.jpg
 
 
-
 **In this workshop, we will be focusing on the last and final step of the RNA-Seq experiment which is the analysis and interpretation of the genomic data.**
 
 ### RNA-Seq Data Analysis  
@@ -37,15 +40,13 @@ specific expression), thus there is no single analysis pipeline for all the anal
 
 For example, in sequence alignment, the strategy to be adopted depends on the organism being studied. If the reference genome sequence is available for the organism under study, one would perform RNA-seq alignment which involves comparison of each read to the reference genome sequence. However, if no existing reference sequence is available, researchers would perform de novo RNA-seq assembly where reads are merged into larger contiguous sequence (contigs) based on sequence similarity and map these contigs onto the transciptome. The following tutorials mostly assume the availability of reference genome and transcript annotations.
 
-The focus of this workshop is to outline current standards and resources for the bioinformatics analysis of RNA-seq data.
-In this tutorial, we address most of the major analysis steps for a typical RNA-seq experiment, which involve quality control, read alignment with a reference genome, obtaining metrics for gene and transcript expression, and approaches for detecting differential gene expression.
+** The focus of this workshop is to outline current standards and resources for the bioinformatics analysis of RNA-seq data. In this tutorial, we address most of the major analysis steps for a typical RNA-seq experiment, which involve quality control, read alignment with a reference genome, analysis and visualization of differential gene expression.**
 
-### References: 
-* For more comprehensive outline of RNA-Seq Data Analysis Workflow, visit [RNA-Seqlopedia](http://rnaseq.uoregon.edu/#analysis-aligning-reads-to-a-reference) - an overview of RNA-seq and of the choices necessary to carry out a successful RNA-seq experiment, written by the [Cresko Lab](http://creskolab.uoregon.edu/) of the University of Oregon
-* Conesa et al. (2016) [A survey of best practices for RNA-seq data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
-* [[Next Generation Sequencing (NGS)/RNA Wikibooks|https://en.wikibooks.org/wiki/Next_Generation_Sequencing_(NGS)/RNA#Typical_workflow]]
+### Works Cited:
+* Voelker R., Small C., Bassham S., Catchen J. _RNA-seqlopedia_. Cresko Lab of the University of Oregon. n.d.. n.p. 27 July 2016.
+* Conesa, Ana, Pedro Madrigal, Sonia Tarazona, David Gomez-Cabrero, Alejandra Cervera, Andrew Mcpherson, Michał Wojciech Szcześniak, Daniel J. Gaffney, Laura L. Elo, Xuegong Zhang, and Ali Mortazavi. "A Survey of Best Practices for RNA-seq Data Analysis." Genome Biol Genome Biology 17, no. 1 (2016). doi:10.1186/s13059-016-0881-8.
+* [[Next Generation Sequencing (NGS)- RNA Wikibooks|https://en.wikibooks.org/wiki/Next_Generation_Sequencing_(NGS)/RNA]]
 * [[Bioinformatics UCDavis September 2014 Workshop - Using the Command-Line for Analysis of High Throughput Sequence Data|http://bioinformatics.ucdavis.edu/docs/2014-september-workshop/]]
-* Anders, S, W Huber. (2010) [[Differential expression analysis for sequence count data|https://genomebiology.biomedcentral.com/articles/10.1186/gb-2010-11-10-r106]]. Genome Biol 11:R106.
 
 ---
 
