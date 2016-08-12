@@ -1,9 +1,9 @@
 > To complete:
 * The Unix Shell Part 1 and 2
-* Should I forget about Git Tutorial (issue on git push origin master)?? SO TROUBLESOOOOOMEEEEEE
 * "Getting Data for Analysis" page
 * Analysis of FASTQC report
 * Tophat2 + Cufflinks + Cuffmerge 
+* Request for Umass RStudio server account/ install  local Rstudio
 * Visualization
 
 > Notes:
@@ -11,7 +11,6 @@
 * Pop Quizzes on piping & pipeline
 * show on terminal (at least for UNIX and Git tutorial) >> Presentation slides?
 * show examples on the spot 
-
 
 ## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis on MGHPCC
 
@@ -43,7 +42,9 @@ Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq
 
 2. Fill in this Registration Form (Link to Google Form) after registering for MGHPCC account. 
 
-3. Must be able to complete the following simple Unix, Git, and R tutorials before attending:-
+3. Request for Umass RStudio server account.
+
+4. Must be able to complete the following simple Unix, Git, and R tutorials before attending:-
 
    a. [UNIX Tutorial for Beginners]( http://www.ee.surrey.ac.uk/Teaching/Unix/). (Tutorial 1-4)
 
