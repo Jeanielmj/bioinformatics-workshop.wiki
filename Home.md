@@ -1,13 +1,18 @@
-> To complete:
+* Request for Umass RStudio server account/ install  local Rstudio
+
+> Section 1:
 * The Unix Shell Part 1 and 2
 * "Getting Data for Analysis" page
 * Analysis of FASTQC report
+* Trimmomatic > IGV pre-analysis and post-analysis
+
+> Section 2:
 * Tophat2 + Cufflinks + Cuffmerge 
-* Request for Umass RStudio server account/ install  local Rstudio
-* Visualization
+
+> Section 3:
+* Visualization 
 
 > Notes:
-* workshop should be interactive 
 * Pop Quizzes on piping & pipeline
 * show on terminal (at least for UNIX and Git tutorial) >> Presentation slides?
 * show examples on the spot 
