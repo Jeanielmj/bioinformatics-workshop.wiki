@@ -1,4 +1,5 @@
 * Request for Umass RStudio server account/ install  local Rstudio
+* Thorough explanation on Tophat/ Cufflink or exposure to other tools, STAR
 
 > Section 1:
 * The Unix Shell Part 1 and 2
