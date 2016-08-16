@@ -5,10 +5,8 @@
 In this module, you will explore a fairly typical RNA-seq analysis workflow using the Tuxedo pipeline based on the original [RNA-seq analysis protocol using Tuxedo](http://www.nature.com/nprot/journal/v7/n3/full/nprot.2012.016.html) (flow chart on the left in the figure above) in Nature Protocol by Trapnell et al..
 
 ### Tuxedo data requirements
-* Raw sequence data (fastq)
-  * Simulated RNA-seq data are provided to you; the data contains 75 bp paired-end reads that have been generated in silico to replicate real gene count data from Drosophila. * [Link to data source](http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32038)
-
-The data simulates two biological groups with three biological replicates per group (6 samples total). 
+* Raw sequence data (fastq): [Link to data source](http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32038)
+  * Simulated RNA-seq data are provided to you; the data contains 75 bp paired-end reads that have been generated in silico to replicate real gene count data from Drosophila. The data simulates two biological groups with three biological replicates per group (6 samples total). 
 
       12 raw data files have been provided for all our further RNA-seq analysis:  
       * c1_r1, c1_r2, and c1_r3 from the first biological condition 
