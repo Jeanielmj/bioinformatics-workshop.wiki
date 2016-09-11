@@ -1,3 +1,8 @@
+**This tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
+connected to a remote Linix machine at MGHPCC.**
+
+The computer cluster at MGHPCC are built up of hundreds or thousands of Linux machines connected together with a network, shared storage and softwares. To leverage the environment for "big" computing tasks, we need to first learn some special tools, Linux command, shell scripting, and LSF commands,  to "communicate" with the cluster. 
+
 > #### Typeset Conventions 
 > Command-line examples that you are meant to type into a terminal window will be shown indented in a constant width font, e.g. 
 > ~~~{.bash}
