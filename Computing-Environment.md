@@ -55,13 +55,30 @@ Knowing how to change your $PATH to include custom directories can be necessary 
 ## Modules 
 A module manages environment variables needed to load a particular piece of software.
 
-| Command                         | Description |
-|---------------------------------|:---------------------|
-| `module list`                   | To see a list of modules that are currently loaded
-| `module avail`                  | To see a list of modules that are available to be loaded
-| `module show <module_name>`     | To see what environment variables would be set/changed if you load a specific module
-| `module load <module_name>`     | To load a module
-| `module unload <module_name>`   | To unload a module
+To see a list of modules that are currently loaded:
+```bash
+module list
+```
+
+To see a list of modules that are available to be loaded:
+```bash
+module avail
+```
+
+To see what environment variables would be set/changed if you load a specific module:
+```bash
+module show <module_name>
+```
+
+To load a module:
+```bash
+module load <module_name>
+```
+
+To unload a module:
+```bash
+module unload <module_name>
+``` 
 
 ### Modules/ Software/ Tools on HPC
 MGHPCC servers have many bioinformatics programs/ software installed already. The biocluster uses 'modules' to systematically organize, version control, and load software and libraries.
