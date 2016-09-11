@@ -12,7 +12,7 @@
     <li>[[Connecting to MGHPCC]]</li>
     <li>[[Computing Environment]]</li>
     <li>[[The Unix Shell Part 1]] = [[UNIX Bootcamp]] * [[The Unix Shell Bootcamp]]</li>
-    <li>[[The Unix Shell Part 2]]</li>   
+    <li>[[The Unix Bootcamp Part 2: Shell Scripting]]</li>   
     <li>[[Submitting computing jobs to HPC using LSF ]]</li>
     <li>[[Git Tutorial]]</li>
    </ol>
