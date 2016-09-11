@@ -2,7 +2,7 @@
 * Thorough explanation on Tophat/ Cufflink or exposure to other tools, STAR
 
 > Section 1:
-* The Unix Shell Part 1 and 2
+* The Unix Tutorial Part 2: (Piping &) Shell Scripting
 * "Getting Data for Analysis" page
 * Analysis of FASTQC report
 * Trimmomatic > IGV pre-analysis and post-analysis
