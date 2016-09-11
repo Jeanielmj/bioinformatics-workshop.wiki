@@ -13,10 +13,6 @@
 > Section 3:
 * Visualization 
 
-> Notes:
-* show on terminal (at least for UNIX and Git tutorial) >> Presentation slides?
-* show examples on the spot 
-
 ## Bioinformatics Workshop: A tutorial on RNA-Seq Data Analysis on MGHPCC
 
 Welcome to the bioinformatics workshop on RNA-seq data analysis. 
