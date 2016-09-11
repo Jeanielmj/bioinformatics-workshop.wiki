@@ -1,4 +1,4 @@
-* Request for Umass RStudio server account/ install  local Rstudio
+* Fill in bullet point 4 on "Request for Umass RStudio server account/ install  local Rstudio"
 * Thorough explanation on Tophat/ Cufflink or exposure to other tools, STAR
 
 > Section 1:
@@ -14,7 +14,6 @@
 * Visualization 
 
 > Notes:
-* Pop Quizzes on piping & pipeline
 * show on terminal (at least for UNIX and Git tutorial) >> Presentation slides?
 * show examples on the spot 
 
@@ -25,7 +24,7 @@ This page contains the materials and links to materials that you will need for t
 
 ### General Information
 This 2-day workshop aims to equip life-scientists with basic lab skills for scientific computing and to provide an introduction to RNA-seq data analysis followed by tutorials demonstrating the use of popular RNA-seq analysis packages.
-It will cover basic concepts and tools to leverage HPC environment (Linux and LSF command). Participants will be encouraged to help one another and to apply what they have learned to their own research problems.
+It will cover basic concepts and tools to leverage HPC environment (i.e. Linux and LSF command). Participants will be encouraged to help one another and to apply what they have learned to their own research problems.
 
 ##### By the end of the workshop, participants will gain practical experience and skills to be able to:
 * Recognize input and output file formats commonly used in RNA-seq data analysis
@@ -44,26 +43,25 @@ Undergraduates, graduates, postgraduates, and PIs working on analysis of RNA-seq
 
 ##### Prerequisites for attendance 
 
-1. **You must have a UMass MGHPCC account to participate in the workshop. Follow the instructions [here](http://wiki.umassrc.org/wiki/index.php/Requesting_Access) to request for a MGHPCC account.**
+1. **You must have a UMass MGHPCC account to participate in the workshop. Follow the instructions [here](http://wiki.umassrc.org/wiki/index.php/Requesting_Access) to request for an account from the MGHPCC Team and Research Computing/ Information Services at UMass Medical School. The request could take 1-5 business days to complete so be sure to plan ahead.
 
-2. Fill in this Registration Form (Link to Google Form) after registering for MGHPCC account. 
+2. Fill in this Registration Form (Link to Google Form) after registering for your MGHPCC account. 
 
-3. Request for Umass RStudio server account.
+3. Please bring your own laptop.
 
-4. Must be able to complete the following simple Unix, Git, and R tutorials before attending:-
+4. Request for Umass RStudio server account/ Installing R and RStudio on local computer.
+
+5. Please complete the following simple Unix, Git, and R tutorials before attending:-
 
    a. [UNIX Tutorial for Beginners]( http://www.ee.surrey.ac.uk/Teaching/Unix/). (Tutorial 1-4)
 
-   b. Try the tutorial below (8 section) to start learning R
-tryr.codeschool.com
-
+   b. Try the tutorial [here](tryr.codeschool.com) to start learning R
+       
    c. Git is a version control system for tracking changes to files.
-You may have used SVN, an older version control system. git is different in some important ways:
-git is distributed: everyone has a copy of the repository, so you can work offline and things happen fast.
-git is all about a branch-based workflow.
-[Here is an 15 min interactive tutorial](http://try.github.com/) to give you the basics.
 
-4. Please bring your own laptop.
+      You may have used SVN, an older version control system. git is different in some important ways: git is distributed: everyone has a copy of the repository, so you can work offline and things happen fast. git is all about a branch-based workflow.
+    
+      [Here is an 15 min interactive tutorial](http://try.github.com/) to give you the basics.
 
 ### Schedule TBD
 
