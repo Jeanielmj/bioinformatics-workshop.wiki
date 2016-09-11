@@ -1,5 +1,3 @@
-This tutorial are conducted in a linux/unix Terminal session. In other words you must already be connected to a remote Linix machine at MGHPCC.
-
 The computer cluster at MGHPCC are built up of hundreds or thousands of Linux machines connected together with a network, shared storage and softwares. To leverage the environment for "big" computing tasks, we need to first learn some special tools, Linux command, shell scripting, and LSF commands, to "communicate" with the cluster.
 
 # Command-line Bootcamp
@@ -17,9 +15,7 @@ University of Massachusetts, Amherst
 ><a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. Please send feedback, questions, money, or abuse to <krbradnam@ucdavis.edu> 
 
 ---
-
 <br><br><br>
-
 ## Introduction
 
 This 'bootcamp' is intended to provide the reader with a basic overview of essential Unix/Linux commands that will allow them to navigate a file system and move, copy, edit files. It will also introduce a brief overview of some 'power' commands in Unix. It was orginally developed as part of a [Bioinformatics Core](http://bioinformatics.ucdavis.edu) Workshop taught at UC Davis ([Using the Linux Command-Line for Analysis of High Throughput Sequence Data](http://training.bioinformatics.ucdavis.edu/docs/2015/06/june-2015-workshop/index.html)).
@@ -33,9 +29,6 @@ The [Unix operating system][Unix] has been around since 1969. Back then there wa
 [Linux]: http://en.wikipedia.org/wiki/Linux
 
 Increasingly, the raw output of biological research exists as _in silico_ data, usually in the form of large text files. Unix is particularly suited to working with such files and has  several powerful (and flexible) commands that can process your data for you. The real strength of learning Unix is that most of these commands can be combined in an almost unlimited fashion. So if you can learn just five Unix commands, you will be able to do a lot more than just five things.
-
-
-
 
 ## Typeset Conventions 
 
@@ -53,16 +46,11 @@ From time to time this documentation will contain [web links][] to pages that wi
 
 [web links]: http://en.wikipedia.org/wiki/Hyperlink
 
-
 --- 
 
 ## Assumptions
 
-The lessons from this point onwards will assume very little apart from the following:
-
-1. You have access to a Unix/Linux system
-2. You know how to launch a terminal program on that system
-3. You have a home directory where you can create/edit new files 
+**This tutorial are conducted in a linux/unix Terminal session. In other words, you must already be connected to a remote Linix machine at MGHPCC.**
 
 In the following documentation, we will also assume that the logged in user has a username 'ubuntu' and the home directory is located at `/home/ubuntu`.
 
