@@ -8,11 +8,9 @@ Two types of computing hardware are ideally suited for Next-Generation Sequencin
 ## What is High-Performance Computing (HPC)? 
 High Performance Computing most generally refers to the practice of aggregating computing power in a way that delivers much higher performance than one could get out of a typical desktop computer or workstation in order to solve large problems in science, engineering, or business. 
 
-Source: [insidehpc.org](http://insidehpc.com/hpc-basic-training/what-is-hpc/)
+A high performance computer is built from many ordinary computers connected together with a network and centrally coordinated by some special software. Because the computers are usually physically very close together, the common term for a high performance computer today is a [_cluster_](http://insidehpc.com/hpc101/intro-to-hpc-whats-a-cluster/).
 
 >Note: HPC can either refer to “high performance computing” or “high performance computer.” It’s usually pretty clear from the context which sense is being used.
-
-A high performance computer is built from many ordinary computers connected together with a network and centrally coordinated by some special software. Because the computers are usually physically very close together, the common term for a high performance computer today is a [_cluster_](http://insidehpc.com/hpc101/intro-to-hpc-whats-a-cluster/).
 
 ![HPC Cluster](https://github.com/Jeanielmj/bioinformatics-workshop/blob/master/Images/HPC-001.jpg)
 HPC Cluster. Source: [Link](http://www.hpc.lsu.edu/images/slides/SuperMike.jpg)
@@ -50,6 +48,7 @@ Massachusetts Green High-Performance Computing Center (MGHPCC) at Holyoke
 
 ### Reference and Resources
 * This [tutorial slides](http://wiki.umassrc.org/wiki/images/1/1a/SN_Intro_to_High_Performance_Computing_using_LSF_%28120_mins%29.pptx) by UMASS Medical School provides **comprehensive introduction to the use of HPC using LSF**.
+* [insidehpc.org](http://insidehpc.com/hpc-basic-training/what-is-hpc/)
 
 ---
 
