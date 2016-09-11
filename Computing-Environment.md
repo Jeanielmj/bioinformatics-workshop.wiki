@@ -1,13 +1,13 @@
-> ### Typeset Conventions 
-> Command-line examples that you are meant to type into a terminal window will be shown indented in a constant-width font, e.g. 
+> #### Typeset Conventions 
+> Command-line examples that you are meant to type into a terminal window will be shown indented in a constant width font, e.g. 
 > ~~~{.bash}
 > ls -lrh
 > ~~~
->Sometimes the accompanying text will include a reference to a Unix command. Any such text will also  be in a constant width, boxed font. 
+> Sometimes the accompanying text will include a reference to a Unix command. Any such text will also  be in a constant width, boxed font. 
 >
->E.g. Type the `pwd` command again.
+> e.g. Type the `pwd` command again.
 
----
+
  
 ## Unix/ Linux Shell
 A Unix/Linux shell is a command-line interpreter which provides a user interface for the Unix/Linux operating system. Users control the operation of a computer by submitting single commands or by submitting one or more commands via a shell script. Whatever you type at the command line is understood and interpreted by a program and then that program gives you an output after executing your command. This program that understands what you type is called the shell. Several common shell choices are available on MGHPCC:
@@ -57,16 +57,14 @@ A module manages environment variables needed to load a particular piece of soft
 
 | Command  | Description |
 |----------|:---------------------|
-| module list | To see a list of modules that are currently loaded
-| module avail | To see a list of modules that are available to be loaded
-| module show <module_name> | To see what environment variables would be set/changed if you load a specific module
-| module load <module_name> | To load a module
-| module unload <module_name> | To unload a module
+| `module list` | To see a list of modules that are currently loaded
+| `module avail` | To see a list of modules that are available to be loaded
+| `module show <module_name>` | To see what environment variables would be set/changed if you load a specific module
+| `module load <module_name>` | To load a module
+| `module unload <module_name>` | To unload a module
 
-## Software/ Tools on HPC
-MGHPCC servers have many bioinformatics programs/ softwares installed already.
-
-The biocluster uses 'modules' to systematically organize, version control, and load software and libraries.
+### Modules/ Software/ Tools on HPC
+MGHPCC servers have many bioinformatics programs/ software installed already. The biocluster uses 'modules' to systematically organize, version control, and load software and libraries.
 
 Try the command ` module ` to see all of your available options with the tool.
 
@@ -75,7 +73,7 @@ Try the command ` module avail ` to see all of the loaded modules on the server.
 Or, click [here](http://wiki.umassrc.org/wiki/index.php/Provided_Software) for a complete list of available modules and module names.
 
 ## Reference
-* https://wiki.hpcc.msu.edu/display/hpccdocs/Documentation+and+User+Manual#DocumentationandUserManual-ComputingEnvironment
+* https://wiki.hpcc.msu.edu/display/hpccdocs/Documentation+and+User+Manual
 
 | [[Previous Section| Connecting to MGHPCC]] | [[This Section|Computing Environment]] | [[Next Section|The Unix Shell Bootcamp]] | 
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
