@@ -4,6 +4,7 @@
 
 [[Alternative options]]
 
+
 #Table of Contents
 <ol start="1">
   <li><strong>Module 0 Setting Up for Data Analysis</strong></li>
@@ -11,7 +12,7 @@
     <li>[[Introduction to High Performance Computing Cluster]]</li>
     <li>[[Connecting to MGHPCC]]</li>
     <li>[[Computing Environment]]</li>
-    <li>[[The Unix Shell Part 1]] = [[UNIX Bootcamp]] * [[The Unix Shell Bootcamp]]</li>
+    <li>[[The Unix Tutorial Part 1: UNIX Bootcamp]]</li>
     <li>[[The Unix Bootcamp Part 2: Shell Scripting]]</li>   
     <li>[[Submitting computing jobs to HPC using LSF ]]</li>
     <li>[[Git Tutorial]]</li>
