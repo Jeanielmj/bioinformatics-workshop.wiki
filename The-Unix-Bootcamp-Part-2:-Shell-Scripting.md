@@ -4,26 +4,6 @@
 
 ---
 
-> **This tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
-connected to a remote Linix machine at MGHPCC.**
-
-The computer cluster at MGHPCC are built up of hundreds or thousands of Linux machines connected together with a network, shared storage and softwares. To leverage the environment for "big" computing tasks, we need to first learn some special tools, Linux command, shell scripting, and LSF commands,  to "communicate" with the cluster. 
-
-## Unix/ Linux Shell
-A Unix/Linux shell is a command-line interpreter which provides a user interface for the Unix/Linux operating system. Users control the operation of a computer by submitting single commands or by submitting one or more commands via a shell script. Whatever you type at the command line is understood and interpreted by a program and then that program gives you an output after executing your command. This program that understands what you type is called the shell. Several common shell choices are available on MGHPCC:
-
-|Shell     | Description |
-|----------|:---------------------|
-| bash | a Bourne-shell (sh) compatible shell with many newer advanced features as well |
-| tcsh | an advanced variant on csh with all the features of modern shells
-| zsh  | an advanced shell which incorprates all the functionality of bash, tcsh, and ksh combined |
-| csh  | the original C-style shell
-
-The default shell provided to MGHPCC users is the bash shell. To discover your current shell:
-~~~ {.bash}
-echo $SHELL
-~~~~
-
 ## Recap: Linux/Unix Commands
 ### Navigating Files and Directories
 
