@@ -1,6 +1,3 @@
-> Issue
-* Haven't tried on Mac OS
-
 UMass Medical School maintains a [UMass GHPCC User Wiki page](http://wiki.umassrc.org/wiki/index.php/Main_Page) containing many useful information on utilizing the cluster.
 
 ### Connecting to the Cluster
@@ -8,17 +5,17 @@ To connect to the cluster, you will need a computer with access to the internet,
 
 The computer you are working on may be running on Windows, Mac OSX, or Linux. However, the computer cluster at MGHPCC are Linux machines. You are going to remotely log into the compute cluster from the command line using the terminal application on your computer.
 
-#####Using an SSH client to connect to `ghpcc06.umassrc.org`.
+### Using an SSH client to connect to `ghpcc06.umassrc.org`.
     
-* For Linux or MAC OS X user
+**For Linux or MAC OS X user**
     
-  * **OpenSSH** is provided by default. Open a terminal window and type:
+  * OpenSSH is provided by default. **Open a terminal window and type**:
     
           $ ssh username@ghpcc06.umassrc.org
 
-* For Windows user [Source](https://mediatemple.net/community/products/dv/204404604/using-ssh-in-putty-)
+**For Windows user[<sup>1</sup>](https://mediatemple.net/community/products/dv/204404604/using-ssh-in-putty-)**
 
-1. Download the installer: [PuTTy for Windows](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) (this link will send you to external site for latest version) The "putty.exe" download is good.
+1. Download the installer from [PuTTy for Windows](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) (this link will send you to external site for latest version). The "putty.exe" download is good.
 
 2. Save the download to your C:\WINDOWS folder. 
 
