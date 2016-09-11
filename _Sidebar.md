@@ -4,6 +4,8 @@
 
 [[Alternative options]]
 
+[[The Unix Shell Bootcamp]]
+
 
 #Table of Contents
 <ol start="1">
