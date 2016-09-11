@@ -18,7 +18,7 @@
     <li>[[Unix Tutorial Part 2: Shell Scripting]]</li>
     <li>[[Unix Tutorial Practice]]</li>     
     <li>[[Submitting computing jobs to HPC using LSF ]]</li>
-    <li>[[Git Tutorial]]</li>
+    <li>Ignore: [[Git Tutorial]]</li>
    </ol>
   <li><strong>Module 1 Introduction/ Overview </strong></li>
    <ol start="i"> 
