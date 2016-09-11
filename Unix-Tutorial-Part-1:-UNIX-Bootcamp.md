@@ -1,21 +1,5 @@
 The computer cluster at MGHPCC are built up of hundreds or thousands of Linux machines connected together with a network, shared storage and softwares. To leverage the environment for "big" computing tasks, we need to first learn some special tools, Linux command, shell scripting, and LSF commands, to "communicate" with the cluster.
 
-# Command-line Bootcamp
-
-Adapted by : Jeanie Lim 
-
-University of Massachusetts, Amherst
-
-**Original author : Keith Bradnam**
-
-**UC Davis Genome Center**
-
-**Version 1.02 --- 2015-12-03**
-
-><a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. Please send feedback, questions, money, or abuse to <krbradnam@ucdavis.edu> 
-
----
-<br><br><br>
 ## Introduction
 
 This 'bootcamp' is intended to provide the reader with a basic overview of essential Unix/Linux commands that will allow them to navigate a file system and move, copy, edit files. It will also introduce a brief overview of some 'power' commands in Unix. It was orginally developed as part of a [Bioinformatics Core](http://bioinformatics.ucdavis.edu) Workshop taught at UC Davis ([Using the Linux Command-Line for Analysis of High Throughput Sequence Data](http://training.bioinformatics.ucdavis.edu/docs/2015/06/june-2015-workshop/index.html)).
@@ -800,17 +784,17 @@ cat file.txt | sed 's/Chr1/Chromosome 1/' > file2.txt
 
 [sed]: http://en.wikipedia.org/wiki/Sed
 
+<br><br><br>
 
+## Resources
+**Command-line Bootcamp**
+Adapted by : Jeanie Lim (University of Massachusetts, Amherst)
 
+**Original author : Keith Bradnam (UC Davis Genome Center)** Version 1.02 --- 2015-12-03
 
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. Please send feedback, questions, money, or abuse to <krbradnam@ucdavis.edu> 
 
-      
----
-
-
-
-## Version history #
-
+Version history 
 * 2015-06-14 - Version 1.0, adapted from Unix and Perl for Biologists Primer
 * 2015-06-24 - Version 1.01: clarified that this material is assuming user name is 'ubuntu'and made other minor clarifications (such as what this material was first produced for).
 * 2015–12–03 - Version 1.02: changed license to CC BY (from CC BY-NC-SA) 
