@@ -1,5 +1,4 @@
 * Fill in bullet point 4 on "Request for Umass RStudio server account/ install  local Rstudio"
-* Thorough explanation on Tophat/ Cufflink or exposure to other tools, STAR
 
 > Section 1:
 * The Unix Tutorial Part 2: (Piping &) Shell Scripting
