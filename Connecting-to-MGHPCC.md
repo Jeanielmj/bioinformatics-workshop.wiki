@@ -1,11 +1,11 @@
 UMass Medical School maintains a [UMass GHPCC User Wiki page](http://wiki.umassrc.org/wiki/index.php/Main_Page) containing many useful information on utilizing the cluster.
 
-### Connecting to the Cluster
+### Connecting to the Cluster Using an SSH client
 To connect to the cluster, you will need a computer with access to the internet, command line terminal application (eg. `Terminal` on a Mac, `putty` on Windows, etc.), and a MGHPCC account. 
 
 The computer you are working on may be running on Windows, Mac OSX, or Linux. However, the computer cluster at MGHPCC are Linux machines. You are going to remotely log into the compute cluster from the command line using the terminal application on your computer.
 
-### Using an SSH client to connect to `ghpcc06.umassrc.org`.
+###  Instructions:
     
 **For Linux or MAC OS X user**
     
