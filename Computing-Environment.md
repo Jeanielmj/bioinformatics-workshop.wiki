@@ -1,19 +1,16 @@
 **This tutorial are conducted in a linux/unix Terminal session. In other words you must already be 
-connected to a remote Linix machine at MGHPCC.**
+connected to a remote Linux machine at MGHPCC to continue.**
 
 The computer cluster at MGHPCC are built up of hundreds or thousands of Linux machines connected together with a network, shared storage and softwares. To leverage the environment for "big" computing tasks, we need to first learn some special tools, Linux command, shell scripting, and LSF commands,  to "communicate" with the cluster. 
 
-> #### Typeset Conventions 
-> Command-line examples that you are meant to type into a terminal window will be shown indented in a constant width font, e.g. 
-> ~~~{.bash}
-> ls -lrh
-> ~~~
-> Sometimes the accompanying text will include a reference to a Unix command. Any such text will also  be in a constant width, boxed font. 
->
-> e.g. Type the `pwd` command again.
+#### Typeset Conventions 
+Command-line examples that you are meant to type into a terminal window will be shown indented in a constant width font, e.g. 
+~~~{.bash}
+echo $USER
+~~~
+Sometimes the accompanying text will include a reference to a Unix command. Any such text will also be in a constant width, boxed font. 
+e.g. Type the `ls` command again.
 
-
- 
 ## Unix/ Linux Shell
 A Unix/Linux shell is a command-line interpreter which provides a user interface for the Unix/Linux operating system. Users control the operation of a computer by submitting single commands or by submitting one or more commands via a shell script. Whatever you type at the command line is understood and interpreted by a program and then that program gives you an output after executing your command. This program that understands what you type is called the shell. Several common shell choices are available on MGHPCC:
 
